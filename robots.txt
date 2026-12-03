@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamed-k-l.github.io/open-your-eyes/sitemap.xml
