@@ -1,0 +1,10 @@
+{
+  "name": "Open Your Eyes",
+  "short_name": "OpenYourEyes",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#060608",
+  "theme_color": "#060608",
+  "orientation": "any",
+  "description": "The Situation Guesser Game — Solo & Multiplayer (2-10 players) by Mohamed Kassi Lahlou"
+}
