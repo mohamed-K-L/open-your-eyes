@@ -7,20 +7,19 @@
       <stop offset="0.6" stop-color="#0b0b0d"/>
       <stop offset="1" stop-color="#030303"/>
     </linearGradient>
-    <clipPath id="lid"><path d="M8 40 C30 3 90 3 112 40 C90 77 30 77 8 40 Z"/></clipPath>
-    <filter id="soft" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+    <clipPath id="lid"><path d="M6 40 C30 3 90 3 114 40 C90 70 30 70 6 40 Z"/></clipPath>
+    <filter id="soft" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="4.5"/></filter>
     <g id="eye">
       <g clip-path="url(#lid)">
-        <circle cx="60" cy="40" r="21.5" fill="none" stroke="#f5f5f4" stroke-width="4.6"/>
-        <circle cx="60" cy="40" r="14.2" fill="#f5f5f4"/>
-        <ellipse cx="60" cy="40.6" rx="6.4" ry="7.6" fill="#0a0a0b"/>
-        <circle cx="63.4" cy="36.2" r="2.3" fill="#f5f5f4"/>
+        <circle cx="60" cy="40" r="21" fill="#f5f5f4"/>
+        <ellipse cx="60" cy="40.5" rx="8.4" ry="9.8" fill="#070708"/>
+        <circle cx="64.6" cy="34.8" r="2.6" fill="#f5f5f4"/>
       </g>
-      <path d="M8 40 C30 3 90 3 112 40 C90 77 30 77 8 40 Z" fill="none" stroke="#f5f5f4" stroke-width="5.6" stroke-linejoin="miter" stroke-miterlimit="12"/>
+      <path fill="#f5f5f4" fill-rule="evenodd" d="M6 40 C30 -6 90 -6 114 40 C90 77.2 30 77.2 6 40 Z M6 40 C30 3 90 3 114 40 C90 70 30 70 6 40 Z"/>
     </g>
   </defs>
   <rect width="1024" height="1024" rx="230" fill="url(#bg)"/>
-  <g transform="translate(182 312) scale(5.5)">
+  <g transform="translate(182 302) scale(5.5)">
     <use href="#eye" filter="url(#soft)" opacity="0.5"/>
     <use href="#eye"/>
   </g>
