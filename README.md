@@ -3,7 +3,7 @@
 **Jeu de déduction narratif — solo ou multijoueur (2 à 10 joueurs).**
 Tu te réveilles sans identité. Explore, fais des choix (certains coûtent cher), et devine qui tu es avant que le temps ou tes cœurs ne s'épuisent.
 
-▶ **Jouer :** https://mohamed-k-l.github.io/open-your-eyes/
+▶ **Jouer :** https://openyoureyesgame.com/
 
 - 4 univers : Métier, Histoire, Figure historique, Jeux vidéo — 400 identités, 4 niveaux de difficulté
 - Multijoueur sans compte : salon par code, mode Course et mode Sabotage (roue, malus)

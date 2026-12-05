@@ -1,7 +1,7 @@
 {
   "name": "Open Your Eyes",
   "short_name": "Open Your Eyes",
-  "id": "/open-your-eyes/",
+  "id": "/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

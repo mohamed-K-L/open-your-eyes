@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /stories/
-Disallow: /open-your-eyes/stories/
+Disallow: /stories/
 
 # Réserve de droits : pas de fouille de données ni d'entraînement d'IA (voir legal.html, §5)
 User-agent: GPTBot
@@ -37,4 +37,4 @@ Disallow: /
 User-agent: omgili
 Disallow: /
 
-Sitemap: https://mohamed-k-l.github.io/open-your-eyes/sitemap.xml
+Sitemap: https://openyoureyesgame.com/sitemap.xml
