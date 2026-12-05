@@ -2,19 +2,82 @@
   "sport_grand_public_1": {
     "opening": "Tu ouvres les yeux dans un couloir de béton. L'air est lourd, chaud comme un soir d'été. Au bout, un grondement immense fait vibrer le sol sous tes pieds.",
     "spots": [
-      { "action": "Regarder tes pieds", "result": "Des chaussures à crampons, lacées serré. Des chaussettes remontées jusqu'aux genoux, sur des protège-tibias.", "tier": 1, "follow": { "action": "Tâter le haut de ton crâne", "result": "Le sommet est dégarni, presque lisse. Tu passes la main dessus, un vieux geste machinal qui te rassure." } },
-      { "action": "Respirer profondément", "result": "Une odeur d'herbe fraîchement tondue et de baume chauffant. Ton cœur bat lentement. Tu es calme, étrangement calme.", "tier": 1 },
-      { "action": "Écouter le grondement", "result": "Des dizaines de milliers de voix. Un chant repris en chœur, des tambours, des cornes. Une foule qui attend quelque chose de toi.", "tier": 1, "follow": { "action": "Avancer vers la lumière", "result": "Un rectangle vert éblouissant sous les projecteurs. Le stade est neuf, ses tribunes immenses forment un anneau autour de toi." } },
-      { "action": "Regarder le maillot de tes coéquipiers", "result": "Bleu, avec un coq brodé sur la poitrine. Ils sont tendus, certains se signent. C'est la dernière marche d'un tournoi joué à domicile.", "tier": 2 },
-      { "action": "Observer l'équipe adverse", "result": "Des maillots jaunes, des visages connus du monde entier. Les champions en titre. Tout le pays d'en face s'attend à gagner.", "tier": 2, "follow": { "action": "Lire le panneau lumineux", "result": "12 juillet 1998. Une finale, en banlieue nord de Paris." } },
-      { "action": "Toucher le numéro dans ton dos", "result": "Un 10. Le numéro du meneur, celui qui doit inventer le jeu. Ta mère t'a vu grandir dans une cité de Marseille.", "tier": 2 },
-      { "action": "Attaquer un corner au premier poteau", "result": "Le ballon arrive du coin du terrain. Tu sautes plus haut que tout le monde et tu frappes de la tête. Filet. Puis tu recommences juste avant la mi-temps, presque à l'identique.", "tier": 3 },
-      { "action": "Contrôler un ballon d'une seule touche", "result": "Le ballon colle à ton pied. Une roulette, deux adversaires dans le vent. Le public se lève à chaque contact.", "tier": 3 }
+      {
+        "action": "Regarder tes pieds",
+        "result": "Des chaussures à crampons, lacées serré. Des chaussettes remontées jusqu'aux genoux, sur des protège-tibias.",
+        "tier": 1,
+        "follow": {
+          "action": "Tâter le haut de ton crâne",
+          "result": "Le sommet est dégarni, presque lisse. Tu passes la main dessus, un vieux geste machinal qui te rassure."
+        }
+      },
+      {
+        "action": "Respirer profondément",
+        "result": "Une odeur d'herbe fraîchement tondue et de baume chauffant. Ton cœur bat lentement. Tu es calme, étrangement calme.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter le grondement",
+        "result": "Des dizaines de milliers de voix. Un chant repris en chœur, des tambours, des cornes. Une foule qui attend quelque chose de toi.",
+        "tier": 1,
+        "follow": {
+          "action": "Avancer vers la lumière",
+          "result": "Un rectangle vert éblouissant sous les projecteurs. Le stade est neuf, ses tribunes immenses forment un anneau autour de toi."
+        }
+      },
+      {
+        "action": "Regarder le maillot de tes coéquipiers",
+        "result": "Bleu, avec un coq brodé sur la poitrine. Ils sont tendus, certains se signent. C'est la dernière marche d'un tournoi joué à domicile.",
+        "tier": 2
+      },
+      {
+        "action": "Observer l'équipe adverse",
+        "result": "Des maillots jaunes, des visages connus du monde entier. Les champions en titre. Tout le pays d'en face s'attend à gagner.",
+        "tier": 2,
+        "follow": {
+          "action": "Lire le panneau lumineux",
+          "result": "12 juillet 1998. Une finale, en banlieue nord de Paris."
+        }
+      },
+      {
+        "action": "Toucher le numéro dans ton dos",
+        "result": "Un 10. Le numéro du meneur, celui qui doit inventer le jeu. Ta mère t'a vu grandir dans une cité de Marseille.",
+        "tier": 2,
+        "follow": {
+          "action": "Repenser au début du tournoi",
+          "result": "Un carton rouge au premier tour t'a privé de deux matchs. Tu as une revanche à prendre."
+        }
+      },
+      {
+        "action": "Attaquer un corner au premier poteau",
+        "result": "Le ballon arrive du coin du terrain. Tu sautes plus haut que tout le monde et tu frappes de la tête. Filet. Puis tu recommences juste avant la mi-temps, presque à l'identique.",
+        "tier": 3
+      },
+      {
+        "action": "Contrôler un ballon d'une seule touche",
+        "result": "Le ballon colle à ton pied. Une roulette, deux adversaires dans le vent. Le public se lève à chaque contact.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Répondre à un adversaire qui te provoque", "result": "Tu le bouscules. L'arbitre accourt, la main sur sa poche. Tu as failli tout gâcher.", "good": false, "effect": "heart" },
-      { "action": "Demander le ballon au milieu du terrain", "result": "On te le donne. Tu lèves la tête et tout le jeu s'ouvre devant toi, comme un plan déplié.", "good": true, "effect": "insight" },
-      { "action": "Discuter longuement une décision", "result": "Les secondes filent, le chronomètre ne t'attend pas.", "good": false, "effect": "time" }
+      {
+        "action": "Répondre à un adversaire qui te provoque",
+        "result": "Tu le bouscules. L'arbitre accourt, la main sur sa poche. Tu as failli tout gâcher.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Demander le ballon au milieu du terrain",
+        "result": "On te le donne. Tu lèves la tête et tout le jeu s'ouvre devant toi, comme un plan déplié.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Discuter longuement une décision",
+        "result": "Les secondes filent, le chronomètre ne t'attend pas.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Le grondement de la foule devient un rugissement continu.",
@@ -27,19 +90,82 @@
   "sport_grand_public_2": {
     "opening": "Tu ouvres les yeux sous une chaleur sèche, malgré la nuit. Un bruit énorme t'enveloppe. Tes jambes sont lourdes, comme après des heures d'effort.",
     "spots": [
-      { "action": "Regarder ta tenue", "result": "Un short, un maillot trempé de sueur, des crampons. Tu es petit à côté des autres, mais personne ne te quitte des yeux.", "tier": 1, "follow": { "action": "Sentir ta jambe gauche", "result": "C'est elle qui fait tout. Ta jambe droite ne sert presque qu'à te tenir debout." } },
-      { "action": "Toucher ta barbe", "result": "Une barbe bien taillée. Tu as la trentaine passée. Tu sais que c'est sans doute ta dernière chance.", "tier": 1 },
-      { "action": "Écouter les tribunes", "result": "Une moitié du stade chante sans arrêt, en espagnol. L'autre moitié retient son souffle.", "tier": 1, "follow": { "action": "Regarder le ciel", "result": "Pas de vent, pas de pluie. Un toit au-dessus des gradins. On est en décembre, et pourtant il fait doux." } },
-      { "action": "Observer les maillots de ton équipe", "result": "Des rayures verticales bleu ciel et blanches. Tout un pays d'Amérique du Sud a les yeux fixés sur toi.", "tier": 2 },
-      { "action": "Lire le tableau d'affichage", "result": "Trois partout après la prolongation. En face, un jeune attaquant français vient de marquer trois buts.", "tier": 2, "follow": { "action": "Regarder les adversaires", "result": "Les champions du monde en titre, en bleu. Ils sont revenus de nulle part en deux minutes." } },
-      { "action": "Te souvenir de ton club d'enfance", "result": "Rosario, puis Barcelone à treize ans. Des années à tout gagner en club, mais jamais ce trophée-là.", "tier": 2 },
-      { "action": "Toucher ton brassard", "result": "Tu es le capitaine. Tu as déjà marqué deux fois ce soir. Il ne manque plus que les tirs au but.", "tier": 3, "follow": { "action": "Regarder le gardien de ton équipe", "result": "Il vient d'arrêter un tir. Il danse, il provoque. Encore un penalty et c'est fini." } },
-      { "action": "Compter tes Ballons d'or", "result": "Sept. Personne n'en a autant. Mais il te manque une étoile pour être tout à fait en paix.", "tier": 3 }
+      {
+        "action": "Regarder ta tenue",
+        "result": "Un short, un maillot trempé de sueur, des crampons. Tu es petit à côté des autres, mais personne ne te quitte des yeux.",
+        "tier": 1,
+        "follow": {
+          "action": "Sentir ta jambe gauche",
+          "result": "C'est elle qui fait tout. Ta jambe droite ne sert presque qu'à te tenir debout."
+        }
+      },
+      {
+        "action": "Toucher ta barbe",
+        "result": "Une barbe bien taillée. Tu as la trentaine passée. Tu sais que c'est sans doute ta dernière chance.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter les tribunes",
+        "result": "Une moitié du stade chante sans arrêt, en espagnol. L'autre moitié retient son souffle.",
+        "tier": 1,
+        "follow": {
+          "action": "Regarder le ciel",
+          "result": "Pas de vent, pas de pluie. Un toit au-dessus des gradins. On est en décembre, et pourtant il fait doux."
+        }
+      },
+      {
+        "action": "Observer les maillots de ton équipe",
+        "result": "Des rayures verticales bleu ciel et blanches. Tout un pays d'Amérique du Sud a les yeux fixés sur toi.",
+        "tier": 2
+      },
+      {
+        "action": "Lire le tableau d'affichage",
+        "result": "Trois partout après la prolongation. En face, un jeune attaquant français vient de marquer trois buts.",
+        "tier": 2,
+        "follow": {
+          "action": "Regarder les adversaires",
+          "result": "Les champions du monde en titre, en bleu. Ils sont revenus de nulle part en deux minutes."
+        }
+      },
+      {
+        "action": "Te souvenir de ton club d'enfance",
+        "result": "Rosario, puis Barcelone à treize ans. Des années à tout gagner en club, mais jamais ce trophée-là.",
+        "tier": 2
+      },
+      {
+        "action": "Toucher ton brassard",
+        "result": "Tu es le capitaine. Tu as déjà marqué deux fois ce soir. Il ne manque plus que les tirs au but.",
+        "tier": 3,
+        "follow": {
+          "action": "Regarder le gardien de ton équipe",
+          "result": "Il vient d'arrêter un tir. Il danse, il provoque. Encore un penalty et c'est fini."
+        }
+      },
+      {
+        "action": "Compter tes Ballons d'or",
+        "result": "Sept. Personne n'en a autant. Mais il te manque une étoile pour être tout à fait en paix.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Regarder les tirs au but", "result": "Tu restes au milieu du terrain, bras sur les épaules de tes coéquipiers. Chaque tir te coupe le souffle, mais tu tiens.", "good": true, "effect": "insight" },
-      { "action": "Te disputer avec l'arbitre", "result": "Un carton jaune. Le stade siffle. Tu perds le fil.", "good": false, "effect": "heart" },
-      { "action": "Rester allongé sur la pelouse", "result": "Le temps passe. Les soigneurs attendent. Rien ne se décide.", "good": false, "effect": "time" }
+      {
+        "action": "Regarder les tirs au but",
+        "result": "Tu restes au milieu du terrain, bras sur les épaules de tes coéquipiers. Chaque tir te coupe le souffle, mais tu tiens.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Te disputer avec l'arbitre",
+        "result": "Un carton jaune. Le stade siffle. Tu perds le fil.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Rester allongé sur la pelouse",
+        "result": "Le temps passe. Les soigneurs attendent. Rien ne se décide.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Le bruit du stade monte d'un coup, puis retombe dans un silence total.",
@@ -52,19 +178,82 @@
   "sport_grand_public_3": {
     "opening": "Tu ouvres les yeux sous des projecteurs blancs. Une soirée de printemps, fraîche. Ton corps est sec, tendu, chaque muscle prêt à exploser.",
     "spots": [
-      { "action": "Regarder ton corps", "result": "Des cuisses énormes, un ventre dessiné, pas un gramme de trop. Tu as passé ta vie à le construire.", "tier": 1, "follow": { "action": "Passer la main dans tes cheveux", "result": "Ils sont courts sur les côtés, coiffés avec soin. Même en plein match, tu veux être impeccable." } },
-      { "action": "Écouter le public", "result": "Ce n'est pas ton public. Il siffle chaque fois que tu touches le ballon.", "tier": 1 },
-      { "action": "Toucher le gazon", "result": "Il est froid et légèrement humide. Les tribunes sont très proches du terrain, et très bruyantes.", "tier": 1, "follow": { "action": "Lever les yeux vers les gradins", "result": "Un stade moderne, assez compact, rempli de rayures noires et blanches." } },
-      { "action": "Regarder ton maillot", "result": "Blanc. Tu joues pour un club espagnol habitué aux grandes soirées européennes.", "tier": 2 },
-      { "action": "Lire le panneau du match", "result": "Quart de finale aller de la Ligue des champions, à Turin. Avril 2018. Tu as déjà marqué dès la troisième minute.", "tier": 2, "follow": { "action": "Te souvenir de ton île natale", "result": "Madère, au large du Portugal. Puis Lisbonne, Manchester, et Madrid." } },
-      { "action": "Regarder le gardien en face", "result": "Un monument italien, champion du monde. Il a des années de carrière derrière lui et il te connaît par cœur.", "tier": 2 },
-      { "action": "Toucher le chiffre dans ton dos", "result": "Un 7. Tu en as fait une marque, avec tes initiales.", "tier": 3 },
-      { "action": "Sauter vers un centre trop haut", "result": "Tu bascules en arrière, les deux pieds en l'air, et tu frappes en ciseaux retourné. Le ballon file au fond. Le stade adverse se lève et t'applaudit.", "tier": 3, "follow": { "action": "Écouter les applaudissements", "result": "Les supporters qui te sifflaient t'ovationnent. Tu lèves la main vers eux, touché." } }
+      {
+        "action": "Regarder ton corps",
+        "result": "Des cuisses énormes, un ventre dessiné, pas un gramme de trop. Tu as passé ta vie à le construire.",
+        "tier": 1,
+        "follow": {
+          "action": "Passer la main dans tes cheveux",
+          "result": "Ils sont courts sur les côtés, coiffés avec soin. Même en plein match, tu veux être impeccable."
+        }
+      },
+      {
+        "action": "Écouter le public",
+        "result": "Ce n'est pas ton public. Il siffle chaque fois que tu touches le ballon.",
+        "tier": 1
+      },
+      {
+        "action": "Toucher le gazon",
+        "result": "Il est froid et légèrement humide. Les tribunes sont très proches du terrain, et très bruyantes.",
+        "tier": 1,
+        "follow": {
+          "action": "Lever les yeux vers les gradins",
+          "result": "Un stade moderne, assez compact, rempli de rayures noires et blanches."
+        }
+      },
+      {
+        "action": "Regarder ton maillot",
+        "result": "Blanc. Tu joues pour un club espagnol habitué aux grandes soirées européennes.",
+        "tier": 2
+      },
+      {
+        "action": "Lire le panneau du match",
+        "result": "Quart de finale aller de la Ligue des champions, à Turin. Avril 2018. Tu as déjà marqué dès la troisième minute.",
+        "tier": 2,
+        "follow": {
+          "action": "Te souvenir de ton île natale",
+          "result": "Madère, au large du Portugal. Puis Lisbonne, Manchester, et Madrid."
+        }
+      },
+      {
+        "action": "Regarder le gardien en face",
+        "result": "Un monument italien, champion du monde. Il a des années de carrière derrière lui et il te connaît par cœur.",
+        "tier": 2
+      },
+      {
+        "action": "Toucher le chiffre dans ton dos",
+        "result": "Un 7. Tu en as fait une marque, avec tes initiales.",
+        "tier": 3
+      },
+      {
+        "action": "Sauter vers un centre trop haut",
+        "result": "Tu bascules en arrière, les deux pieds en l'air, et tu frappes en ciseaux retourné. Le ballon file au fond. Le stade adverse se lève et t'applaudit.",
+        "tier": 3,
+        "follow": {
+          "action": "Écouter les applaudissements",
+          "result": "Les supporters qui te sifflaient t'ovationnent. Tu lèves la main vers eux, touché."
+        }
+      }
     ],
     "risks": [
-      { "action": "Faire ta célébration habituelle", "result": "Tu sautes, tu tournes, tu atterris jambes écartées en criant. Tes coéquipiers te rejoignent en riant.", "good": true, "effect": "insight" },
-      { "action": "Tenter un dribble de trop", "result": "Le défenseur te prend le ballon et te fait tomber lourdement.", "good": false, "effect": "heart" },
-      { "action": "Râler après un coéquipier", "result": "Tu gesticules, tu perds de précieuses secondes.", "good": false, "effect": "time" }
+      {
+        "action": "Faire ta célébration habituelle",
+        "result": "Tu sautes, tu tournes, tu atterris jambes écartées en criant. Tes coéquipiers te rejoignent en riant.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Tenter un dribble de trop",
+        "result": "Le défenseur te prend le ballon et te fait tomber lourdement.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Râler après un coéquipier",
+        "result": "Tu gesticules, tu perds de précieuses secondes.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Un centre part de la droite, un peu trop haut.",
@@ -77,19 +266,82 @@
   "sport_grand_public_4": {
     "opening": "Tu ouvres les yeux dans un vacarme incroyable. Il fait chaud et moite, un orage menace. Tu te sens jeune, très jeune, et terriblement rapide.",
     "spots": [
-      { "action": "Regarder tes jambes", "result": "Fines, nerveuses, prêtes à démarrer. Tu sens que personne ne peut te suivre sur vingt mètres.", "tier": 1, "follow": { "action": "Sentir ton cœur", "result": "Il bat vite, mais tu souris. Tu as l'insouciance de quelqu'un qui n'a pas encore vingt ans." } },
-      { "action": "Écouter les supporters", "result": "Des chants dans plusieurs langues. Tu reconnais ta propre langue, quelque part à gauche.", "tier": 1 },
-      { "action": "Toucher ta tête", "result": "Le crâne rasé de près. Le visage encore enfantin.", "tier": 1 },
-      { "action": "Regarder ton maillot", "result": "Bleu, avec un coq et une étoile au-dessus. Ton pays court après sa deuxième.", "tier": 2, "follow": { "action": "Observer l'adversaire", "result": "Des damiers rouges et blancs. Une petite nation qui sort de trois prolongations d'affilée." } },
-      { "action": "Lire le nom du stade", "result": "Un immense stade de Moscou, en juillet 2018. La finale.", "tier": 2 },
-      { "action": "Te rappeler ton enfance", "result": "Bondy, en banlieue parisienne. Un père entraîneur, des posters d'idoles plein ta chambre.", "tier": 2, "follow": { "action": "Repenser au huitième de finale", "result": "Deux buts contre l'Argentine, et un sprint de soixante mètres dont tout le monde parle encore." } },
-      { "action": "Recevoir le ballon à l'entrée de la surface", "result": "Tu fais un crochet, tu frappes à ras de terre. Le gardien est battu. Quatre à un.", "tier": 3 },
-      { "action": "Faire ta célébration", "result": "Bras croisés sur la poitrine, mains sous les aisselles, regard fixe. Ton petit frère imite ça à la maison.", "tier": 3 }
+      {
+        "action": "Regarder tes jambes",
+        "result": "Fines, nerveuses, prêtes à démarrer. Tu sens que personne ne peut te suivre sur vingt mètres.",
+        "tier": 1,
+        "follow": {
+          "action": "Sentir ton cœur",
+          "result": "Il bat vite, mais tu souris. Tu as l'insouciance de quelqu'un qui n'a pas encore vingt ans."
+        }
+      },
+      {
+        "action": "Écouter les supporters",
+        "result": "Des chants dans plusieurs langues. Tu reconnais ta propre langue, quelque part à gauche.",
+        "tier": 1
+      },
+      {
+        "action": "Toucher ta tête",
+        "result": "Le crâne rasé de près. Le visage encore enfantin.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder ton maillot",
+        "result": "Bleu, avec un coq et une étoile au-dessus. Ton pays court après sa deuxième.",
+        "tier": 2,
+        "follow": {
+          "action": "Observer l'adversaire",
+          "result": "Des damiers rouges et blancs. Une petite nation qui sort de trois prolongations d'affilée."
+        }
+      },
+      {
+        "action": "Lire le nom du stade",
+        "result": "Un immense stade de Moscou, en juillet 2018. La finale.",
+        "tier": 2,
+        "follow": {
+          "action": "Regarder le meneur adverse",
+          "result": "Un milieu croate élégant, qui sera élu meilleur joueur du tournoi. C'est lui qu'il faut surveiller."
+        }
+      },
+      {
+        "action": "Te rappeler ton enfance",
+        "result": "Bondy, en banlieue parisienne. Un père entraîneur, des posters d'idoles plein ta chambre.",
+        "tier": 2,
+        "follow": {
+          "action": "Repenser au huitième de finale",
+          "result": "Deux buts contre l'Argentine, et un sprint de soixante mètres dont tout le monde parle encore."
+        }
+      },
+      {
+        "action": "Recevoir le ballon à l'entrée de la surface",
+        "result": "Tu fais un crochet, tu frappes à ras de terre. Le gardien est battu. Quatre à un.",
+        "tier": 3
+      },
+      {
+        "action": "Faire ta célébration",
+        "result": "Bras croisés sur la poitrine, mains sous les aisselles, regard fixe. Ton petit frère imite ça à la maison.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Partir en contre dans le dos des défenseurs", "result": "Personne ne te rattrape. Tu sens le match t'appartenir.", "good": true, "effect": "insight" },
-      { "action": "Plonger dans la surface", "result": "L'arbitre ne siffle pas. Tu te relèves en boitant.", "good": false, "effect": "heart" },
-      { "action": "Garder le ballon près du poteau de corner", "result": "Tu fais tourner le chrono, mais pour toi aussi le temps passe.", "good": false, "effect": "time" }
+      {
+        "action": "Partir en contre dans le dos des défenseurs",
+        "result": "Personne ne te rattrape. Tu sens le match t'appartenir.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Plonger dans la surface",
+        "result": "L'arbitre ne siffle pas. Tu te relèves en boitant.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Garder le ballon près du poteau de corner",
+        "result": "Tu fais tourner le chrono, mais pour toi aussi le temps passe.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Le ciel s'assombrit au-dessus du toit du stade.",
@@ -102,19 +354,82 @@
   "sport_grand_public_5": {
     "opening": "Tu ouvres les yeux sur une pelouse un peu grasse. Le ciel est gris et l'air frais pour un mois de juin. Tu es tout jeune, presque un enfant, et tu as le trac.",
     "spots": [
-      { "action": "Regarder tes chaussures", "result": "Du cuir épais, des crampons cloués. Un ballon lourd, avec de grosses coutures.", "tier": 1, "follow": { "action": "Toucher le ballon", "result": "Il est dur comme du bois. Une tête dessus et tu sens tout ton crâne résonner." } },
-      { "action": "Écouter le public", "result": "Des applaudissements polis, des drapeaux qui claquent. Une langue nordique que tu ne comprends pas.", "tier": 1 },
-      { "action": "Sentir ton âge", "result": "Dix-sept ans. Ton corps est mince, ton genou encore fragile.", "tier": 1 },
-      { "action": "Regarder ton maillot", "result": "Bleu. Ce n'est pas votre couleur habituelle : l'adversaire joue en jaune, alors vous avez changé.", "tier": 2, "follow": { "action": "Observer tes coéquipiers", "result": "Un ailier aux jambes arquées qui dribble tout le monde, un meneur élégant, un avant-centre puissant. Tous parlent portugais." } },
-      { "action": "Lire le programme du match", "result": "Finale de la Coupe du monde 1958, en Suède, face au pays hôte.", "tier": 2 },
-      { "action": "Te rappeler ton père", "result": "Il a pleuré quand ton pays a perdu la finale de 1950, à domicile. Tu lui avais promis de gagner un jour cette coupe.", "tier": 2 },
-      { "action": "Contrôler un centre de la poitrine", "result": "Tu lobes le défenseur d'un petit coup de pied, puis tu reprends de volée avant que le ballon touche le sol. Le gardien n'a rien vu.", "tier": 3, "follow": { "action": "Marquer encore en fin de match", "result": "Une tête lobée, cinq à deux. Puis tu t'effondres en larmes sur la pelouse." } },
-      { "action": "Regarder ton numéro", "result": "Un 10. Un numéro donné presque au hasard, qui deviendra mythique grâce à toi.", "tier": 3 }
+      {
+        "action": "Regarder tes chaussures",
+        "result": "Du cuir épais, des crampons cloués. Un ballon lourd, avec de grosses coutures.",
+        "tier": 1,
+        "follow": {
+          "action": "Toucher le ballon",
+          "result": "Il est dur comme du bois. Une tête dessus et tu sens tout ton crâne résonner."
+        }
+      },
+      {
+        "action": "Écouter le public",
+        "result": "Des applaudissements polis, des drapeaux qui claquent. Une langue nordique que tu ne comprends pas.",
+        "tier": 1
+      },
+      {
+        "action": "Sentir ton âge",
+        "result": "Dix-sept ans. Ton corps est mince, ton genou encore fragile.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder ton maillot",
+        "result": "Bleu. Ce n'est pas votre couleur habituelle : l'adversaire joue en jaune, alors vous avez changé.",
+        "tier": 2,
+        "follow": {
+          "action": "Observer tes coéquipiers",
+          "result": "Un ailier aux jambes arquées qui dribble tout le monde, un meneur élégant, un avant-centre puissant. Tous parlent portugais."
+        }
+      },
+      {
+        "action": "Lire le programme du match",
+        "result": "Finale de la Coupe du monde 1958, en Suède, face au pays hôte.",
+        "tier": 2,
+        "follow": {
+          "action": "Compter tes buts du tournoi",
+          "result": "Un triplé en demi-finale contre la France. À dix-sept ans, le monde entier te découvre."
+        }
+      },
+      {
+        "action": "Te rappeler ton père",
+        "result": "Il a pleuré quand ton pays a perdu la finale de 1950, à domicile. Tu lui avais promis de gagner un jour cette coupe.",
+        "tier": 2
+      },
+      {
+        "action": "Contrôler un centre de la poitrine",
+        "result": "Tu lobes le défenseur d'un petit coup de pied, puis tu reprends de volée avant que le ballon touche le sol. Le gardien n'a rien vu.",
+        "tier": 3,
+        "follow": {
+          "action": "Marquer encore en fin de match",
+          "result": "Une tête lobée, cinq à deux. Puis tu t'effondres en larmes sur la pelouse."
+        }
+      },
+      {
+        "action": "Regarder ton numéro",
+        "result": "Un 10. Un numéro donné presque au hasard, qui deviendra mythique grâce à toi.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Pleurer sur l'épaule d'un coéquipier", "result": "On te serre fort. Ils savent tous ce que ce moment représente.", "good": true, "effect": "insight" },
-      { "action": "Forcer sur ton genou", "result": "Une douleur sèche te rappelle qu'il n'est pas encore guéri.", "good": false, "effect": "heart" },
-      { "action": "Te perdre dans la foule après le match", "result": "Tout le monde te serre la main. Tu ne retrouves plus le vestiaire.", "good": false, "effect": "time" }
+      {
+        "action": "Pleurer sur l'épaule d'un coéquipier",
+        "result": "On te serre fort. Ils savent tous ce que ce moment représente.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Forcer sur ton genou",
+        "result": "Une douleur sèche te rappelle qu'il n'est pas encore guéri.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Te perdre dans la foule après le match",
+        "result": "Tout le monde te serre la main. Tu ne retrouves plus le vestiaire.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "L'équipe adverse ouvre le score dès les premières minutes.",
@@ -127,19 +442,82 @@
   "sport_grand_public_6": {
     "opening": "Tu ouvres les yeux sous un soleil écrasant. Il est midi, l'air est sec et rare. Tu es petit, trapu, et tu sens une rage tranquille au fond de toi.",
     "spots": [
-      { "action": "Respirer", "result": "L'air manque un peu. Tu es en altitude, très haut, et chaque sprint te brûle les poumons.", "tier": 1, "follow": { "action": "Regarder les gradins", "result": "Un stade gigantesque, en anneau de béton, plein à craquer. Plus de cent mille personnes." } },
-      { "action": "Regarder tes jambes", "result": "Des cuisses épaisses, un centre de gravité très bas. Tu tiens debout quand les autres tombent.", "tier": 1 },
-      { "action": "Toucher tes cheveux", "result": "Bouclés, noirs, épais. Ils collent à ton front sous la chaleur.", "tier": 1 },
-      { "action": "Regarder ton maillot", "result": "Bleu foncé, acheté en vitesse dans la ville parce que l'autre tenue était trop lourde sous ce soleil.", "tier": 2, "follow": { "action": "Observer l'adversaire", "result": "Des maillots blancs. Ce pays et le tien se sont fait la guerre pour des îles, quatre ans plus tôt." } },
-      { "action": "Lire le programme", "result": "Quart de finale de la Coupe du monde 1986, au Mexique.", "tier": 2 },
-      { "action": "Te rappeler d'où tu viens", "result": "Un bidonville de Buenos Aires. Aujourd'hui, tu joues à Naples, et tu es capitaine de ton pays.", "tier": 2 },
-      { "action": "Sauter face au gardien", "result": "Il est bien plus grand que toi. Le ballon finit au fond, mais pas vraiment avec la tête. L'arbitre accorde le but.", "tier": 3 },
-      { "action": "Prendre le ballon dans ta moitié de terrain", "result": "Tu pivotes, tu accélères. Un, deux, trois, quatre, cinq adversaires effacés, puis le gardien. Le but du siècle.", "tier": 3, "follow": { "action": "Écouter le commentateur", "result": "Il hurle, il pleure, il te compare à un cerf-volant cosmique." } }
+      {
+        "action": "Respirer",
+        "result": "L'air manque un peu. Tu es en altitude, très haut, et chaque sprint te brûle les poumons.",
+        "tier": 1,
+        "follow": {
+          "action": "Regarder les gradins",
+          "result": "Un stade gigantesque, en anneau de béton, plein à craquer. Plus de cent mille personnes."
+        }
+      },
+      {
+        "action": "Regarder tes jambes",
+        "result": "Des cuisses épaisses, un centre de gravité très bas. Tu tiens debout quand les autres tombent.",
+        "tier": 1
+      },
+      {
+        "action": "Toucher tes cheveux",
+        "result": "Bouclés, noirs, épais. Ils collent à ton front sous la chaleur.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder ton maillot",
+        "result": "Bleu foncé, acheté en vitesse dans la ville parce que l'autre tenue était trop lourde sous ce soleil.",
+        "tier": 2,
+        "follow": {
+          "action": "Observer l'adversaire",
+          "result": "Des maillots blancs. Ce pays et le tien se sont fait la guerre pour des îles, quatre ans plus tôt."
+        }
+      },
+      {
+        "action": "Lire le programme",
+        "result": "Quart de finale de la Coupe du monde 1986, au Mexique.",
+        "tier": 2,
+        "follow": {
+          "action": "Penser à ton club",
+          "result": "À Naples, on te vénère déjà. Un an plus tard, tu y offriras le premier titre de champion d'Italie."
+        }
+      },
+      {
+        "action": "Te rappeler d'où tu viens",
+        "result": "Un bidonville de Buenos Aires. Aujourd'hui, tu joues à Naples, et tu es capitaine de ton pays.",
+        "tier": 2
+      },
+      {
+        "action": "Sauter face au gardien",
+        "result": "Il est bien plus grand que toi. Le ballon finit au fond, mais pas vraiment avec la tête. L'arbitre accorde le but.",
+        "tier": 3
+      },
+      {
+        "action": "Prendre le ballon dans ta moitié de terrain",
+        "result": "Tu pivotes, tu accélères. Un, deux, trois, quatre, cinq adversaires effacés, puis le gardien. Le but du siècle.",
+        "tier": 3,
+        "follow": {
+          "action": "Écouter le commentateur",
+          "result": "Il hurle, il pleure, il te compare à un cerf-volant cosmique."
+        }
+      }
     ],
     "risks": [
-      { "action": "Garder le ballon collé au pied gauche", "result": "Personne ne peut te le prendre. Le jeu s'ouvre devant toi.", "good": true, "effect": "insight" },
-      { "action": "Encaisser un tacle par derrière", "result": "Tu roules au sol. Ta cheville te lance.", "good": false, "effect": "heart" },
-      { "action": "Répondre aux sifflets", "result": "Tu perds ton calme et de précieuses minutes.", "good": false, "effect": "time" }
+      {
+        "action": "Garder le ballon collé au pied gauche",
+        "result": "Personne ne peut te le prendre. Le jeu s'ouvre devant toi.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Encaisser un tacle par derrière",
+        "result": "Tu roules au sol. Ta cheville te lance.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Répondre aux sifflets",
+        "result": "Tu perds ton calme et de précieuses minutes.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "La chaleur fait trembler l'air au-dessus de la pelouse.",
@@ -152,19 +530,82 @@
   "sport_grand_public_7": {
     "opening": "Tu ouvres les yeux sur une piste rouge. Le soir tombe, l'air est doux. Un stade entier retient son souffle, et toi, tu as envie de rire.",
     "spots": [
-      { "action": "Regarder tes jambes", "result": "Interminables. Tu es bien plus grand que les autres autour de toi.", "tier": 1, "follow": { "action": "Sentir ta foulée", "result": "Immense. Là où les autres font quarante-cinq pas, tu en fais à peine plus de quarante." } },
-      { "action": "Regarder tes pieds", "result": "Des pointes légères, couleur vive. Tes pieds sont posés contre des blocs de départ.", "tier": 1 },
-      { "action": "Écouter le silence", "result": "Un starter, un micro, des dizaines de milliers de gens qui ne bougent plus.", "tier": 1, "follow": { "action": "Tourner la tête", "result": "Sept autres coureurs, très concentrés. Toi, tu fais un clin d'œil à la caméra." } },
-      { "action": "Regarder ta tenue", "result": "Jaune et vert. Ton île des Caraïbes produit des sprinteurs à la chaîne.", "tier": 2 },
-      { "action": "Lire le tableau", "result": "Championnats du monde d'athlétisme, Berlin, août 2009. Finale du 100 mètres.", "tier": 2, "follow": { "action": "Te rappeler l'an dernier", "result": "Aux Jeux de Pékin, tu as gagné en ralentissant avant la ligne, un lacet défait. Record du monde quand même." } },
-      { "action": "Observer ton rival américain", "result": "Il est en grande forme, il a couru très vite toute la saison. Il sera deuxième.", "tier": 2 },
-      { "action": "Regarder le chronomètre après la course", "result": "9,58 secondes. Personne n'a jamais couru aussi vite. Personne ne fera mieux pendant longtemps.", "tier": 3 },
-      { "action": "Faire ton geste fétiche", "result": "Un bras tendu vers le ciel, l'autre replié, comme un archer qui décoche un éclair.", "tier": 3, "follow": { "action": "Aller vers la mascotte", "result": "Un ours en peluche géant. Vous dansez ensemble devant les photographes." } }
+      {
+        "action": "Regarder tes jambes",
+        "result": "Interminables. Tu es bien plus grand que les autres autour de toi.",
+        "tier": 1,
+        "follow": {
+          "action": "Sentir ta foulée",
+          "result": "Immense. Là où les autres font quarante-cinq pas, tu en fais à peine plus de quarante."
+        }
+      },
+      {
+        "action": "Regarder tes pieds",
+        "result": "Des pointes légères, couleur vive. Tes pieds sont posés contre des blocs de départ.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter le silence",
+        "result": "Un starter, un micro, des dizaines de milliers de gens qui ne bougent plus.",
+        "tier": 1,
+        "follow": {
+          "action": "Tourner la tête",
+          "result": "Sept autres coureurs, très concentrés. Toi, tu fais un clin d'œil à la caméra."
+        }
+      },
+      {
+        "action": "Regarder ta tenue",
+        "result": "Jaune et vert. Ton île des Caraïbes produit des sprinteurs à la chaîne.",
+        "tier": 2
+      },
+      {
+        "action": "Lire le tableau",
+        "result": "Championnats du monde d'athlétisme, Berlin, août 2009. Finale du 100 mètres.",
+        "tier": 2,
+        "follow": {
+          "action": "Te rappeler l'an dernier",
+          "result": "Aux Jeux de Pékin, tu as gagné en ralentissant avant la ligne, un lacet défait. Record du monde quand même."
+        }
+      },
+      {
+        "action": "Observer ton rival américain",
+        "result": "Il est en grande forme, il a couru très vite toute la saison. Il sera deuxième.",
+        "tier": 2
+      },
+      {
+        "action": "Regarder le chronomètre après la course",
+        "result": "9,58 secondes. Personne n'a jamais couru aussi vite. Personne ne fera mieux pendant longtemps.",
+        "tier": 3
+      },
+      {
+        "action": "Faire ton geste fétiche",
+        "result": "Un bras tendu vers le ciel, l'autre replié, comme un archer qui décoche un éclair.",
+        "tier": 3,
+        "follow": {
+          "action": "Aller vers la mascotte",
+          "result": "Un ours en peluche géant. Vous dansez ensemble devant les photographes."
+        }
+      }
     ],
     "risks": [
-      { "action": "Partir avant le coup de feu", "result": "Faux départ. Une seule erreur et c'est l'élimination. Tu frôles la catastrophe.", "good": false, "effect": "heart" },
-      { "action": "Rester détendu dans les blocs", "result": "Tu plaisantes, tu respires. Ton corps est prêt.", "good": true, "effect": "insight" },
-      { "action": "Faire le show trop longtemps", "result": "Le juge te rappelle à l'ordre, on attend tout le monde.", "good": false, "effect": "time" }
+      {
+        "action": "Partir avant le coup de feu",
+        "result": "Faux départ. Une seule erreur et c'est l'élimination. Tu frôles la catastrophe.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Rester détendu dans les blocs",
+        "result": "Tu plaisantes, tu respires. Ton corps est prêt.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Faire le show trop longtemps",
+        "result": "Le juge te rappelle à l'ordre, on attend tout le monde.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Une voix demande le silence dans plusieurs langues.",
@@ -177,19 +618,82 @@
   "sport_grand_public_8": {
     "opening": "Tu ouvres les yeux dans un grand stade ouvert. La fin d'été est chaude et humide. Quelque chose cliquette doucement à chaque mouvement de ta tête.",
     "spots": [
-      { "action": "Toucher tes cheveux", "result": "Des tresses fines, ornées de perles blanches. Elles s'entrechoquent quand tu bouges.", "tier": 1, "follow": { "action": "Regarder tes bras", "result": "Puissants, musclés. Tu frappes plus fort que presque tout le monde." } },
-      { "action": "Regarder ce que tu tiens", "result": "Une raquette, le manche serré dans ta main droite. Une balle jaune dans l'autre.", "tier": 1 },
-      { "action": "Écouter le public", "result": "Des milliers de voix, des avions qui passent au-dessus. Une grande ville bruyante tout autour.", "tier": 1 },
-      { "action": "Regarder le sol", "result": "Une surface dure, bleue et verte. Les rebonds sont rapides.", "tier": 2, "follow": { "action": "Lire le tableau", "result": "Finale de l'US Open 1999, à New York. Ton adversaire est numéro un mondial." } },
-      { "action": "Sentir ton âge", "result": "Dix-sept ans. Tu es encore une adolescente, et tu joues la finale d'un tournoi du Grand Chelem.", "tier": 2 },
-      { "action": "Chercher ta famille dans les tribunes", "result": "Ton père, ton entraîneur depuis toujours, qui vous a appris à jouer sur les courts publics de Compton.", "tier": 2 },
-      { "action": "Regarder ta sœur", "result": "Ta grande sœur est là aussi. Joueuse de haut niveau, elle a perdu en demi-finale. Elle rêvait que l'une de vous deux gagne.", "tier": 3, "follow": { "action": "Repenser à l'histoire", "result": "Aucune joueuse noire n'a gagné un tournoi du Grand Chelem en simple depuis 1958." } },
-      { "action": "Gagner la balle de match", "result": "Un dernier point, et c'est fini. Tu portes tes mains à ton visage, incrédule.", "tier": 3 }
+      {
+        "action": "Toucher tes cheveux",
+        "result": "Des tresses fines, ornées de perles blanches. Elles s'entrechoquent quand tu bouges.",
+        "tier": 1,
+        "follow": {
+          "action": "Regarder tes bras",
+          "result": "Puissants, musclés. Tu frappes plus fort que presque tout le monde."
+        }
+      },
+      {
+        "action": "Regarder ce que tu tiens",
+        "result": "Une raquette, le manche serré dans ta main droite. Une balle jaune dans l'autre.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter le public",
+        "result": "Des milliers de voix, des avions qui passent au-dessus. Une grande ville bruyante tout autour.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder le sol",
+        "result": "Une surface dure, bleue et verte. Les rebonds sont rapides.",
+        "tier": 2,
+        "follow": {
+          "action": "Lire le tableau",
+          "result": "Finale de l'US Open 1999, à New York. Ton adversaire est numéro un mondial."
+        }
+      },
+      {
+        "action": "Sentir ton âge",
+        "result": "Dix-sept ans. Tu es encore une adolescente, et tu joues la finale d'un tournoi du Grand Chelem.",
+        "tier": 2,
+        "follow": {
+          "action": "Repenser aux tours précédents",
+          "result": "Tu as battu deux anciennes numéros un mondiales pour arriver jusqu'ici."
+        }
+      },
+      {
+        "action": "Chercher ta famille dans les tribunes",
+        "result": "Ton père, ton entraîneur depuis toujours, qui vous a appris à jouer sur les courts publics de Compton.",
+        "tier": 2
+      },
+      {
+        "action": "Regarder ta sœur",
+        "result": "Ta grande sœur est là aussi. Joueuse de haut niveau, elle a perdu en demi-finale. Elle rêvait que l'une de vous deux gagne.",
+        "tier": 3,
+        "follow": {
+          "action": "Repenser à l'histoire",
+          "result": "Aucune joueuse noire n'a gagné un tournoi du Grand Chelem en simple depuis 1958."
+        }
+      },
+      {
+        "action": "Gagner la balle de match",
+        "result": "Un dernier point, et c'est fini. Tu portes tes mains à ton visage, incrédule.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Servir le plus fort possible", "result": "Un ace. L'adversaire n'a même pas bougé.", "good": true, "effect": "insight" },
-      { "action": "Contester un appel de ligne", "result": "Tu t'énerves, ta concentration s'envole.", "good": false, "effect": "heart" },
-      { "action": "Ralentir entre les points", "result": "L'arbitre te rappelle le temps réglementaire.", "good": false, "effect": "time" }
+      {
+        "action": "Servir le plus fort possible",
+        "result": "Un ace. L'adversaire n'a même pas bougé.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Contester un appel de ligne",
+        "result": "Tu t'énerves, ta concentration s'envole.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Ralentir entre les points",
+        "result": "L'arbitre te rappelle le temps réglementaire.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Un avion passe très bas au-dessus du stade.",
@@ -202,19 +706,82 @@
   "sport_grand_public_9": {
     "opening": "Tu ouvres les yeux sur un gazon parfaitement tondu. Il fait gris et doux. Autour, un silence poli, coupé de temps en temps par des applaudissements feutrés.",
     "spots": [
-      { "action": "Regarder ta tenue", "result": "Entièrement blanche. Ici, c'est la règle : pas de couleur.", "tier": 1, "follow": { "action": "Toucher ton front", "result": "Un bandeau blanc retient tes cheveux mi-longs." } },
-      { "action": "Sentir l'odeur du terrain", "result": "L'herbe fraîchement coupée. Une odeur de fraises et de crème vient des allées.", "tier": 1 },
-      { "action": "Regarder ta main", "result": "Elle tient une raquette avec une souplesse parfaite. Le geste semble ne te coûter aucun effort.", "tier": 1 },
-      { "action": "Faire un revers", "result": "À une main, ample et élégant. Les puristes du public murmurent.", "tier": 2, "follow": { "action": "Regarder ton adversaire", "result": "Un grand Australien au service énorme. Il ne sera pas champion aujourd'hui." } },
-      { "action": "Lire le tableau", "result": "Finale de Wimbledon, juillet 2003.", "tier": 2 },
-      { "action": "Te souvenir de ton passé", "result": "Ramasseur de balles dans ta ville, Bâle. Un adolescent colérique qui jetait sa raquette.", "tier": 2 },
-      { "action": "Gagner le dernier point", "result": "Tu tombes à genoux sur l'herbe. À 21 ans, tu viens de gagner ton premier titre du Grand Chelem.", "tier": 3, "follow": { "action": "Écouter ton cœur", "result": "Tu pleures sans pouvoir t'arrêter. Ce ne sera pas la dernière fois sur ce gazon." } },
-      { "action": "Regarder le drapeau dans les tribunes", "result": "Rouge, avec une croix blanche. Tout un petit pays alpin est derrière toi.", "tier": 3 }
+      {
+        "action": "Regarder ta tenue",
+        "result": "Entièrement blanche. Ici, c'est la règle : pas de couleur.",
+        "tier": 1,
+        "follow": {
+          "action": "Toucher ton front",
+          "result": "Un bandeau blanc retient tes cheveux mi-longs."
+        }
+      },
+      {
+        "action": "Sentir l'odeur du terrain",
+        "result": "L'herbe fraîchement coupée. Une odeur de fraises et de crème vient des allées.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder ta main",
+        "result": "Elle tient une raquette avec une souplesse parfaite. Le geste semble ne te coûter aucun effort.",
+        "tier": 1
+      },
+      {
+        "action": "Faire un revers",
+        "result": "À une main, ample et élégant. Les puristes du public murmurent.",
+        "tier": 2,
+        "follow": {
+          "action": "Regarder ton adversaire",
+          "result": "Un grand Australien au service énorme. Il ne sera pas champion aujourd'hui."
+        }
+      },
+      {
+        "action": "Lire le tableau",
+        "result": "Finale de Wimbledon, juillet 2003.",
+        "tier": 2,
+        "follow": {
+          "action": "Regarder le trophée",
+          "result": "Une coupe dorée posée près du court. Ton nom n'y est pas encore gravé."
+        }
+      },
+      {
+        "action": "Te souvenir de ton passé",
+        "result": "Ramasseur de balles dans ta ville, Bâle. Un adolescent colérique qui jetait sa raquette.",
+        "tier": 2
+      },
+      {
+        "action": "Gagner le dernier point",
+        "result": "Tu tombes à genoux sur l'herbe. À 21 ans, tu viens de gagner ton premier titre du Grand Chelem.",
+        "tier": 3,
+        "follow": {
+          "action": "Écouter ton cœur",
+          "result": "Tu pleures sans pouvoir t'arrêter. Ce ne sera pas la dernière fois sur ce gazon."
+        }
+      },
+      {
+        "action": "Regarder le drapeau dans les tribunes",
+        "result": "Rouge, avec une croix blanche. Tout un petit pays alpin est derrière toi.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Monter au filet", "result": "Une volée amortie parfaite. Le public se lève.", "good": true, "effect": "insight" },
-      { "action": "Jeter ta raquette par terre", "result": "Ton vieux démon revient. Le public désapprouve, tu te sens honteux.", "good": false, "effect": "heart" },
-      { "action": "Attendre que la pluie cesse", "result": "On bâche le court. Le temps s'étire.", "good": false, "effect": "time" }
+      {
+        "action": "Monter au filet",
+        "result": "Une volée amortie parfaite. Le public se lève.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Jeter ta raquette par terre",
+        "result": "Ton vieux démon revient. Le public désapprouve, tu te sens honteux.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Attendre que la pluie cesse",
+        "result": "On bâche le court. Le temps s'étire.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Des applaudissements feutrés saluent un échange superbe.",
@@ -227,19 +794,82 @@
   "sport_grand_public_10": {
     "opening": "Tu ouvres les yeux sous un soleil de début d'été. Une poussière orange colle à tes chaussures et à tes chaussettes. Ton corps bouillonne d'énergie.",
     "spots": [
-      { "action": "Regarder tes bras", "result": "Nus et très musclés. Ton maillot est sans manches.", "tier": 1, "follow": { "action": "Regarder ton pantalon", "result": "Un pantacourt blanc qui s'arrête sous le genou. Un style que personne ne porte, à part toi." } },
-      { "action": "Sentir ta main gauche", "result": "C'est elle qui tient la raquette, alors que tu écris de la main droite.", "tier": 1 },
-      { "action": "Toucher ton bandeau", "result": "Il retient des cheveux longs, trempés de sueur.", "tier": 1 },
-      { "action": "Gratter le sol", "result": "De la brique pilée rouge. Les glissades y sont longues, les échanges interminables.", "tier": 2, "follow": { "action": "Lire le tableau", "result": "Roland-Garros 2005, la finale. C'est ta première participation au tournoi." } },
-      { "action": "Te rappeler ton anniversaire", "result": "Tu as eu dix-neuf ans en pleine demi-finale, contre le numéro un mondial. Et tu l'as battu.", "tier": 2 },
-      { "action": "Penser à ton île", "result": "Majorque. Ton oncle t'entraîne depuis que tu es tout petit.", "tier": 2 },
-      { "action": "Faire un coup droit lifté", "result": "La balle tourne si vite qu'elle rebondit à hauteur d'épaule. Ton adversaire argentin recule, recule encore.", "tier": 3 },
-      { "action": "Réussir la balle de match", "result": "Tu t'écroules dos sur la terre rouge, couvert de poussière. Ce sera ta maison pour les vingt prochaines années.", "tier": 3, "follow": { "action": "Grimper vers ta famille", "result": "Tu escalades les tribunes pour embrasser les tiens." } }
+      {
+        "action": "Regarder tes bras",
+        "result": "Nus et très musclés. Ton maillot est sans manches.",
+        "tier": 1,
+        "follow": {
+          "action": "Regarder ton pantalon",
+          "result": "Un pantacourt blanc qui s'arrête sous le genou. Un style que personne ne porte, à part toi."
+        }
+      },
+      {
+        "action": "Sentir ta main gauche",
+        "result": "C'est elle qui tient la raquette, alors que tu écris de la main droite.",
+        "tier": 1
+      },
+      {
+        "action": "Toucher ton bandeau",
+        "result": "Il retient des cheveux longs, trempés de sueur.",
+        "tier": 1
+      },
+      {
+        "action": "Gratter le sol",
+        "result": "De la brique pilée rouge. Les glissades y sont longues, les échanges interminables.",
+        "tier": 2,
+        "follow": {
+          "action": "Lire le tableau",
+          "result": "Roland-Garros 2005, la finale. C'est ta première participation au tournoi."
+        }
+      },
+      {
+        "action": "Te rappeler ton anniversaire",
+        "result": "Tu as eu dix-neuf ans en pleine demi-finale, contre le numéro un mondial. Et tu l'as battu.",
+        "tier": 2,
+        "follow": {
+          "action": "Repenser à la demi-finale",
+          "result": "Ton adversaire suisse, élégant, était numéro un mondial. Tu l'as battu en quatre sets."
+        }
+      },
+      {
+        "action": "Penser à ton île",
+        "result": "Majorque. Ton oncle t'entraîne depuis que tu es tout petit.",
+        "tier": 2
+      },
+      {
+        "action": "Faire un coup droit lifté",
+        "result": "La balle tourne si vite qu'elle rebondit à hauteur d'épaule. Ton adversaire argentin recule, recule encore.",
+        "tier": 3
+      },
+      {
+        "action": "Réussir la balle de match",
+        "result": "Tu t'écroules dos sur la terre rouge, couvert de poussière. Ce sera ta maison pour les vingt prochaines années.",
+        "tier": 3,
+        "follow": {
+          "action": "Grimper vers ta famille",
+          "result": "Tu escalades les tribunes pour embrasser les tiens."
+        }
+      }
     ],
     "risks": [
-      { "action": "Remettre tes bouteilles bien alignées", "result": "Tes petits rituels te calment. Tu es prêt pour le point suivant.", "good": true, "effect": "insight" },
-      { "action": "Glisser trop tard", "result": "Ta cheville tourne un peu. Tu grimaces.", "good": false, "effect": "heart" },
-      { "action": "Prendre trop de temps avant de servir", "result": "L'arbitre t'avertit, le chrono tourne.", "good": false, "effect": "time" }
+      {
+        "action": "Remettre tes bouteilles bien alignées",
+        "result": "Tes petits rituels te calment. Tu es prêt pour le point suivant.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Glisser trop tard",
+        "result": "Ta cheville tourne un peu. Tu grimaces.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Prendre trop de temps avant de servir",
+        "result": "L'arbitre t'avertit, le chrono tourne.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Une rafale de vent soulève la poussière orange.",
@@ -252,19 +882,82 @@
   "sport_grand_public_11": {
     "opening": "Tu ouvres les yeux sur une herbe usée, jaunie par endroits. L'après-midi est doux. Tu as l'impression d'avoir couru pendant des heures, et pourtant tes jambes en veulent encore.",
     "spots": [
-      { "action": "Étirer ton corps", "result": "Tu es incroyablement souple. Tu peux presque faire le grand écart en glissant.", "tier": 1, "follow": { "action": "Sentir ta respiration", "result": "Profonde et régulière. Tu ne te fatigues jamais vraiment." } },
-      { "action": "Regarder ta tenue", "result": "Toute blanche, imposée par le règlement du tournoi.", "tier": 1 },
-      { "action": "Écouter le public", "result": "Un public anglais poli. Une partie encourage ton adversaire plus fort que toi.", "tier": 1 },
-      { "action": "Regarder l'adversaire", "result": "Un gaucher espagnol, numéro un mondial, le bras gauche impressionnant.", "tier": 2, "follow": { "action": "Lire le tableau", "result": "Finale de Wimbledon, juillet 2011." } },
-      { "action": "Te rappeler ton enfance", "result": "Une ville des Balkans, une petite station de montagne où tes parents tenaient une pizzeria. Une coach t'a repéré à six ans.", "tier": 2 },
-      { "action": "Faire un retour de service", "result": "Tu renvoies tout, même les meilleurs services. C'est ta grande force.", "tier": 2 },
-      { "action": "Penser au classement", "result": "Depuis ta demi-finale, c'est sûr : tu seras numéro un mondial lundi. Ta saison est presque parfaite.", "tier": 3 },
-      { "action": "T'agenouiller après la balle de match", "result": "Tu arraches quelques brins d'herbe du court et tu les manges. Tu voulais goûter à ce rêve.", "tier": 3, "follow": { "action": "Lever les yeux vers ta famille", "result": "Ils agitent un drapeau rouge, bleu et blanc. Serbes jusqu'au bout." } }
+      {
+        "action": "Étirer ton corps",
+        "result": "Tu es incroyablement souple. Tu peux presque faire le grand écart en glissant.",
+        "tier": 1,
+        "follow": {
+          "action": "Sentir ta respiration",
+          "result": "Profonde et régulière. Tu ne te fatigues jamais vraiment."
+        }
+      },
+      {
+        "action": "Regarder ta tenue",
+        "result": "Toute blanche, imposée par le règlement du tournoi.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter le public",
+        "result": "Un public anglais poli. Une partie encourage ton adversaire plus fort que toi.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder l'adversaire",
+        "result": "Un gaucher espagnol, numéro un mondial, le bras gauche impressionnant.",
+        "tier": 2,
+        "follow": {
+          "action": "Lire le tableau",
+          "result": "Finale de Wimbledon, juillet 2011."
+        }
+      },
+      {
+        "action": "Te rappeler ton enfance",
+        "result": "Une ville des Balkans, une petite station de montagne où tes parents tenaient une pizzeria. Une coach t'a repéré à six ans.",
+        "tier": 2,
+        "follow": {
+          "action": "Repenser à ta saison",
+          "result": "Un titre en Australie en janvier, puis plus de quarante victoires d'affilée. Une année presque parfaite."
+        }
+      },
+      {
+        "action": "Faire un retour de service",
+        "result": "Tu renvoies tout, même les meilleurs services. C'est ta grande force.",
+        "tier": 2
+      },
+      {
+        "action": "Penser au classement",
+        "result": "Depuis ta demi-finale, c'est sûr : tu seras numéro un mondial lundi. Ta saison est presque parfaite.",
+        "tier": 3
+      },
+      {
+        "action": "T'agenouiller après la balle de match",
+        "result": "Tu arraches quelques brins d'herbe du court et tu les manges. Tu voulais goûter à ce rêve.",
+        "tier": 3,
+        "follow": {
+          "action": "Lever les yeux vers ta famille",
+          "result": "Ils agitent un drapeau rouge, bleu et blanc. Serbes jusqu'au bout."
+        }
+      }
     ],
     "risks": [
-      { "action": "Faire rebondir la balle longtemps avant de servir", "result": "Ton rituel. Tu te concentres, le service passe.", "good": true, "effect": "insight" },
-      { "action": "Déchirer ton maillot de colère", "result": "Ça te soulage, mais tu perds le fil.", "good": false, "effect": "heart" },
-      { "action": "Discuter un appel avec l'arbitre", "result": "Le vidéo-arbitrage te donne tort. Du temps perdu.", "good": false, "effect": "time" }
+      {
+        "action": "Faire rebondir la balle longtemps avant de servir",
+        "result": "Ton rituel. Tu te concentres, le service passe.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Déchirer ton maillot de colère",
+        "result": "Ça te soulage, mais tu perds le fil.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Discuter un appel avec l'arbitre",
+        "result": "Le vidéo-arbitrage te donne tort. Du temps perdu.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Un coup de vent fait voler les serviettes au bord du court.",
@@ -277,19 +970,82 @@
   "sport_grand_public_12": {
     "opening": "Tu ouvres les yeux sous une lumière artificielle aveuglante. Le bruit est assourdissant. Ton corps est épuisé, fiévreux, mais une volonté de fer te tient debout.",
     "spots": [
-      { "action": "Regarder tes chaussures", "result": "Des baskets montantes, des chaussettes hautes. Le sol est en parquet brillant.", "tier": 1, "follow": { "action": "Toucher ta tête", "result": "Le crâne rasé, luisant de sueur." } },
-      { "action": "Regarder tes mains", "result": "Immenses. Un ballon orange y tient comme une orange.", "tier": 1 },
-      { "action": "Écouter la foule", "result": "Elle est contre toi. Elle siffle, elle hurle à chaque fois que tu touches le ballon.", "tier": 1 },
-      { "action": "Lire le tableau d'affichage", "result": "Il reste moins de 20 secondes. Ton équipe est menée d'un point.", "tier": 2, "follow": { "action": "Regarder le nom de la ville", "result": "Salt Lake City, juin 1998. Finales du championnat nord-américain." } },
-      { "action": "Te souvenir de ta carrière", "result": "Tu as quitté le jeu pour essayer le baseball. Puis tu es revenu.", "tier": 2 },
-      { "action": "Toucher le numéro de ton maillot", "result": "Un 23. Ton équipe vient de Chicago et vise un sixième titre.", "tier": 2 },
-      { "action": "Voler le ballon dans les mains d'un adversaire", "result": "Tu l'arraches à un ailier fort. Tu remontes tout le terrain, seul.", "tier": 3 },
-      { "action": "Tirer le dernier tir", "result": "Tu feintes, ton défenseur tombe. Tu tires, et tu restes figé, le bras tendu. Le filet chante. 5 secondes à jouer.", "tier": 3, "follow": { "action": "Regarder tes chaussures", "result": "Elles portent ton nom, et toute une marque est née de toi." } }
+      {
+        "action": "Regarder tes chaussures",
+        "result": "Des baskets montantes, des chaussettes hautes. Le sol est en parquet brillant.",
+        "tier": 1,
+        "follow": {
+          "action": "Toucher ta tête",
+          "result": "Le crâne rasé, luisant de sueur."
+        }
+      },
+      {
+        "action": "Regarder tes mains",
+        "result": "Immenses. Un ballon orange y tient comme une orange.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter la foule",
+        "result": "Elle est contre toi. Elle siffle, elle hurle à chaque fois que tu touches le ballon.",
+        "tier": 1
+      },
+      {
+        "action": "Lire le tableau d'affichage",
+        "result": "Il reste moins de 20 secondes. Ton équipe est menée d'un point.",
+        "tier": 2,
+        "follow": {
+          "action": "Regarder le nom de la ville",
+          "result": "Salt Lake City, juin 1998. Finales du championnat nord-américain."
+        }
+      },
+      {
+        "action": "Te souvenir de ta carrière",
+        "result": "Tu as quitté le jeu pour essayer le baseball. Puis tu es revenu.",
+        "tier": 2,
+        "follow": {
+          "action": "Repenser à ton retour",
+          "result": "Tu es revenu au basket en 1995. Depuis, ton équipe n'a plus perdu une seule finale."
+        }
+      },
+      {
+        "action": "Toucher le numéro de ton maillot",
+        "result": "Un 23. Ton équipe vient de Chicago et vise un sixième titre.",
+        "tier": 2
+      },
+      {
+        "action": "Voler le ballon dans les mains d'un adversaire",
+        "result": "Tu l'arraches à un ailier fort. Tu remontes tout le terrain, seul.",
+        "tier": 3
+      },
+      {
+        "action": "Tirer le dernier tir",
+        "result": "Tu feintes, ton défenseur tombe. Tu tires, et tu restes figé, le bras tendu. Le filet chante. 5 secondes à jouer.",
+        "tier": 3,
+        "follow": {
+          "action": "Regarder tes chaussures",
+          "result": "Elles portent ton nom, et toute une marque est née de toi."
+        }
+      }
     ],
     "risks": [
-      { "action": "Tirer avec la langue tirée", "result": "Ton tic de concentration. Le panier rentre.", "good": true, "effect": "insight" },
-      { "action": "Mal retomber sur la jambe d'un défenseur", "result": "Tu grimaces. Tu souffres.", "good": false, "effect": "heart" },
-      { "action": "Demander un temps mort de trop", "result": "Le chrono s'arrête, mais pas pour toi.", "good": false, "effect": "time" }
+      {
+        "action": "Tirer avec la langue tirée",
+        "result": "Ton tic de concentration. Le panier rentre.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Mal retomber sur la jambe d'un défenseur",
+        "result": "Tu grimaces. Tu souffres.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Demander un temps mort de trop",
+        "result": "Le chrono s'arrête, mais pas pour toi.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "La foule tape des pieds sur les gradins.",
@@ -302,19 +1058,82 @@
   "sport_grand_public_13": {
     "opening": "Tu ouvres les yeux dans une salle qui hurle. L'air est chaud, saturé de sueur et de pop-corn. Tu es grand, lourd, et ton corps a déjà tout donné.",
     "spots": [
-      { "action": "Regarder ton corps", "result": "Massif, plus de deux mètres et plus de cent kilos de muscles. Rapide malgré tout.", "tier": 1, "follow": { "action": "Toucher ton front", "result": "Un bandeau trempé sur le front, un début de barbe." } },
-      { "action": "Regarder tes chaussures", "result": "Des baskets montantes, sur un parquet glissant.", "tier": 1 },
-      { "action": "Écouter le public", "result": "Ce n'est pas le tien. Ils agitent des serviettes jaunes et réclament ta défaite.", "tier": 1 },
-      { "action": "Lire le tableau", "result": "Match 7 de la finale NBA, juin 2016, à Oakland. Score à égalité, moins de deux minutes.", "tier": 2, "follow": { "action": "Te rappeler la série", "result": "Ton équipe était menée trois victoires à une. Aucune équipe n'est jamais revenue de là en finale." } },
-      { "action": "Regarder ton maillot", "result": "Le numéro 23. Ton club porte le bordeaux et l'or. Tu joues pour la ville voisine de ton enfance, dans l'Ohio.", "tier": 2 },
-      { "action": "Penser à ta ville", "result": "Akron, puis Cleveland. Tu étais parti en Floride, puis tu es revenu pour une promesse.", "tier": 2 },
-      { "action": "Courir derrière un contre-attaquant", "result": "Tu traverses tout le terrain et tu plaques son lay-up contre la planche. Un contre légendaire.", "tier": 3 },
-      { "action": "Regarder le sacre", "result": "Ta ville attendait un titre depuis plus de cinquante ans. Tu t'écroules en larmes sur le parquet.", "tier": 3, "follow": { "action": "Lever le trophée de MVP", "result": "Tu es élu meilleur joueur de la finale à l'unanimité." } }
+      {
+        "action": "Regarder ton corps",
+        "result": "Massif, plus de deux mètres et plus de cent kilos de muscles. Rapide malgré tout.",
+        "tier": 1,
+        "follow": {
+          "action": "Toucher ton front",
+          "result": "Un bandeau trempé sur le front, un début de barbe."
+        }
+      },
+      {
+        "action": "Regarder tes chaussures",
+        "result": "Des baskets montantes, sur un parquet glissant.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter le public",
+        "result": "Ce n'est pas le tien. Ils agitent des serviettes jaunes et réclament ta défaite.",
+        "tier": 1
+      },
+      {
+        "action": "Lire le tableau",
+        "result": "Match 7 de la finale NBA, juin 2016, à Oakland. Score à égalité, moins de deux minutes.",
+        "tier": 2,
+        "follow": {
+          "action": "Te rappeler la série",
+          "result": "Ton équipe était menée trois victoires à une. Aucune équipe n'est jamais revenue de là en finale."
+        }
+      },
+      {
+        "action": "Regarder ton maillot",
+        "result": "Le numéro 23. Ton club porte le bordeaux et l'or. Tu joues pour la ville voisine de ton enfance, dans l'Ohio.",
+        "tier": 2
+      },
+      {
+        "action": "Penser à ta ville",
+        "result": "Akron, puis Cleveland. Tu étais parti en Floride, puis tu es revenu pour une promesse.",
+        "tier": 2,
+        "follow": {
+          "action": "Te rappeler ta promesse",
+          "result": "En revenant, tu as promis de ramener un titre dans l'Ohio. Ce soir, tu peux tenir parole."
+        }
+      },
+      {
+        "action": "Courir derrière un contre-attaquant",
+        "result": "Tu traverses tout le terrain et tu plaques son lay-up contre la planche. Un contre légendaire.",
+        "tier": 3
+      },
+      {
+        "action": "Regarder le sacre",
+        "result": "Ta ville attendait un titre depuis plus de cinquante ans. Tu t'écroules en larmes sur le parquet.",
+        "tier": 3,
+        "follow": {
+          "action": "Lever le trophée de MVP",
+          "result": "Tu es élu meilleur joueur de la finale à l'unanimité."
+        }
+      }
     ],
     "risks": [
-      { "action": "Lancer de la poudre en l'air avant le match", "result": "Ton rituel. Tu te sens prêt.", "good": true, "effect": "insight" },
-      { "action": "Retomber sur ton poignet", "result": "Tu te relèves en te tenant le bras. Les lancers francs seront difficiles.", "good": false, "effect": "heart" },
-      { "action": "Contester une faute", "result": "Le temps file pendant que tu parles à l'arbitre.", "good": false, "effect": "time" }
+      {
+        "action": "Lancer de la poudre en l'air avant le match",
+        "result": "Ton rituel. Tu te sens prêt.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Retomber sur ton poignet",
+        "result": "Tu te relèves en te tenant le bras. Les lancers francs seront difficiles.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Contester une faute",
+        "result": "Le temps file pendant que tu parles à l'arbitre.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "La salle vibre au rythme d'un tambour.",
@@ -327,19 +1146,82 @@
   "sport_grand_public_14": {
     "opening": "Tu ouvres les yeux dans une nuit tropicale. L'air est épais, humide. Une foule immense crie quelque chose de rythmé, toujours la même chose, pour toi.",
     "spots": [
-      { "action": "Regarder tes mains", "result": "Elles sont gantées, bandées dessous. Elles sont lourdes et prêtes.", "tier": 1, "follow": { "action": "Regarder tes pieds", "result": "Tu sautilles légèrement sur des chaussures montantes. Tu danses presque." } },
-      { "action": "Écouter le ciel", "result": "Un ciel lourd de pluie. Il est presque quatre heures du matin, et le stade est plein.", "tier": 1 },
-      { "action": "Toucher les cordes", "result": "Elles sont souples, élastiques. Tu sens que tu pourrais t'y appuyer longtemps.", "tier": 1 },
-      { "action": "Regarder ton adversaire", "result": "Plus jeune, plus lourd, invaincu. Ses coups ont détruit tous ses adversaires.", "tier": 2, "follow": { "action": "Lire l'affiche", "result": "Kinshasa, Zaïre, octobre 1974. Championnat du monde des poids lourds." } },
-      { "action": "Te rappeler ton passé", "result": "On t'a retiré ta ceinture pour avoir refusé d'aller faire la guerre au Vietnam. Tu as perdu trois ans de carrière.", "tier": 2 },
-      { "action": "Parler aux journalistes", "result": "Tu parles beaucoup, en rimes, avec humour. Tu te compares volontiers à un papillon et à une abeille.", "tier": 2 },
-      { "action": "Te laisser aller contre les cordes", "result": "Tu encaisses, encore et encore. Ton adversaire frappe, frappe, et finit par s'épuiser.", "tier": 3, "follow": { "action": "Sortir des cordes au huitième round", "result": "Une série rapide, une droite. L'adversaire tombe. Tu reprends ton titre." } },
-      { "action": "Te rappeler ton ancien nom", "result": "Tu es né à Louisville sous un autre nom. Tu l'as abandonné en devenant musulman.", "tier": 3 }
+      {
+        "action": "Regarder tes mains",
+        "result": "Elles sont gantées, bandées dessous. Elles sont lourdes et prêtes.",
+        "tier": 1,
+        "follow": {
+          "action": "Regarder tes pieds",
+          "result": "Tu sautilles légèrement sur des chaussures montantes. Tu danses presque."
+        }
+      },
+      {
+        "action": "Écouter le ciel",
+        "result": "Un ciel lourd de pluie. Il est presque quatre heures du matin, et le stade est plein.",
+        "tier": 1
+      },
+      {
+        "action": "Toucher les cordes",
+        "result": "Elles sont souples, élastiques. Tu sens que tu pourrais t'y appuyer longtemps.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder ton adversaire",
+        "result": "Plus jeune, plus lourd, invaincu. Ses coups ont détruit tous ses adversaires.",
+        "tier": 2,
+        "follow": {
+          "action": "Lire l'affiche",
+          "result": "Kinshasa, Zaïre, octobre 1974. Championnat du monde des poids lourds."
+        }
+      },
+      {
+        "action": "Te rappeler ton passé",
+        "result": "On t'a retiré ta ceinture pour avoir refusé d'aller faire la guerre au Vietnam. Tu as perdu trois ans de carrière.",
+        "tier": 2
+      },
+      {
+        "action": "Parler aux journalistes",
+        "result": "Tu parles beaucoup, en rimes, avec humour. Tu te compares volontiers à un papillon et à une abeille.",
+        "tier": 2,
+        "follow": {
+          "action": "Écouter les pronostics",
+          "result": "Presque tous donnent ton adversaire gagnant. Certains craignent même pour toi."
+        }
+      },
+      {
+        "action": "Te laisser aller contre les cordes",
+        "result": "Tu encaisses, encore et encore. Ton adversaire frappe, frappe, et finit par s'épuiser.",
+        "tier": 3,
+        "follow": {
+          "action": "Sortir des cordes au huitième round",
+          "result": "Une série rapide, une droite. L'adversaire tombe. Tu reprends ton titre."
+        }
+      },
+      {
+        "action": "Te rappeler ton ancien nom",
+        "result": "Tu es né à Louisville sous un autre nom. Tu l'as abandonné en devenant musulman.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Rester contre les cordes", "result": "Ta tactique fonctionne : l'adversaire s'épuise.", "good": true, "effect": "insight" },
-      { "action": "Rendre coup pour coup", "result": "Une frappe énorme t'atteint au corps. Le souffle te manque.", "good": false, "effect": "heart" },
-      { "action": "Narguer l'adversaire trop longtemps", "result": "Le round passe, rien ne bouge.", "good": false, "effect": "time" }
+      {
+        "action": "Rester contre les cordes",
+        "result": "Ta tactique fonctionne : l'adversaire s'épuise.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Rendre coup pour coup",
+        "result": "Une frappe énorme t'atteint au corps. Le souffle te manque.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Narguer l'adversaire trop longtemps",
+        "result": "Le round passe, rien ne bouge.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Une foule chante en lingala, sans s'arrêter.",
@@ -352,19 +1234,82 @@
   "sport_grand_public_15": {
     "opening": "Tu ouvres les yeux sous l'eau. Le chlore te pique le nez. Tu remontes à la surface et une lumière bleutée t'éblouit.",
     "spots": [
-      { "action": "Regarder ton corps", "result": "Un torse immense, des bras plus longs que ta taille. Tes pieds sont énormes, comme des palmes.", "tier": 1, "follow": { "action": "Toucher ta tête", "result": "Un bonnet de bain, des lunettes noires sur les yeux." } },
-      { "action": "Sentir l'eau", "result": "Elle est tiède et parfaitement calme. Huit couloirs séparés par des lignes de flotteurs.", "tier": 1 },
-      { "action": "Écouter le public", "result": "Des milliers de voix résonnent sous un toit. Un écho énorme.", "tier": 1 },
-      { "action": "Regarder les murs", "result": "Une façade couverte de bulles bleues, comme un cube de savon.", "tier": 2, "follow": { "action": "Lire le tableau", "result": "Jeux olympiques de Pékin, août 2008. Finale du 100 mètres papillon." } },
-      { "action": "Toucher ton cou", "result": "Six médailles d'or déjà, en une semaine. Il t'en manque deux pour un record jamais atteint.", "tier": 2 },
-      { "action": "Te rappeler une course précédente", "result": "Tes lunettes se sont remplies d'eau en plein 200 mètres papillon. Tu as nagé à l'aveugle et tu as gagné.", "tier": 2 },
-      { "action": "Toucher le mur à l'arrivée", "result": "Ton rival serbe semblait devant. Tu touches un centième de seconde avant lui.", "tier": 3, "follow": { "action": "Regarder le chrono", "result": "Sept médailles d'or. Tu égales le record de Mark Spitz, vieux de 36 ans." } },
-      { "action": "Penser à ton enfance", "result": "Un enfant de Baltimore trop agité. On t'a mis dans l'eau pour te calmer.", "tier": 3 }
+      {
+        "action": "Regarder ton corps",
+        "result": "Un torse immense, des bras plus longs que ta taille. Tes pieds sont énormes, comme des palmes.",
+        "tier": 1,
+        "follow": {
+          "action": "Toucher ta tête",
+          "result": "Un bonnet de bain, des lunettes noires sur les yeux."
+        }
+      },
+      {
+        "action": "Sentir l'eau",
+        "result": "Elle est tiède et parfaitement calme. Huit couloirs séparés par des lignes de flotteurs.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter le public",
+        "result": "Des milliers de voix résonnent sous un toit. Un écho énorme.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder les murs",
+        "result": "Une façade couverte de bulles bleues, comme un cube de savon.",
+        "tier": 2,
+        "follow": {
+          "action": "Lire le tableau",
+          "result": "Jeux olympiques de Pékin, août 2008. Finale du 100 mètres papillon."
+        }
+      },
+      {
+        "action": "Toucher ton cou",
+        "result": "Six médailles d'or déjà, en une semaine. Il t'en manque deux pour un record jamais atteint.",
+        "tier": 2,
+        "follow": {
+          "action": "Penser au record",
+          "result": "En 1972, un nageur américain a gagné sept titres aux mêmes Jeux. Personne n'a jamais fait mieux."
+        }
+      },
+      {
+        "action": "Te rappeler une course précédente",
+        "result": "Tes lunettes se sont remplies d'eau en plein 200 mètres papillon. Tu as nagé à l'aveugle et tu as gagné.",
+        "tier": 2
+      },
+      {
+        "action": "Toucher le mur à l'arrivée",
+        "result": "Ton rival serbe semblait devant. Tu touches un centième de seconde avant lui.",
+        "tier": 3,
+        "follow": {
+          "action": "Regarder le chrono",
+          "result": "Sept médailles d'or. Tu égales le record de Mark Spitz, vieux de 36 ans."
+        }
+      },
+      {
+        "action": "Penser à ton enfance",
+        "result": "Un enfant de Baltimore trop agité. On t'a mis dans l'eau pour te calmer.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Faire une dernière demi-coulée", "result": "Une petite brassée de plus et tu touches le mur en force.", "good": true, "effect": "insight" },
-      { "action": "Partir trop vite", "result": "Tu perds ton souffle avant les 50 derniers mètres.", "good": false, "effect": "heart" },
-      { "action": "Contester le résultat", "result": "L'équipe adverse réclame un examen vidéo. Le podium attend.", "good": false, "effect": "time" }
+      {
+        "action": "Faire une dernière demi-coulée",
+        "result": "Une petite brassée de plus et tu touches le mur en force.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Partir trop vite",
+        "result": "Tu perds ton souffle avant les 50 derniers mètres.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Contester le résultat",
+        "result": "L'équipe adverse réclame un examen vidéo. Le podium attend.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Les starters claquent, les nageurs plongent.",
@@ -377,19 +1322,82 @@
   "sport_grand_public_16": {
     "opening": "Tu ouvres les yeux pieds nus sur un tapis souple. L'air vibre. Tu es gigantesque, et tout autour de toi semble petit.",
     "spots": [
-      { "action": "Regarder ta tenue", "result": "Une veste épaisse en coton, croisée sur la poitrine. Une ceinture noire nouée à la taille.", "tier": 1, "follow": { "action": "Regarder tes mains", "result": "Énormes. Elles saisissent le tissu avec une force tranquille." } },
-      { "action": "Te mesurer à la porte", "result": "Tu dois te baisser pour passer. Plus de deux mètres.", "tier": 1 },
-      { "action": "Écouter le public", "result": "Il crie dans ta langue maternelle. Tu te sens porté.", "tier": 1 },
-      { "action": "Regarder par la fenêtre", "result": "Une tour métallique immense, très célèbre, juste à côté de la salle.", "tier": 2, "follow": { "action": "Lire l'affiche", "result": "Jeux olympiques de Paris, août 2024. Finale des plus de 100 kilos." } },
-      { "action": "Te souvenir de ton enfance", "result": "Né en Guadeloupe, grandi en région parisienne. Le judo est ta vie depuis l'enfance.", "tier": 2 },
-      { "action": "Penser à ta carrière", "result": "Des titres mondiaux à la pelle, deux titres olympiques déjà. Tu en vises un troisième, chez toi.", "tier": 2 },
-      { "action": "Repenser à la cérémonie d'ouverture", "result": "Quelques jours plus tôt, tu as allumé la vasque olympique avec une grande championne d'athlétisme.", "tier": 3 },
-      { "action": "Projeter ton adversaire", "result": "Un Sud-Coréen tombe sur le dos. Ippon. La salle explose.", "tier": 3, "follow": { "action": "Monter sur le podium", "result": "Quatre titres olympiques. Aucun judoka n'en a jamais eu autant." } }
+      {
+        "action": "Regarder ta tenue",
+        "result": "Une veste épaisse en coton, croisée sur la poitrine. Une ceinture noire nouée à la taille.",
+        "tier": 1,
+        "follow": {
+          "action": "Regarder tes mains",
+          "result": "Énormes. Elles saisissent le tissu avec une force tranquille."
+        }
+      },
+      {
+        "action": "Te mesurer à la porte",
+        "result": "Tu dois te baisser pour passer. Plus de deux mètres.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter le public",
+        "result": "Il crie dans ta langue maternelle. Tu te sens porté.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder par la fenêtre",
+        "result": "Une tour métallique immense, très célèbre, juste à côté de la salle.",
+        "tier": 2,
+        "follow": {
+          "action": "Lire l'affiche",
+          "result": "Jeux olympiques de Paris, août 2024. Finale des plus de 100 kilos."
+        }
+      },
+      {
+        "action": "Te souvenir de ton enfance",
+        "result": "Né en Guadeloupe, grandi en région parisienne. Le judo est ta vie depuis l'enfance.",
+        "tier": 2
+      },
+      {
+        "action": "Penser à ta carrière",
+        "result": "Des titres mondiaux à la pelle, deux titres olympiques déjà. Tu en vises un troisième, chez toi.",
+        "tier": 2,
+        "follow": {
+          "action": "Repenser à Tokyo",
+          "result": "Trois ans plus tôt, tu n'as eu que le bronze en individuel. Cette fois, chez toi, tu veux l'or."
+        }
+      },
+      {
+        "action": "Repenser à la cérémonie d'ouverture",
+        "result": "Quelques jours plus tôt, tu as allumé la vasque olympique avec une grande championne d'athlétisme.",
+        "tier": 3
+      },
+      {
+        "action": "Projeter ton adversaire",
+        "result": "Un Sud-Coréen tombe sur le dos. Ippon. La salle explose.",
+        "tier": 3,
+        "follow": {
+          "action": "Monter sur le podium",
+          "result": "Quatre titres olympiques. Aucun judoka n'en a jamais eu autant."
+        }
+      }
     ],
     "risks": [
-      { "action": "Saisir le col adverse en premier", "result": "Tu contrôles. Il ne peut plus bouger.", "good": true, "effect": "insight" },
-      { "action": "Te faire pénaliser pour passivité", "result": "L'arbitre te donne un shido. Tu grognes.", "good": false, "effect": "heart" },
-      { "action": "Attendre trop longtemps", "result": "Le combat file vers le golden score.", "good": false, "effect": "time" }
+      {
+        "action": "Saisir le col adverse en premier",
+        "result": "Tu contrôles. Il ne peut plus bouger.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Te faire pénaliser pour passivité",
+        "result": "L'arbitre te donne un shido. Tu grognes.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Attendre trop longtemps",
+        "result": "Le combat file vers le golden score.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "La salle se lève d'un coup, comme une vague.",
@@ -402,19 +1410,82 @@
   "sport_grand_public_17": {
     "opening": "Tu ouvres les yeux dans une salle fermée qui résonne. L'odeur de cire et de caoutchouc chauffé. Tu es vif, nerveux, prêt à filer dans les espaces.",
     "spots": [
-      { "action": "Regarder tes chaussures", "result": "Des baskets légères, le parquet est brillant et glissant.", "tier": 1, "follow": { "action": "Écouter le sol", "result": "Les crissements de semelles, le rebond régulier d'un ballon." } },
-      { "action": "Regarder ton corps", "result": "Fin, rapide. Tu es plus petit que les géants autour de toi.", "tier": 1 },
-      { "action": "Écouter le public", "result": "Ils sont contre toi, pourtant tu sens que ce soir, rien ne peut t'arrêter.", "tier": 1 },
-      { "action": "Regarder ton maillot", "result": "Noir et argent, le numéro 9. Un club texan.", "tier": 2, "follow": { "action": "Regarder ton entraîneur", "result": "Un ancien militaire exigeant, qui crie souvent sur toi mais te fait confiance." } },
-      { "action": "Lire le tableau", "result": "Finale NBA, juin 2007. Ton équipe mène trois victoires à zéro contre Cleveland.", "tier": 2 },
-      { "action": "Te souvenir de ton enfance", "result": "Né en Belgique, grandi en Normandie. Ton père jouait au basket.", "tier": 2 },
-      { "action": "Pénétrer dans la raquette", "result": "Tu files entre deux géants et tu marques un lay-up léger. Personne n'arrive à te suivre.", "tier": 3 },
-      { "action": "Recevoir le trophée de MVP", "result": "Meilleur joueur de la finale. Aucun Européen n'avait jamais reçu ce titre.", "tier": 3, "follow": { "action": "Regarder les gradins", "result": "Un drapeau tricolore flotte quelque part." } }
+      {
+        "action": "Regarder tes chaussures",
+        "result": "Des baskets légères, le parquet est brillant et glissant.",
+        "tier": 1,
+        "follow": {
+          "action": "Écouter le sol",
+          "result": "Les crissements de semelles, le rebond régulier d'un ballon."
+        }
+      },
+      {
+        "action": "Regarder ton corps",
+        "result": "Fin, rapide. Tu es plus petit que les géants autour de toi.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter le public",
+        "result": "Ils sont contre toi, pourtant tu sens que ce soir, rien ne peut t'arrêter.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder ton maillot",
+        "result": "Noir et argent, le numéro 9. Un club texan.",
+        "tier": 2,
+        "follow": {
+          "action": "Regarder ton entraîneur",
+          "result": "Un ancien militaire exigeant, qui crie souvent sur toi mais te fait confiance."
+        }
+      },
+      {
+        "action": "Lire le tableau",
+        "result": "Finale NBA, juin 2007. Ton équipe mène trois victoires à zéro contre Cleveland.",
+        "tier": 2
+      },
+      {
+        "action": "Te souvenir de ton enfance",
+        "result": "Né en Belgique, grandi en Normandie. Ton père jouait au basket.",
+        "tier": 2,
+        "follow": {
+          "action": "Penser à tes parents",
+          "result": "Ton père est un Américain venu jouer au basket en Europe. Ta mère est néerlandaise."
+        }
+      },
+      {
+        "action": "Pénétrer dans la raquette",
+        "result": "Tu files entre deux géants et tu marques un lay-up léger. Personne n'arrive à te suivre.",
+        "tier": 3
+      },
+      {
+        "action": "Recevoir le trophée de MVP",
+        "result": "Meilleur joueur de la finale. Aucun Européen n'avait jamais reçu ce titre.",
+        "tier": 3,
+        "follow": {
+          "action": "Regarder les gradins",
+          "result": "Un drapeau tricolore flotte quelque part."
+        }
+      }
     ],
     "risks": [
-      { "action": "Accélérer vers le panier", "result": "Tu passes, tu marques. Ton équipe reprend l'avantage.", "good": true, "effect": "insight" },
-      { "action": "Te faire bousculer par un pivot", "result": "Tu tombes lourdement.", "good": false, "effect": "heart" },
-      { "action": "Discuter un coup de sifflet", "result": "L'arbitre ne bouge pas, le chrono tourne.", "good": false, "effect": "time" }
+      {
+        "action": "Accélérer vers le panier",
+        "result": "Tu passes, tu marques. Ton équipe reprend l'avantage.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Te faire bousculer par un pivot",
+        "result": "Tu tombes lourdement.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Discuter un coup de sifflet",
+        "result": "L'arbitre ne bouge pas, le chrono tourne.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Le parquet tremble sous les pas des joueurs.",
@@ -427,19 +1498,82 @@
   "sport_grand_public_18": {
     "opening": "Tu ouvres les yeux sur une pelouse immaculée. Un printemps tiède, des fleurs roses partout. Un silence absolu, puis un rugissement au loin.",
     "spots": [
-      { "action": "Regarder tes mains", "result": "Elles tiennent un long bâton fin, avec une tête en métal.", "tier": 1, "follow": { "action": "Regarder tes pieds", "result": "Des chaussures à petits crampons. L'herbe est rase et parfaite." } },
-      { "action": "Regarder ta tenue", "result": "Un polo rouge vif. Le dimanche, tu portes toujours du rouge.", "tier": 1 },
-      { "action": "Sentir l'air", "result": "L'odeur des pins et des fleurs. Une petite brise de printemps.", "tier": 1 },
-      { "action": "Regarder le parcours", "result": "Des allées vertes bordées d'azalées, des étangs, un petit pont de pierre.", "tier": 2, "follow": { "action": "Lire le tableau", "result": "Le Masters d'Augusta, avril 1997." } },
-      { "action": "Sentir ton âge", "result": "Vingt et un ans. Tu es encore un tout jeune professionnel.", "tier": 2 },
-      { "action": "Regarder ton père", "result": "Ancien militaire. Il t'a mis un club entre les mains dès ta toute petite enfance.", "tier": 2 },
-      { "action": "Lire ton score", "result": "Dix-huit sous le par. Douze coups d'avance. Un record.", "tier": 3, "follow": { "action": "Enfiler la veste", "result": "Une veste verte, qu'on remet au vainqueur." } },
-      { "action": "Penser à l'histoire", "result": "Aucun joueur noir n'avait disputé ce tournoi avant 1975. Tu es le premier à le gagner.", "tier": 3 }
+      {
+        "action": "Regarder tes mains",
+        "result": "Elles tiennent un long bâton fin, avec une tête en métal.",
+        "tier": 1,
+        "follow": {
+          "action": "Regarder tes pieds",
+          "result": "Des chaussures à petits crampons. L'herbe est rase et parfaite."
+        }
+      },
+      {
+        "action": "Regarder ta tenue",
+        "result": "Un polo rouge vif. Le dimanche, tu portes toujours du rouge.",
+        "tier": 1
+      },
+      {
+        "action": "Sentir l'air",
+        "result": "L'odeur des pins et des fleurs. Une petite brise de printemps.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder le parcours",
+        "result": "Des allées vertes bordées d'azalées, des étangs, un petit pont de pierre.",
+        "tier": 2,
+        "follow": {
+          "action": "Lire le tableau",
+          "result": "Le Masters d'Augusta, avril 1997."
+        }
+      },
+      {
+        "action": "Sentir ton âge",
+        "result": "Vingt et un ans. Tu es encore un tout jeune professionnel.",
+        "tier": 2,
+        "follow": {
+          "action": "Repenser à tes débuts",
+          "result": "Tu es passé professionnel quelques mois plus tôt, après trois titres amateurs américains de suite."
+        }
+      },
+      {
+        "action": "Regarder ton père",
+        "result": "Ancien militaire. Il t'a mis un club entre les mains dès ta toute petite enfance.",
+        "tier": 2
+      },
+      {
+        "action": "Lire ton score",
+        "result": "Dix-huit sous le par. Douze coups d'avance. Un record.",
+        "tier": 3,
+        "follow": {
+          "action": "Enfiler la veste",
+          "result": "Une veste verte, qu'on remet au vainqueur."
+        }
+      },
+      {
+        "action": "Penser à l'histoire",
+        "result": "Aucun joueur noir n'avait disputé ce tournoi avant 1975. Tu es le premier à le gagner.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Viser le green en un coup", "result": "La balle s'arrête à un mètre du trou.", "good": true, "effect": "insight" },
-      { "action": "Envoyer ta balle dans l'eau", "result": "Une pénalité. Tu serres les dents.", "good": false, "effect": "heart" },
-      { "action": "Chercher ta balle dans les bois", "result": "Le temps passe, la foule s'impatiente.", "good": false, "effect": "time" }
+      {
+        "action": "Viser le green en un coup",
+        "result": "La balle s'arrête à un mètre du trou.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Envoyer ta balle dans l'eau",
+        "result": "Une pénalité. Tu serres les dents.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Chercher ta balle dans les bois",
+        "result": "Le temps passe, la foule s'impatiente.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Un rugissement monte d'un trou voisin.",
@@ -452,19 +1586,82 @@
   "sport_grand_public_19": {
     "opening": "Tu ouvres les yeux sur un grand carré moelleux. La lumière est forte. Tu es petite, compacte, et ton corps semble fait de ressorts.",
     "spots": [
-      { "action": "Regarder ta tenue", "result": "Un justaucorps qui brille sous les projecteurs, couvert de strass.", "tier": 1, "follow": { "action": "Toucher tes cheveux", "result": "Ils sont tirés en arrière en queue de cheval, bien serrés." } },
-      { "action": "Regarder tes mains", "result": "De la magnésie blanche sur les paumes.", "tier": 1 },
-      { "action": "Écouter le public", "result": "Des applaudissements et une musique rythmée qui commence.", "tier": 1 },
-      { "action": "Sentir ta taille", "result": "Moins d'un mètre cinquante. Tu es la plus petite, et pourtant la plus forte.", "tier": 2, "follow": { "action": "Lire le tableau", "result": "Jeux olympiques de Rio, août 2016. Finale au sol." } },
-      { "action": "Toucher ton cou", "result": "Trois médailles d'or déjà, dans ces Jeux. Par équipes, au concours général, au saut.", "tier": 2 },
-      { "action": "Regarder tes coéquipières", "result": "Elles sont cinq en tout, toutes américaines. Elles t'encouragent.", "tier": 2 },
-      { "action": "Faire ton saut signature", "result": "Un double salto tendu avec un demi-tour à la fin. Un élément qui porte ton nom.", "tier": 3, "follow": { "action": "Regarder les notes", "result": "Médaille d'or. La quatrième de tes Jeux." } },
-      { "action": "Penser à la cérémonie de clôture", "result": "On t'a choisie pour porter le drapeau de ton pays.", "tier": 3 }
+      {
+        "action": "Regarder ta tenue",
+        "result": "Un justaucorps qui brille sous les projecteurs, couvert de strass.",
+        "tier": 1,
+        "follow": {
+          "action": "Toucher tes cheveux",
+          "result": "Ils sont tirés en arrière en queue de cheval, bien serrés."
+        }
+      },
+      {
+        "action": "Regarder tes mains",
+        "result": "De la magnésie blanche sur les paumes.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter le public",
+        "result": "Des applaudissements et une musique rythmée qui commence.",
+        "tier": 1
+      },
+      {
+        "action": "Sentir ta taille",
+        "result": "Moins d'un mètre cinquante. Tu es la plus petite, et pourtant la plus forte.",
+        "tier": 2,
+        "follow": {
+          "action": "Lire le tableau",
+          "result": "Jeux olympiques de Rio, août 2016. Finale au sol."
+        }
+      },
+      {
+        "action": "Toucher ton cou",
+        "result": "Trois médailles d'or déjà, dans ces Jeux. Par équipes, au concours général, au saut.",
+        "tier": 2,
+        "follow": {
+          "action": "Repenser au saut de cheval",
+          "result": "Deux jours plus tôt, une course d'élan, une vrille, une réception parfaite. Une médaille d'or de plus."
+        }
+      },
+      {
+        "action": "Regarder tes coéquipières",
+        "result": "Elles sont cinq en tout, toutes américaines. Elles t'encouragent.",
+        "tier": 2
+      },
+      {
+        "action": "Faire ton saut signature",
+        "result": "Un double salto tendu avec un demi-tour à la fin. Un élément qui porte ton nom.",
+        "tier": 3,
+        "follow": {
+          "action": "Regarder les notes",
+          "result": "Médaille d'or. La quatrième de tes Jeux."
+        }
+      },
+      {
+        "action": "Penser à la cérémonie de clôture",
+        "result": "On t'a choisie pour porter le drapeau de ton pays.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Sourire au jury", "result": "Ton aisance se voit. Les juges notent.", "good": true, "effect": "insight" },
-      { "action": "Mal atterrir", "result": "Un pas hors du carré. Une pénalité.", "good": false, "effect": "heart" },
-      { "action": "Hésiter avant la diagonale", "result": "La musique continue. Tu prends du retard.", "good": false, "effect": "time" }
+      {
+        "action": "Sourire au jury",
+        "result": "Ton aisance se voit. Les juges notent.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Mal atterrir",
+        "result": "Un pas hors du carré. Une pénalité.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Hésiter avant la diagonale",
+        "result": "La musique continue. Tu prends du retard.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Les juges lèvent les drapeaux.",
@@ -477,19 +1674,82 @@
   "sport_grand_public_20": {
     "opening": "Tu ouvres les yeux dans un cockpit étroit. La pluie tambourine sur ta visière. Un moteur hurle derrière ton dos.",
     "spots": [
-      { "action": "Regarder tes mains", "result": "Des gants qui tiennent un volant couvert de boutons.", "tier": 1, "follow": { "action": "Sentir la vitesse", "result": "Plus de 300 km/h dans les lignes droites. Les virages te broient le cou." } },
-      { "action": "Écouter la radio", "result": "Une voix nerveuse dans ton casque. Elle te dit la position de tes rivaux.", "tier": 1 },
-      { "action": "Regarder la piste", "result": "Mouillée, glissante. Une gerbe d'eau derrière chaque voiture.", "tier": 1 },
-      { "action": "Lire ton classement", "result": "Il te faut au moins la cinquième place pour être champion du monde. Tu es sixième.", "tier": 2, "follow": { "action": "Lire le nom du circuit", "result": "Interlagos, au Brésil, novembre 2008. Dernière course de la saison." } },
-      { "action": "Regarder ta voiture", "result": "Argentée, d'une écurie anglaise.", "tier": 2 },
-      { "action": "Te souvenir de ton enfance", "result": "Stevenage, en Angleterre. Ton père enchaînait les petits boulots pour payer ton karting.", "tier": 2 },
-      { "action": "Doubler dans le dernier virage", "result": "Une voiture en pneus secs patine. Tu passes. Cinquième.", "tier": 3, "follow": { "action": "Écouter la radio", "result": "La voix hurle. Tu es champion du monde, avec un point d'avance." } },
-      { "action": "Penser à ton rival", "result": "Le pilote brésilien a gagné la course. Sa famille fêtait déjà son titre.", "tier": 3 }
+      {
+        "action": "Regarder tes mains",
+        "result": "Des gants qui tiennent un volant couvert de boutons.",
+        "tier": 1,
+        "follow": {
+          "action": "Sentir la vitesse",
+          "result": "Plus de 300 km/h dans les lignes droites. Les virages te broient le cou."
+        }
+      },
+      {
+        "action": "Écouter la radio",
+        "result": "Une voix nerveuse dans ton casque. Elle te dit la position de tes rivaux.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder la piste",
+        "result": "Mouillée, glissante. Une gerbe d'eau derrière chaque voiture.",
+        "tier": 1
+      },
+      {
+        "action": "Lire ton classement",
+        "result": "Il te faut au moins la cinquième place pour être champion du monde. Tu es sixième.",
+        "tier": 2,
+        "follow": {
+          "action": "Lire le nom du circuit",
+          "result": "Interlagos, au Brésil, novembre 2008. Dernière course de la saison."
+        }
+      },
+      {
+        "action": "Regarder ta voiture",
+        "result": "Argentée, d'une écurie anglaise.",
+        "tier": 2,
+        "follow": {
+          "action": "Repenser à l'an dernier",
+          "result": "Pour ta première saison, tu as perdu le titre d'un seul point, sur ce même circuit."
+        }
+      },
+      {
+        "action": "Te souvenir de ton enfance",
+        "result": "Stevenage, en Angleterre. Ton père enchaînait les petits boulots pour payer ton karting.",
+        "tier": 2
+      },
+      {
+        "action": "Doubler dans le dernier virage",
+        "result": "Une voiture en pneus secs patine. Tu passes. Cinquième.",
+        "tier": 3,
+        "follow": {
+          "action": "Écouter la radio",
+          "result": "La voix hurle. Tu es champion du monde, avec un point d'avance."
+        }
+      },
+      {
+        "action": "Penser à ton rival",
+        "result": "Le pilote brésilien a gagné la course. Sa famille fêtait déjà son titre.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Rester calme dans les derniers tours", "result": "Tu respires. Tu restes sur la piste.", "good": true, "effect": "insight" },
-      { "action": "Freiner trop tard", "result": "Tu sors de la trajectoire, l'herbe mouillée te fait glisser.", "good": false, "effect": "heart" },
-      { "action": "Rentrer au stand", "result": "Changer de pneus prend du temps.", "good": false, "effect": "time" }
+      {
+        "action": "Rester calme dans les derniers tours",
+        "result": "Tu respires. Tu restes sur la piste.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Freiner trop tard",
+        "result": "Tu sors de la trajectoire, l'herbe mouillée te fait glisser.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Rentrer au stand",
+        "result": "Changer de pneus prend du temps.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "La pluie s'intensifie dans les derniers tours.",
@@ -502,19 +1762,82 @@
   "sport_grand_public_21": {
     "opening": "Tu ouvres les yeux dans un cockpit qui vibre. Tes bras sont en feu, ton dos aussi. Une foule immense crie, et tu sens que tu es chez toi.",
     "spots": [
-      { "action": "Regarder ton casque", "result": "Jaune, avec des bandes vertes et bleues. Les couleurs de ton pays.", "tier": 1, "follow": { "action": "Sentir tes muscles", "result": "Ils sont tétanisés. Chaque virage te fait mal." } },
-      { "action": "Écouter le moteur", "result": "Il hurle, mais quelque chose ne va pas. La boîte de vitesses refuse certains rapports.", "tier": 1 },
-      { "action": "Écouter la foule", "result": "Une foule qui chante en portugais.", "tier": 1 },
-      { "action": "Regarder ta voiture", "result": "Rouge et blanche, avec un moteur japonais.", "tier": 2, "follow": { "action": "Lire le nom du circuit", "result": "Interlagos, São Paulo, mars 1991." } },
-      { "action": "Penser à ta carrière", "result": "Déjà deux titres mondiaux. Mais jamais une victoire chez toi.", "tier": 2 },
-      { "action": "Regarder ton rival", "result": "Ton grand rival français, ton ancien coéquipier, roule désormais en rouge. Vos duels ont été très durs.", "tier": 2 },
-      { "action": "Rouler bloqué en sixième", "result": "Pendant les derniers tours, tu n'as plus que ce rapport. Tu tiens la voiture à bout de bras sous la pluie.", "tier": 3, "follow": { "action": "Franchir la ligne d'arrivée", "result": "Tu cries dans la radio. Tu es si épuisé qu'on doit t'aider à sortir de la voiture." } },
-      { "action": "Lever le trophée", "result": "Tu peux à peine le soulever, tes bras ne répondent plus. Le Brésil entier pleure avec toi.", "tier": 3 }
+      {
+        "action": "Regarder ton casque",
+        "result": "Jaune, avec des bandes vertes et bleues. Les couleurs de ton pays.",
+        "tier": 1,
+        "follow": {
+          "action": "Sentir tes muscles",
+          "result": "Ils sont tétanisés. Chaque virage te fait mal."
+        }
+      },
+      {
+        "action": "Écouter le moteur",
+        "result": "Il hurle, mais quelque chose ne va pas. La boîte de vitesses refuse certains rapports.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter la foule",
+        "result": "Une foule qui chante en portugais.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder ta voiture",
+        "result": "Rouge et blanche, avec un moteur japonais.",
+        "tier": 2,
+        "follow": {
+          "action": "Lire le nom du circuit",
+          "result": "Interlagos, São Paulo, mars 1991."
+        }
+      },
+      {
+        "action": "Penser à ta carrière",
+        "result": "Déjà deux titres mondiaux. Mais jamais une victoire chez toi.",
+        "tier": 2,
+        "follow": {
+          "action": "Repenser à tes courses ici",
+          "result": "Chaque année, quelque chose t'a privé de la victoire chez toi : panne, accrochage, malchance."
+        }
+      },
+      {
+        "action": "Regarder ton rival",
+        "result": "Ton grand rival français, ton ancien coéquipier, roule désormais en rouge. Vos duels ont été très durs.",
+        "tier": 2
+      },
+      {
+        "action": "Rouler bloqué en sixième",
+        "result": "Pendant les derniers tours, tu n'as plus que ce rapport. Tu tiens la voiture à bout de bras sous la pluie.",
+        "tier": 3,
+        "follow": {
+          "action": "Franchir la ligne d'arrivée",
+          "result": "Tu cries dans la radio. Tu es si épuisé qu'on doit t'aider à sortir de la voiture."
+        }
+      },
+      {
+        "action": "Lever le trophée",
+        "result": "Tu peux à peine le soulever, tes bras ne répondent plus. Le Brésil entier pleure avec toi.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Ménager la boîte de vitesses", "result": "Tu restes en piste. Ton avance fond, mais tu tiens.", "good": true, "effect": "insight" },
-      { "action": "Forcer sur le levier", "result": "Un bruit métallique. Ta main te fait mal.", "good": false, "effect": "heart" },
-      { "action": "Rentrer au stand", "result": "Tu perdrais trop de temps.", "good": false, "effect": "time" }
+      {
+        "action": "Ménager la boîte de vitesses",
+        "result": "Tu restes en piste. Ton avance fond, mais tu tiens.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Forcer sur le levier",
+        "result": "Un bruit métallique. Ta main te fait mal.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Rentrer au stand",
+        "result": "Tu perdrais trop de temps.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "La pluie commence à tomber.",
@@ -527,19 +1850,82 @@
   "sport_grand_public_22": {
     "opening": "Tu ouvres les yeux au milieu d'une pelouse. Vingt-deux personnes courent autour de toi. Tout le monde te regarde, et personne ne t'aime.",
     "spots": [
-      { "action": "Regarder ta tenue", "result": "Un maillot d'une couleur différente de celle des deux équipes. Un short noir.", "tier": 1, "follow": { "action": "Toucher ton oreille", "result": "Une oreillette. Des voix te parlent en continu." } },
-      { "action": "Regarder ton poignet", "result": "Deux montres. Une pour le temps de jeu, une autre qui vibre.", "tier": 1 },
-      { "action": "Écouter la foule", "result": "Elle siffle. Contre toi. Toujours.", "tier": 1 },
-      { "action": "Fouiller tes poches", "result": "Deux cartons de couleur, un jaune et un rouge. Un petit carnet.", "tier": 2, "follow": { "action": "Toucher ta ceinture", "result": "Une bombe de mousse blanche, pour tracer la ligne d'un mur." } },
-      { "action": "Porter quelque chose à ta bouche", "result": "Un sifflet. Un seul coup, et tout s'arrête.", "tier": 2 },
-      { "action": "Regarder les bords du terrain", "result": "Deux assistants avec des drapeaux. Ils lèvent le bras pour signaler un hors-jeu.", "tier": 2 },
-      { "action": "Courir vers un écran au bord du terrain", "result": "Tu revois l'action au ralenti. Tu dois décider : penalty ou pas.", "tier": 3, "follow": { "action": "Tracer un rectangle avec tes doigts", "result": "Tu confirmes la vidéo. Le stade rugit." } },
-      { "action": "Siffler trois coups", "result": "Le match est fini. Tu peux rentrer au vestiaire.", "tier": 3 }
+      {
+        "action": "Regarder ta tenue",
+        "result": "Un maillot d'une couleur différente de celle des deux équipes. Un short noir.",
+        "tier": 1,
+        "follow": {
+          "action": "Toucher ton oreille",
+          "result": "Une oreillette. Des voix te parlent en continu."
+        }
+      },
+      {
+        "action": "Regarder ton poignet",
+        "result": "Deux montres. Une pour le temps de jeu, une autre qui vibre.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter la foule",
+        "result": "Elle siffle. Contre toi. Toujours.",
+        "tier": 1
+      },
+      {
+        "action": "Fouiller tes poches",
+        "result": "Deux cartons de couleur, un jaune et un rouge. Un petit carnet.",
+        "tier": 2,
+        "follow": {
+          "action": "Toucher ta ceinture",
+          "result": "Une bombe de mousse blanche, pour tracer la ligne d'un mur."
+        }
+      },
+      {
+        "action": "Porter quelque chose à ta bouche",
+        "result": "Un sifflet. Un seul coup, et tout s'arrête.",
+        "tier": 2,
+        "follow": {
+          "action": "Écouter les voix dans ton oreille",
+          "result": "Des collègues installés devant des écrans, loin du terrain. Ils revoient chaque action."
+        }
+      },
+      {
+        "action": "Regarder les bords du terrain",
+        "result": "Deux assistants avec des drapeaux. Ils lèvent le bras pour signaler un hors-jeu.",
+        "tier": 2
+      },
+      {
+        "action": "Courir vers un écran au bord du terrain",
+        "result": "Tu revois l'action au ralenti. Tu dois décider : penalty ou pas.",
+        "tier": 3,
+        "follow": {
+          "action": "Tracer un rectangle avec tes doigts",
+          "result": "Tu confirmes la vidéo. Le stade rugit."
+        }
+      },
+      {
+        "action": "Siffler trois coups",
+        "result": "Le match est fini. Tu peux rentrer au vestiaire.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Laisser l'avantage", "result": "L'équipe attaquante marque. Tu as bien vu.", "good": true, "effect": "insight" },
-      { "action": "Te faire entourer par des joueurs", "result": "Ils crient tous à la fois. Tu recules.", "good": false, "effect": "heart" },
-      { "action": "Revoir l'action trop longtemps", "result": "Le public s'impatiente. Le match s'arrête trop.", "good": false, "effect": "time" }
+      {
+        "action": "Laisser l'avantage",
+        "result": "L'équipe attaquante marque. Tu as bien vu.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Te faire entourer par des joueurs",
+        "result": "Ils crient tous à la fois. Tu recules.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Revoir l'action trop longtemps",
+        "result": "Le public s'impatiente. Le match s'arrête trop.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Un attaquant tombe dans la surface.",
@@ -552,19 +1938,82 @@
   "sport_grand_public_23": {
     "opening": "Tu ouvres les yeux face à un grand espace vert. Derrière toi, un filet. Tu es seul, et ton cœur bat vite.",
     "spots": [
-      { "action": "Regarder tes mains", "result": "Des gants épais, rembourrés. Tes doigts sont protégés.", "tier": 1, "follow": { "action": "Regarder ta tenue", "result": "Un maillot d'une autre couleur que celle de tes coéquipiers." } },
-      { "action": "Regarder au-dessus de toi", "result": "Une barre transversale. Deux poteaux, de chaque côté.", "tier": 1 },
-      { "action": "Écouter les supporters", "result": "Ils crient derrière toi, près de ton dos.", "tier": 1 },
-      { "action": "Regarder le sol", "result": "Une ligne blanche juste sous tes pieds, un rectangle tracé devant toi.", "tier": 2, "follow": { "action": "Plonger sur un tir", "result": "Tu touches le ballon du bout des doigts. Corner." } },
-      { "action": "Crier sur tes défenseurs", "result": "Tu organises le mur, tu guides tout le monde.", "tier": 2 },
-      { "action": "Prendre le ballon à la main", "result": "Tu es le seul joueur à pouvoir le faire, et seulement dans ta surface.", "tier": 2 },
-      { "action": "Regarder le point blanc", "result": "Un adversaire pose le ballon à onze mètres de toi. Une séance de tirs au but.", "tier": 3, "follow": { "action": "Choisir un côté", "result": "Tu plonges à gauche. Tu arrêtes. Ton équipe accourt vers toi." } },
-      { "action": "Te tenir sur ta ligne", "result": "Le règlement t'oblige à garder un pied sur la ligne au moment du tir.", "tier": 3 }
+      {
+        "action": "Regarder tes mains",
+        "result": "Des gants épais, rembourrés. Tes doigts sont protégés.",
+        "tier": 1,
+        "follow": {
+          "action": "Regarder ta tenue",
+          "result": "Un maillot d'une autre couleur que celle de tes coéquipiers."
+        }
+      },
+      {
+        "action": "Regarder au-dessus de toi",
+        "result": "Une barre transversale. Deux poteaux, de chaque côté.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter les supporters",
+        "result": "Ils crient derrière toi, près de ton dos.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder le sol",
+        "result": "Une ligne blanche juste sous tes pieds, un rectangle tracé devant toi.",
+        "tier": 2,
+        "follow": {
+          "action": "Plonger sur un tir",
+          "result": "Tu touches le ballon du bout des doigts. Corner."
+        }
+      },
+      {
+        "action": "Crier sur tes défenseurs",
+        "result": "Tu organises le mur, tu guides tout le monde.",
+        "tier": 2,
+        "follow": {
+          "action": "Compter les joueurs du mur",
+          "result": "Quatre, cinq. Tu les places à la voix pour couvrir un côté du but."
+        }
+      },
+      {
+        "action": "Prendre le ballon à la main",
+        "result": "Tu es le seul joueur à pouvoir le faire, et seulement dans ta surface.",
+        "tier": 2
+      },
+      {
+        "action": "Regarder le point blanc",
+        "result": "Un adversaire pose le ballon à onze mètres de toi. Une séance de tirs au but.",
+        "tier": 3,
+        "follow": {
+          "action": "Choisir un côté",
+          "result": "Tu plonges à gauche. Tu arrêtes. Ton équipe accourt vers toi."
+        }
+      },
+      {
+        "action": "Te tenir sur ta ligne",
+        "result": "Le règlement t'oblige à garder un pied sur la ligne au moment du tir.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Rester debout le plus longtemps possible", "result": "Le tireur hésite. Tu arrêtes.", "good": true, "effect": "insight" },
-      { "action": "Sortir de ta surface", "result": "Un attaquant te contourne. Le but est vide.", "good": false, "effect": "heart" },
-      { "action": "Garder le ballon trop longtemps", "result": "L'arbitre te sanctionne et rend le ballon à l'adversaire.", "good": false, "effect": "time" }
+      {
+        "action": "Rester debout le plus longtemps possible",
+        "result": "Le tireur hésite. Tu arrêtes.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Sortir de ta surface",
+        "result": "Un attaquant te contourne. Le but est vide.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Garder le ballon trop longtemps",
+        "result": "L'arbitre te sanctionne et rend le ballon à l'adversaire.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Un tir part de loin.",
@@ -577,19 +2026,82 @@
   "sport_grand_public_24": {
     "opening": "Tu ouvres les yeux pieds nus sur un sol dur et sableux. Ton corps est énorme, massif, lourd. Un silence respectueux t'entoure.",
     "spots": [
-      { "action": "Regarder ta tenue", "result": "Une simple bande de tissu épais enroulée autour de ta taille. Rien d'autre.", "tier": 1, "follow": { "action": "Toucher tes cheveux", "result": "Longs, huilés, attachés en un chignon serré sur le haut du crâne." } },
-      { "action": "Regarder ta main", "result": "Une poignée de sel. Tu la jettes devant toi.", "tier": 1 },
-      { "action": "Écouter le public", "result": "Des cris brefs, dans une langue asiatique.", "tier": 1 },
-      { "action": "Regarder le sol", "result": "Un cercle d'argile, délimité par des ballots de paille.", "tier": 2, "follow": { "action": "Regarder au-dessus de toi", "result": "Un toit suspendu, comme celui d'un sanctuaire, avec de grands glands de couleur." } },
-      { "action": "Lever une jambe très haut", "result": "Tu la rabats lourdement sur le sol, pour chasser les mauvais esprits.", "tier": 2 },
-      { "action": "Regarder l'arbitre", "result": "Il porte un kimono de soie colorée et tient un éventail.", "tier": 2 },
-      { "action": "Charger ton adversaire", "result": "Le choc est violent. Tu pousses de tout ton poids pour le faire sortir du cercle.", "tier": 3, "follow": { "action": "Regarder les grandes affiches", "result": "Un tournoi de quinze jours, à Tokyo." } },
-      { "action": "Penser à ta vie", "result": "Tu vis dans une écurie avec d'autres lutteurs. Tu manges un ragoût riche pour garder ton poids.", "tier": 3 }
+      {
+        "action": "Regarder ta tenue",
+        "result": "Une simple bande de tissu épais enroulée autour de ta taille. Rien d'autre.",
+        "tier": 1,
+        "follow": {
+          "action": "Toucher tes cheveux",
+          "result": "Longs, huilés, attachés en un chignon serré sur le haut du crâne."
+        }
+      },
+      {
+        "action": "Regarder ta main",
+        "result": "Une poignée de sel. Tu la jettes devant toi.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter le public",
+        "result": "Des cris brefs, dans une langue asiatique.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder le sol",
+        "result": "Un cercle d'argile, délimité par des ballots de paille.",
+        "tier": 2,
+        "follow": {
+          "action": "Regarder au-dessus de toi",
+          "result": "Un toit suspendu, comme celui d'un sanctuaire, avec de grands glands de couleur."
+        }
+      },
+      {
+        "action": "Lever une jambe très haut",
+        "result": "Tu la rabats lourdement sur le sol, pour chasser les mauvais esprits.",
+        "tier": 2
+      },
+      {
+        "action": "Regarder l'arbitre",
+        "result": "Il porte un kimono de soie colorée et tient un éventail.",
+        "tier": 2,
+        "follow": {
+          "action": "Écouter l'homme à l'éventail",
+          "result": "Il pousse un cri bref pour lancer le combat, puis tourne autour de vous sans vous quitter des yeux."
+        }
+      },
+      {
+        "action": "Charger ton adversaire",
+        "result": "Le choc est violent. Tu pousses de tout ton poids pour le faire sortir du cercle.",
+        "tier": 3,
+        "follow": {
+          "action": "Regarder les grandes affiches",
+          "result": "Un tournoi de quinze jours, à Tokyo."
+        }
+      },
+      {
+        "action": "Penser à ta vie",
+        "result": "Tu vis dans une écurie avec d'autres lutteurs. Tu manges un ragoût riche pour garder ton poids.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Rester bas", "result": "Ton centre de gravité tient. Tu gagnes.", "good": true, "effect": "insight" },
-      { "action": "Te laisser déborder", "result": "Tu glisses hors du cercle.", "good": false, "effect": "heart" },
-      { "action": "Retarder le départ", "result": "Les préparations rituelles prennent du temps.", "good": false, "effect": "time" }
+      {
+        "action": "Rester bas",
+        "result": "Ton centre de gravité tient. Tu gagnes.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Te laisser déborder",
+        "result": "Tu glisses hors du cercle.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Retarder le départ",
+        "result": "Les préparations rituelles prennent du temps.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Le sel vole au-dessus du cercle.",
@@ -602,19 +2114,82 @@
   "sport_grand_public_25": {
     "opening": "Tu ouvres les yeux perché très haut. Sous toi, quelque chose de chaud et puissant respire. L'air sent l'herbe et la sueur animale.",
     "spots": [
-      { "action": "Regarder tes mains", "result": "Elles tiennent des rênes de cuir. Un petit fouet est glissé sous ton bras.", "tier": 1, "follow": { "action": "Regarder tes pieds", "result": "Ils sont posés dans des étriers très courts. Tes genoux remontent presque jusqu'à ton torse." } },
-      { "action": "Regarder ton corps", "result": "Petit, très léger. Tu fais tout pour ne pas prendre un gramme.", "tier": 1 },
-      { "action": "Écouter le bruit autour", "result": "Des sabots qui frappent le sol, le souffle rapide d'un animal puissant.", "tier": 1 },
-      { "action": "Regarder ta tenue", "result": "Une casaque de soie aux couleurs vives, celles du propriétaire. Une toque sur la tête.", "tier": 2, "follow": { "action": "Te souvenir de la pesée", "result": "Avant la course, on t'a pesé avec ta selle. Le poids compte au gramme près." } },
-      { "action": "Regarder la piste", "result": "Une piste d'herbe ovale, des tribunes immenses.", "tier": 2 },
-      { "action": "Regarder les autres", "result": "Une vingtaine de chevaux, sortis de stalles de départ.", "tier": 2 },
-      { "action": "Lire le programme", "result": "Le Prix de l'Arc de Triomphe, à Paris, le premier dimanche d'octobre. Deux mille quatre cents mètres.", "tier": 3, "follow": { "action": "Pousser ta monture dans la dernière ligne droite", "result": "Tu te relèves en selle et tu encourages le cheval. Il accélère." } },
-      { "action": "Franchir le poteau", "result": "Ton cheval passe le premier. Tu lèves le poing.", "tier": 3 }
+      {
+        "action": "Regarder tes mains",
+        "result": "Elles tiennent des rênes de cuir. Un petit fouet est glissé sous ton bras.",
+        "tier": 1,
+        "follow": {
+          "action": "Regarder tes pieds",
+          "result": "Ils sont posés dans des étriers très courts. Tes genoux remontent presque jusqu'à ton torse."
+        }
+      },
+      {
+        "action": "Regarder ton corps",
+        "result": "Petit, très léger. Tu fais tout pour ne pas prendre un gramme.",
+        "tier": 1
+      },
+      {
+        "action": "Écouter le bruit autour",
+        "result": "Des sabots qui frappent le sol, le souffle rapide d'un animal puissant.",
+        "tier": 1
+      },
+      {
+        "action": "Regarder ta tenue",
+        "result": "Une casaque de soie aux couleurs vives, celles du propriétaire. Une toque sur la tête.",
+        "tier": 2,
+        "follow": {
+          "action": "Te souvenir de la pesée",
+          "result": "Avant la course, on t'a pesé avec ta selle. Le poids compte au gramme près."
+        }
+      },
+      {
+        "action": "Regarder la piste",
+        "result": "Une piste d'herbe ovale, des tribunes immenses.",
+        "tier": 2,
+        "follow": {
+          "action": "Écouter le public",
+          "result": "Des parieurs qui hurlent un numéro, des jumelles braquées sur le peloton."
+        }
+      },
+      {
+        "action": "Regarder les autres",
+        "result": "Une vingtaine de chevaux, sortis de stalles de départ.",
+        "tier": 2
+      },
+      {
+        "action": "Lire le programme",
+        "result": "Le Prix de l'Arc de Triomphe, à Paris, le premier dimanche d'octobre. Deux mille quatre cents mètres.",
+        "tier": 3,
+        "follow": {
+          "action": "Pousser ta monture dans la dernière ligne droite",
+          "result": "Tu te relèves en selle et tu encourages le cheval. Il accélère."
+        }
+      },
+      {
+        "action": "Franchir le poteau",
+        "result": "Ton cheval passe le premier. Tu lèves le poing.",
+        "tier": 3
+      }
     ],
     "risks": [
-      { "action": "Rester à la corde", "result": "Tu économises ton cheval. Il reste du jus pour la fin.", "good": true, "effect": "insight" },
-      { "action": "Frapper trop fort", "result": "Les commissaires te sanctionnent.", "good": false, "effect": "heart" },
-      { "action": "Partir trop vite", "result": "Ton cheval s'épuise dans la ligne droite.", "good": false, "effect": "time" }
+      {
+        "action": "Rester à la corde",
+        "result": "Tu économises ton cheval. Il reste du jus pour la fin.",
+        "good": true,
+        "effect": "insight"
+      },
+      {
+        "action": "Frapper trop fort",
+        "result": "Les commissaires te sanctionnent.",
+        "good": false,
+        "effect": "heart"
+      },
+      {
+        "action": "Partir trop vite",
+        "result": "Ton cheval s'épuise dans la ligne droite.",
+        "good": false,
+        "effect": "time"
+      }
     ],
     "events": [
       "Les portes des stalles s'ouvrent d'un coup sec.",

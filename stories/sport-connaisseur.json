@@ -42,7 +42,11 @@
    {
     "action": "Regarder les spectateurs",
     "result": "Des hommes en chemise claire, un transistor collé à l'oreille. Des drapeaux noir, jaune et rouge flottent dans la foule.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Écouter un transistor au passage",
+     "result": "Le reporter parle d'un Belge seul en tête depuis la haute montagne."
+    }
    },
    {
     "action": "Penser au classement général",
@@ -117,7 +121,11 @@
    {
     "action": "Compter les coureurs autour de toi",
     "result": "Il n'y en a plus. Beaucoup ont abandonné dès les premières heures, réfugiés dans les voitures chauffées.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Regarder dans une voiture chauffée",
+     "result": "Des coureurs emmitouflés, le visage défait. Leur course s'est arrêtée là."
+    }
    },
    {
     "action": "Lire l'inscription sur ton maillot",
@@ -201,7 +209,11 @@
    {
     "action": "Lire ton dossard",
     "result": "Trois lettres sous ton numéro : FRA. Des anneaux olympiques partout autour du stade, dans une ville du sud des États-Unis.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Écouter le speaker",
+     "result": "Il présente en anglais les finalistes du 200 mètres, avec l'accent du Sud."
+    }
    },
    {
     "action": "Penser à ta dernière course",
@@ -285,7 +297,11 @@
    {
     "action": "Penser aux jours précédents",
     "result": "Tu as déjà gagné trois fois cette semaine : deux sprints et un saut dans le sable.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Compter tes médailles d'or",
+     "result": "Trois déjà : le 100 mètres, le 200 mètres et la longueur."
+    }
    },
    {
     "action": "Regarder tes coéquipiers",
@@ -369,7 +385,11 @@
    {
     "action": "Écouter les annonces",
     "result": "Elles se font en français et en anglais. Des drapeaux du monde entier pendent sous un grand toit.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Lire le nom de la ville",
+     "result": "Montréal. Des Jeux d'été au Canada, en 1976."
+    }
    },
    {
     "action": "Penser à ton entraîneur",
@@ -458,7 +478,11 @@
    {
     "action": "Compter tes combats",
     "result": "Plus de vingt-cinq combats professionnels, autant de victoires, presque toutes avant la limite.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Penser à ton ancien mentor",
+     "result": "Un vieil homme qui croyait en toi plus que quiconque. Il est mort l'an dernier."
+    }
    },
    {
     "action": "Regarder ta tenue",
@@ -537,7 +561,11 @@
    {
     "action": "Observer le premier rang",
     "result": "Des stars de cinéma assises au bord du terrain. Tu es à Los Angeles, au milieu des années 2000.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Regarder la date sur un billet",
+     "result": "Janvier 2006. Un simple match de saison régulière, en apparence."
+    }
    },
    {
     "action": "Penser à tes coéquipiers",
@@ -626,7 +654,11 @@
    {
     "action": "Regarder le bord du terrain",
     "result": "Deux anciens grands tireurs sont là. L'un d'eux détient un record que tout le monde attend de te voir battre.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Écouter le commentateur au bord du terrain",
+     "result": "Un ancien tireur d'élite des années 1990. Lui aussi a détenu ce record."
+    }
    },
    {
     "action": "Viser depuis la ligne courbe",
@@ -710,7 +742,11 @@
    {
     "action": "Penser à ton pays natal",
     "result": "Tu as quitté la Tchécoslovaquie à 18 ans pour jouer librement à l'Ouest. Tu es devenue américaine.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Penser à ta nouvelle nationalité",
+     "result": "Ton pays d'origine t'a longtemps vue comme une transfuge. Ici, le public t'adore."
+    }
    },
    {
     "action": "Compter tes titres ici",
@@ -789,7 +825,11 @@
    {
     "action": "Regarder le court",
     "result": "Du gazon, des tribunes vert sombre et violet. Le tournoi le plus prestigieux du monde.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Lever les yeux vers le tableau",
+     "result": "Finale du simple messieurs. En face, un New-Yorkais de 21 ans."
+    }
    },
    {
     "action": "Écouter les commentateurs",
@@ -873,7 +913,11 @@
    {
     "action": "Regarder ta voiture",
     "result": "Rouge, entièrement rouge, avec un cheval cabré sur fond jaune.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Penser à ton coéquipier",
+     "result": "Un Brésilien, fidèle soutien. Mais aujourd'hui, tout repose sur toi."
+    }
    },
    {
     "action": "Observer le circuit",
@@ -962,7 +1006,11 @@
    {
     "action": "Penser aux critiques",
     "result": "Beaucoup disent que tu gagnais seulement grâce à ta moto. Aujourd'hui, tu veux leur prouver le contraire.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Penser à ta nouvelle marque",
+     "result": "Une marque japonaise qui n'a plus gagné le titre depuis des années. Tu veux la relancer."
+    }
    },
    {
     "action": "Regarder ton numéro",
@@ -1041,7 +1089,11 @@
    {
     "action": "Écouter tes coéquipiers",
     "result": "Ils parlent catalan, espagnol, français. Toi, tu leur réponds avec l'accent du sud du Brésil.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Écouter ton entraîneur",
+     "result": "Un Néerlandais calme, ancien grand joueur. Il te laisse une liberté totale."
+    }
    },
    {
     "action": "Penser à ta saison",
@@ -1130,7 +1182,11 @@
    {
     "action": "Écouter tes coéquipiers",
     "result": "Ils parlent néerlandais. Tout le monde bouge, permute, attaque et défend : un football total.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ton sélectionneur",
+     "result": "Un homme strict qui t'a déjà dirigé à Amsterdam. On le surnomme le Général."
+    }
    },
    {
     "action": "Feinter une passe puis passer le ballon derrière ta jambe",
@@ -1214,7 +1270,11 @@
    {
     "action": "Regarder ton capitaine",
     "result": "Un grand milieu français, ton ami. Vous avez gagné une Coupe du monde ensemble.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Regarder l'équipe adverse",
+     "result": "Une équipe déjà reléguée, mais qui se bat comme si sa vie en dépendait."
+    }
    },
    {
     "action": "Tirer le penalty",
@@ -1293,7 +1353,11 @@
    {
     "action": "Regarder les tribunes",
     "result": "Un stade au nord de Paris, plein à craquer. Les Jeux se déroulent chez toi, en plein été.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Lever les yeux vers les gradins",
+     "result": "Des visages peints en bleu, blanc, rouge. Des drapeaux partout."
+    }
    },
    {
     "action": "Penser à ton poste habituel",
@@ -1382,7 +1446,11 @@
    {
     "action": "Penser à ton âge",
     "result": "Tu as vingt ans. Il y a peu, presque personne ne te connaissait hors de ton pays.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Penser à ton gabarit",
+     "result": "Près de deux mètres et bien plus de cent kilos. Personne n'a jamais vu un ailier pareil."
+    }
    },
    {
     "action": "Prendre le ballon sur l'aile gauche",
@@ -1461,7 +1529,11 @@
    {
     "action": "Observer la patinoire",
     "result": "Une patinoire au Canada, au début des années 1980. L'équipe adverse vient de Philadelphie.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Regarder le gardien adverse",
+     "result": "Il te fixe, nerveux. Ce soir, tout ce que tu tires semble rentrer."
+    }
    },
    {
     "action": "Penser à ton âge",
@@ -1545,7 +1617,11 @@
    {
     "action": "Regarder l'horloge officielle",
     "result": "Le temps de l'épreuve est écoulé. Mais personne ne veut que tu arrêtes d'essayer.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Écouter les autres skateurs",
+     "result": "Ils tapent leurs planches contre le rebord. Ils veulent tous que tu réussisses."
+    }
    },
    {
     "action": "Repenser à tes chutes",
@@ -1629,7 +1705,11 @@
    {
     "action": "Regarder ton adversaire",
     "result": "Un jeune surfeur hawaïen, en finale contre toi. Il pourrait être ton fils.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Regarder le tableau des scores",
+     "result": "C'est la finale. Il te faut une très grosse note pour passer devant."
+    }
    },
    {
     "action": "Penser à ton âge",
@@ -1713,7 +1793,11 @@
    {
     "action": "Observer le parcours",
     "result": "Une longue allée bordée d'arbres, dans un grand parc d'une capitale européenne. Tu en fais plusieurs fois le tour.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Lire une banderole",
+     "result": "Elle est en allemand. Tu cours en Autriche, un matin d'octobre."
+    }
    },
    {
     "action": "Regarder tes chaussures",
@@ -1797,7 +1881,11 @@
    {
     "action": "Penser à la course",
     "result": "Huit longueurs de nage libre. Il faudra gérer, puis tout donner à la fin.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Regarder tes adversaires",
+     "result": "Des nageuses de plusieurs pays, plus âgées que toi pour la plupart."
+    }
    },
    {
     "action": "Penser à ton entraîneur",
@@ -1881,7 +1969,11 @@
    {
     "action": "Regarder ta voiture",
     "result": "Une voiture de course hors norme, avec un énorme aileron arrière. Un lion sur le capot.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Regarder le public au bord de la route",
+     "result": "Des spectateurs en doudoune en plein été, qui crient en anglais."
+    }
    },
    {
     "action": "Chercher ton copilote",
@@ -1965,7 +2057,11 @@
    {
     "action": "Regarder ta tenue",
     "result": "Une chasuble blanche, avec un nom imprimé dans le dos. Pas le tien.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Regarder le tableau des scores",
+     "result": "Ton joueur est à égalité en tête. Il reste trois trous."
+    }
    },
    {
     "action": "Observer le joueur à côté de toi",
@@ -2049,7 +2145,11 @@
    {
     "action": "Écouter ton voisin",
     "result": "Un ancien joueur, ton consultant. Il prépare ses analyses tactiques.",
-    "tier": 2
+    "tier": 2,
+    "follow": {
+     "action": "Regarder le bloc-notes du consultant",
+     "result": "Des flèches, des schémas, des numéros de joueurs entourés."
+    }
    },
    {
     "action": "Relire tes fiches",
