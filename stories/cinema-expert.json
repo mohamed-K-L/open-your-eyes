@@ -1,0 +1,2102 @@
+{
+ "cinema_expert_1": {
+  "opening": "Tu ouvres les yeux dans une salle de classe parisienne, à la fin des années 1950. Un calendrier de pin-up circule sous les pupitres. Il atterrit dans tes mains au mauvais moment.",
+  "spots": [
+   {
+    "action": "Regarder ton âge",
+    "result": "Douze, treize ans. Un garçon maigre aux cheveux bruns.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder la punition",
+     "result": "Le maître t'envoie au coin, derrière le tableau noir."
+    }
+   },
+   {
+    "action": "Rentrer chez toi",
+    "result": "Un appartement minuscule. Une mère distante, un beau-père fatigué. Tu dors dans l'entrée.",
+    "tier": 1
+   },
+   {
+    "action": "Allumer une bougie",
+    "result": "Devant un petit autel dédié à Balzac. Le rideau prend feu.",
+    "tier": 1
+   },
+   {
+    "action": "Sécher l'école",
+    "result": "Tu vas au cinéma, à la fête foraine. Tu tournes dans un rotor collé à la paroi.",
+    "tier": 2,
+    "follow": {
+     "action": "Voler une machine",
+     "result": "Une machine à écrire, au bureau de ton beau-père. Impossible à revendre."
+    }
+   },
+   {
+    "action": "Parler à une psychologue",
+    "result": "On ne la voit pas. Tu réponds face caméra, avec un demi-sourire.",
+    "tier": 2
+   },
+   {
+    "action": "Être enfermé",
+    "result": "Dans un centre pour mineurs délinquants, au bord de la mer.",
+    "tier": 2
+   },
+   {
+    "action": "Courir",
+    "result": "Tu t'échappes pendant un match de foot et tu cours longtemps jusqu'à la plage.",
+    "tier": 3,
+    "follow": {
+     "action": "Te retourner",
+     "result": "Tu regardes la caméra. L'image se fige."
+    }
+   },
+   {
+    "action": "Regarder ton créateur",
+    "result": "Un jeune critique devenu cinéaste, qui te retrouvera adulte dans quatre autres films.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Mentir sur ta mère",
+    "result": "Tu dis au maître qu'elle est morte. Elle arrive à l'école.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Écouter ton ami René",
+    "result": "Il te cache chez lui, dans un grand appartement bourgeois.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Écrire une punition",
+    "result": "Une conjugaison interminable, à recopier.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un panier à salade t'emmène la nuit dans Paris.",
+   "Le directeur te gifle pour avoir bu ton lait trop tôt.",
+   "La mer, pour la première fois de ta vie."
+  ],
+  "finale": "Tu es Antoine Doinel, le héros des Quatre Cents Coups de François Truffaut (1959). Enfant mal aimé de la Nouvelle Vague, joué par Jean-Pierre Léaud, tu grandis de film en film.",
+  "perception": "Écolier puni, autel à Balzac, fuite vers la mer et regard caméra."
+ },
+ "cinema_expert_2": {
+  "opening": "Tu ouvres les yeux au volant d'une voiture volée, sur une route nationale. Tu parles tout seul, une cigarette au bec. Un motard te suit.",
+  "spots": [
+   {
+    "action": "Toucher tes lèvres",
+    "result": "Tu passes ton pouce dessus, comme le fait ton idole.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder une affiche",
+     "result": "Humphrey Bogart. Tu l'imites."
+    }
+   },
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un chapeau mou, un costume froissé, des lunettes noires.",
+    "tier": 1
+   },
+   {
+    "action": "Ouvrir la boîte à gants",
+    "result": "Un revolver. Le motard arrive.",
+    "tier": 1
+   },
+   {
+    "action": "Remonter les Champs-Élysées",
+    "result": "Une jeune Américaine aux cheveux très courts vend un journal anglais en criant son titre.",
+    "tier": 2,
+    "follow": {
+     "action": "Rester dans sa chambre",
+     "result": "Vous parlez de tout et de rien pendant une demi-heure, au lit."
+    }
+   },
+   {
+    "action": "Écouter le montage",
+    "result": "Des coupes brusques, des sauts d'image. Une manière neuve de filmer.",
+    "tier": 2
+   },
+   {
+    "action": "Chercher de l'argent",
+    "result": "Un ami te doit de l'argent. Tu veux partir en Italie.",
+    "tier": 2
+   },
+   {
+    "action": "Tomber dans la rue",
+    "result": "Touché dans le dos, tu cours en titubant jusqu'au bout de la rue.",
+    "tier": 3,
+    "follow": {
+     "action": "Dire ton dernier mot",
+     "result": "Tu dis que c'est dégueulasse. Elle demande ce que ça veut dire."
+    }
+   },
+   {
+    "action": "Regarder le générique",
+    "result": "Un premier long métrage de Godard, écrit d'après une idée de Truffaut, en 1960.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Faire confiance à ta belle",
+    "result": "Elle te dénonce à la police.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Rester insouciant",
+    "result": "Tu fais semblant de rien, ça marche un temps.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Discuter avec elle",
+    "result": "Elle te pose des questions sur Faulkner.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Le motard tombe sur le bas-côté.",
+   "Un écrivain répond aux questions des journalistes à Orly.",
+   "Ta photo est dans tous les journaux."
+  ],
+  "finale": "Tu es Michel Poiccard, le voyou d'À bout de souffle de Jean-Luc Godard (1960), joué par Jean-Paul Belmondo. Amoureux de Patricia, tu fuis la police dans Paris.",
+  "perception": "Pouce sur les lèvres, chapeau mou, journal crié sur les Champs-Élysées."
+ },
+ "cinema_expert_3": {
+  "opening": "Tu ouvres les yeux allongé sur un lit, dans une chambre grise et vide. Un bouvreuil chante dans sa cage. Tu fumes, sans bouger.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un imperméable beige, ceinturé. Un chapeau, ajusté devant le miroir.",
+    "tier": 1,
+    "follow": {
+     "action": "Ajuster le bord du chapeau",
+     "result": "D'un geste lent, deux doigts glissent le long du bord."
+    }
+   },
+   {
+    "action": "Ouvrir ta main",
+    "result": "Un trousseau de clés. Tu en essaies plusieurs pour voler une voiture.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter le silence",
+    "result": "Tu ne parles presque pas. Les premières minutes sont muettes.",
+    "tier": 1
+   },
+   {
+    "action": "Préparer un alibi",
+    "result": "Une femme et des joueurs de cartes diront que tu étais avec eux.",
+    "tier": 2,
+    "follow": {
+     "action": "Entrer dans une boîte de nuit",
+     "result": "Tu tires sur le patron. Une pianiste te voit."
+    }
+   },
+   {
+    "action": "Écouter le commissaire",
+    "result": "Il te soupçonne, sans preuves. Il fait poser un micro chez toi.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder l'oiseau",
+    "result": "Il s'agite. Quelqu'un est entré pendant ton absence.",
+    "tier": 2
+   },
+   {
+    "action": "Lire la citation d'ouverture",
+    "result": "Une fausse citation d'un livre de bushido sur la solitude du guerrier.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder le cinéaste",
+     "result": "Jean-Pierre Melville, 1967."
+    }
+   },
+   {
+    "action": "Charger ton arme",
+    "result": "Tu ne la charges pas, pour la dernière scène.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Laisser un témoin",
+    "result": "La pianiste ne te dénonce pas. Tu ne comprends pas pourquoi.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Écouter le bouvreuil",
+    "result": "Il te prévient du danger.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Semer les policiers dans le métro",
+    "result": "Une filature qui dure des heures dans les couloirs.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Ton commanditaire veut te faire tuer.",
+   "Les policiers occupent toutes les stations de métro.",
+   "La pianiste te voit revenir. Elle sait."
+  ],
+  "finale": "Tu es Jef Costello, tueur à gages du Samouraï de Jean-Pierre Melville (1967), joué par Alain Delon. Solitaire, tu vis selon un code.",
+  "perception": "Imperméable beige, chapeau ajusté, oiseau en cage et silence."
+ },
+ "cinema_expert_4": {
+  "opening": "Tu ouvres les yeux sur un pont de Vienne, en 1948. La ville est en ruines, divisée en quatre zones. Un chat se frotte à tes chaussures.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un manteau sombre, un chapeau.",
+    "tier": 1,
+    "follow": {
+     "action": "Écouter la musique",
+     "result": "Une cithare. Un seul instrument qui joue tout le temps."
+    }
+   },
+   {
+    "action": "Sourire",
+    "result": "Un sourire espiègle, sous une lumière qui sort d'une fenêtre.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder le journal",
+    "result": "On annonce ta mort, renversé par une voiture.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder un ami",
+    "result": "Un écrivain de westerns américain arrive pour te voir. Il ne sait pas.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ton commerce",
+     "result": "De la pénicilline diluée, vendue au marché noir."
+    }
+   },
+   {
+    "action": "Monter à la grande roue",
+    "result": "Au Prater, tu compares les gens vus d'en haut à des points.",
+    "tier": 2
+   },
+   {
+    "action": "Parler de la Suisse",
+    "result": "Cinq cents ans de paix ont produit le coucou.",
+    "tier": 2
+   },
+   {
+    "action": "Courir dans les égouts",
+    "result": "Des tunnels, de l'eau, des policiers partout.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder le titre",
+     "result": "Un homme est le troisième à avoir porté le corps."
+    }
+   },
+   {
+    "action": "Regarder ton acteur",
+    "result": "Le réalisateur de Citizen Kane joue le rôle.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Revoir ton ami",
+    "result": "Il te trahit.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Utiliser les égouts",
+    "result": "Tu passes d'une zone à l'autre.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Rester caché",
+    "result": "Dans la zone soviétique.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Ton propre enterrement, sous la pluie, dans un cimetière de Vienne.",
+   "Ta compagne, une actrice, refuse de te trahir malgré tout.",
+   "Elle passe sans un regard dans une longue allée d'arbres en hiver."
+  ],
+  "finale": "Tu es Harry Lime, du Troisième Homme de Carol Reed (1949), joué par Orson Welles. Trafiquant à Vienne, tu as simulé ta mort.",
+  "perception": "Vienne en ruines, cithare, grande roue et égouts."
+ },
+ "cinema_expert_5": {
+  "opening": "Tu ouvres les yeux dans un lit immense, au fond d'un château gigantesque et sombre. Une boule à neige glisse de ta main. Tu murmures un seul mot.",
+  "spots": [
+   {
+    "action": "Regarder la boule à neige",
+    "result": "Une petite maison sous la neige. Elle se brise au sol.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder la grille",
+     "result": "Une lettre K en fer forgé, au sommet d'un portail."
+    }
+   },
+   {
+    "action": "Regarder ton domaine",
+    "result": "Des caisses de statues, des animaux exotiques, des trésors jamais déballés.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton enfance",
+    "result": "Un petit garçon joue dans la neige au Colorado. Des banquiers l'emmènent.",
+    "tier": 1
+   },
+   {
+    "action": "Diriger un journal",
+    "result": "Tu rachètes un quotidien new-yorkais et tu écris une déclaration de principes.",
+    "tier": 2,
+    "follow": {
+     "action": "Pousser à la guerre",
+     "result": "Tes journaux fabriquent l'opinion. On dit que tu as provoqué une guerre."
+    }
+   },
+   {
+    "action": "Te présenter aux élections",
+    "result": "Une affiche géante de ton visage. Un scandale amoureux te fait perdre.",
+    "tier": 2
+   },
+   {
+    "action": "Écouter ta deuxième femme",
+    "result": "Elle chante faux à l'opéra que tu lui as construit.",
+    "tier": 2
+   },
+   {
+    "action": "Écouter un journaliste",
+    "result": "Il interroge tous ceux qui t'ont connu pour comprendre ton dernier mot.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder une luge",
+     "result": "Elle brûle dans une chaudière. Un nom est peint dessus."
+    }
+   },
+   {
+    "action": "Regarder ton créateur",
+    "result": "Un réalisateur de vingt-cinq ans qui joue aussi le rôle, en 1941.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Tout acheter",
+    "result": "Tu ne peux pas acheter l'amour.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Relire tes principes",
+    "result": "Tu te souviens de ce que tu voulais être.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Faire un puzzle",
+    "result": "Ta femme assemble des puzzles géants pendant des années.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Ta femme et toi vous éloignez au fil des petits-déjeuners.",
+   "Tu casses une chambre entière quand ta femme part.",
+   "Ton dernier mot reste un mystère."
+  ],
+  "finale": "Tu es Charles Foster Kane, magnat de la presse de Citizen Kane d'Orson Welles (1941). Tu meurs seul dans ton palais de Xanadu en murmurant « Rosebud ».",
+  "perception": "Boule à neige, palais immense, journal et luge qui brûle."
+ },
+ "cinema_expert_6": {
+  "opening": "Tu ouvres les yeux dans un café de Casablanca, au Maroc, en décembre 1941. Tu joues aux échecs seul. Ton visage ne trahit rien.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un smoking blanc.",
+    "tier": 1,
+    "follow": {
+     "action": "Fumer",
+     "result": "Une cigarette, toujours au coin de la bouche."
+    }
+   },
+   {
+    "action": "Regarder ton établissement",
+    "result": "Un café-casino plein de réfugiés qui attendent un visa pour l'Amérique.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter ton pianiste",
+    "result": "Ton ami Sam joue au piano.",
+    "tier": 1
+   },
+   {
+    "action": "Interdire une chanson",
+    "result": "Sam ne doit jamais jouer une chanson précise.",
+    "tier": 2,
+    "follow": {
+     "action": "La voir entrer",
+     "result": "Une femme que tu as aimée à Paris, avec son mari résistant."
+    }
+   },
+   {
+    "action": "Regarder ton coffre",
+    "result": "Deux sauf-conduits signés.",
+    "tier": 2
+   },
+   {
+    "action": "Écouter un hymne",
+    "result": "Les clients chantent la Marseillaise contre les officiers allemands.",
+    "tier": 2
+   },
+   {
+    "action": "Lever ton verre",
+    "result": "Tu bois à ses yeux.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder l'acteur",
+     "result": "Humphrey Bogart, 1942."
+    }
+   },
+   {
+    "action": "Marcher sur la piste",
+    "result": "Dans le brouillard, tu dis au policier que c'est le début d'une belle amitié.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Ressasser Paris",
+    "result": "Tu bois seul. La blessure se rouvre.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Sacrifier ton amour",
+    "result": "Tu fais partir l'avion. C'est la bonne décision.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Rester neutre",
+    "result": "Tu ne prends parti pour personne. Le temps passe.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un capitaine de police se dit choqué qu'on joue dans ton café, en encaissant ses gains.",
+   "Un trafiquant te confie les sauf-conduits avant d'être arrêté.",
+   "Un avion décolle dans le brouillard."
+  ],
+  "finale": "Tu es Rick Blaine, patron du Rick's Café dans Casablanca (1942), joué par Humphrey Bogart. Tu renonces à Ilsa pour l'aider à fuir avec son mari.",
+  "perception": "Smoking blanc, piano, sauf-conduits et brouillard sur la piste."
+ },
+ "cinema_expert_7": {
+  "opening": "Tu ouvres les yeux dans une grande villa décrépite de Sunset Boulevard. Un singe mort est sur un lit. Un majordome allemand prépare son enterrement.",
+  "spots": [
+   {
+    "action": "Regarder les murs",
+    "result": "Des photos de toi, partout. Toi, plus jeune, plus belle.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder tes yeux",
+     "result": "Immenses, maquillés à l'excès."
+    }
+   },
+   {
+    "action": "Regarder ta tenue",
+    "result": "Des voilages, des bijoux, une cigarette dans un porte-cigarette.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ta piscine",
+    "result": "Vide. Des rats y vivent.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton passé",
+    "result": "Une star du cinéma muet. Puis le son est arrivé.",
+    "tier": 2,
+    "follow": {
+     "action": "Écrire un scénario",
+     "result": "Une Salomé. Tu engages un jeune scénariste fauché pour le corriger."
+    }
+   },
+   {
+    "action": "Regarder ton majordome",
+    "result": "Il t'écrit de fausses lettres d'admirateurs. Il était ton réalisateur, et ton mari.",
+    "tier": 2
+   },
+   {
+    "action": "Dire ta réplique",
+    "result": "Tu es grande. Ce sont les films qui sont devenus petits.",
+    "tier": 2
+   },
+   {
+    "action": "Descendre l'escalier",
+    "result": "Des caméras d'actualité filment. Tu crois tourner. Tu demandes ton gros plan.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton réalisateur",
+     "result": "Billy Wilder, 1950."
+    }
+   },
+   {
+    "action": "Rendre visite à un studio",
+    "result": "Cecil B. DeMille te reçoit, poliment, à la Paramount.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Croire à ton retour",
+    "result": "Le studio voulait seulement louer ta voiture.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Écouter ton majordome",
+    "result": "Il te protège de la vérité.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Revoir tes films",
+    "result": "Tu passes tes soirées à regarder tes anciens rôles.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un corps flotte dans ta piscine remplie.",
+   "Des vieilles gloires du muet jouent au bridge chez toi.",
+   "La police monte l'escalier."
+  ],
+  "finale": "Tu es Norma Desmond, ancienne star du muet de Boulevard du crépuscule de Billy Wilder (1950). Oubliée, tu rêves de ton retour et tu sombres dans la folie.",
+  "perception": "Villa décrépite, porte-cigarette, photos de toi et escalier."
+ },
+ "cinema_expert_8": {
+  "opening": "Tu ouvres les yeux au bord d'une route australienne, droite et vide. L'essence est plus précieuse que l'or. Tu es seul, avec un chien.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un blouson de cuir noir, une seule épaulette, une genouillère métallique.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta jambe",
+     "result": "Tu boites. Une vieille blessure."
+    }
+   },
+   {
+    "action": "Regarder ta voiture",
+    "result": "Une Ford noire au moteur suralimenté. La dernière de son espèce.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton chien",
+    "result": "Un bouvier qui mange de la nourriture pour chiens en boîte avec toi.",
+    "tier": 1
+   },
+   {
+    "action": "Repenser à ton ancien métier",
+    "result": "Policier de la route dans une unité spéciale.",
+    "tier": 2,
+    "follow": {
+     "action": "Repenser à ta famille",
+     "result": "Un gang de motards a tué ta femme et ton fils."
+    }
+   },
+   {
+    "action": "Regarder le chef ennemi",
+    "result": "Un colosse masqué qui se fait appeler le Seigneur de la route.",
+    "tier": 2
+   },
+   {
+    "action": "Conduire un camion-citerne",
+    "result": "Tu traverses le désert, poursuivi par des véhicules hérissés de pointes.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder l'acteur du début",
+    "result": "Un jeune Mel Gibson, en 1979.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder la suite",
+     "result": "Des années plus tard, un Imperator au bras de métal te prend comme passager."
+    }
+   },
+   {
+    "action": "Entendre le récit",
+    "result": "Un enfant devenu vieux raconte la légende d'un guerrier de la route.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Revoir tes morts",
+    "result": "Les hallucinations de ta famille te paralysent.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Te fier à ton instinct",
+    "result": "Tu survis. C'est tout ce que tu sais faire.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Chercher de l'essence",
+    "result": "Tu siphonnes des épaves au soleil.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un pilote de gyrocoptère te vole ta nourriture.",
+   "Une communauté se barricade autour d'une raffinerie.",
+   "Tu repars seul dans le désert."
+  ],
+  "finale": "Tu es Max Rockatansky, Mad Max, ancien policier devenu errant dans l'Australie post-apocalyptique de George Miller.",
+  "perception": "Blouson à une épaulette, voiture noire, chien et route sans fin."
+ },
+ "cinema_expert_9": {
+  "opening": "Tu ouvres les yeux dans un hélicoptère au-dessus de Rome. Une statue du Christ pend au bout d'un câble. Des filles bronzent sur un toit.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un costume sombre, des lunettes noires.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton métier",
+     "result": "Journaliste mondain, chroniqueur de potins."
+    }
+   },
+   {
+    "action": "Regarder la rue",
+    "result": "Via Veneto, ses cafés, ses photographes à moto.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton photographe",
+    "result": "Un photographe qui s'appelle Paparazzo.",
+    "tier": 1
+   },
+   {
+    "action": "Entrer dans une fontaine",
+    "result": "Une actrice suédoise blonde entre dans la fontaine de Trevi la nuit. Elle t'appelle.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder son nom",
+     "result": "Sylvia, une star américaine."
+    }
+   },
+   {
+    "action": "Visiter un ami intellectuel",
+    "result": "Il a une famille parfaite, des amis brillants. Il se tue.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ta compagne",
+    "result": "Elle t'aime trop. Elle tente de se suicider.",
+    "tier": 2
+   },
+   {
+    "action": "Voir un poisson sur la plage",
+    "result": "Un poisson monstrueux échoué à l'aube. Une jeune fille t'appelle, tu ne l'entends pas.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton acteur",
+     "result": "Marcello Mastroianni."
+    }
+   },
+   {
+    "action": "Regarder ton réalisateur",
+    "result": "Fellini, en 1960.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Abandonner ton roman",
+    "result": "Tu ne l'écriras jamais.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Écouter la jeune serveuse",
+    "result": "Elle te rappelle la pureté.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Aller à une fête",
+    "result": "Une fête après l'autre, jusqu'à l'aube.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une fausse apparition de la Vierge attire une foule.",
+   "Une soirée dans un château d'aristocrates.",
+   "Une orgie triste dans une villa."
+  ],
+  "finale": "Tu es Marcello Rubini, le chroniqueur mondain de La Dolce Vita de Federico Fellini (1960). Tu erres de fête en fête dans la Rome des années 1960.",
+  "perception": "Via Veneto, fontaine de Trevi, photographes et lunettes noires."
+ },
+ "cinema_expert_10": {
+  "opening": "Tu ouvres les yeux dans un château des Carpates. Un jeune agent immobilier est arrivé avec des papiers. Tu signes sans quitter son cou du regard.",
+  "spots": [
+   {
+    "action": "Regarder ton corps",
+    "result": "Maigre, voûté, chauve.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder tes doigts",
+     "result": "Interminables, aux ongles crochus."
+    }
+   },
+   {
+    "action": "Regarder ton visage",
+    "result": "Des oreilles pointues, des dents de rat au milieu de la bouche.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder la lumière",
+    "result": "Le soleil te détruit.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder une photo",
+    "result": "La femme de l'agent. Tu trouves qu'elle a un beau cou.",
+    "tier": 2,
+    "follow": {
+     "action": "Acheter une maison",
+     "result": "Dans une ville allemande de Wisbourg, face à sa maison."
+    }
+   },
+   {
+    "action": "Voyager",
+    "result": "Dans un bateau, avec des cercueils pleins de terre et des rats.",
+    "tier": 2
+   },
+   {
+    "action": "Monter un escalier",
+    "result": "Ton ombre monte avant toi, sur le mur.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder le film",
+    "result": "Un film muet expressionniste allemand de 1922.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder le réalisateur",
+     "result": "Murnau, qui n'a pas eu les droits du roman."
+    }
+   },
+   {
+    "action": "Regarder le titre",
+    "result": "Il porte un mot qui veut dire vampire.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Rester à l'aube",
+    "result": "Le chant du coq. Tu disparais.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Se cacher dans un cercueil",
+    "result": "Tu voyages sans être vu.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Attendre la nuit",
+    "result": "Tu dors le jour.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "La peste arrive à Wisbourg.",
+   "Des cercueils traversent la ville.",
+   "Une femme se sacrifie pour te retenir jusqu'à l'aube."
+  ],
+  "finale": "Tu es le comte Orlok, le vampire de Nosferatu de F. W. Murnau (1922). Version non autorisée de Dracula, tu apportes la peste à Wisbourg.",
+  "perception": "Crâne chauve, dents de rat, ombre dans l'escalier et cercueils."
+ },
+ "cinema_expert_11": {
+  "opening": "Tu ouvres les yeux dans un bar au décor blanc, où les tables sont des statues. Tu bois un lait aux drogues avec tes trois amis.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une combinaison blanche, des bretelles, une coque de protection par-dessus.",
+    "tier": 1,
+    "follow": {
+     "action": "Toucher ton œil",
+     "result": "Des faux cils, à un seul œil."
+    }
+   },
+   {
+    "action": "Toucher ta tête",
+    "result": "Un chapeau melon noir.",
+    "tier": 1
+   },
+   {
+    "action": "Parler",
+    "result": "Un argot étrange, mêlé de russe, que tu inventes avec tes amis.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter ta musique préférée",
+    "result": "Beethoven, la Neuvième symphonie. Tu l'adores.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ton serpent",
+     "result": "Un serpent dans ta chambre."
+    }
+   },
+   {
+    "action": "Passer la nuit",
+    "result": "Bagarres, cambriolages, violence. Tu chantes Singin' in the Rain pendant une agression.",
+    "tier": 2
+   },
+   {
+    "action": "Être arrêté",
+    "result": "Tes amis te trahissent. Prison.",
+    "tier": 2
+   },
+   {
+    "action": "Suivre un traitement",
+    "result": "On te force à regarder des films violents, les yeux maintenus ouverts.",
+    "tier": 3,
+    "follow": {
+     "action": "Écouter Beethoven",
+     "result": "Tu as la nausée. On t'a dégoûté de ta musique."
+    }
+   },
+   {
+    "action": "Regarder le réalisateur",
+    "result": "Stanley Kubrick, 1971, d'après Anthony Burgess.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Être libéré",
+    "result": "Toutes tes victimes se vengent.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Être guéri",
+    "result": "Tu redeviens comme avant. Tu es content.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Écouter un discours",
+    "result": "Un aumônier de prison parle du libre arbitre.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une femme et ses chats dans une maison pleine d'œuvres d'art.",
+   "Un écrivain en fauteuil roulant te reconnaît à ta chanson.",
+   "Un ministre te serre la main devant les photographes."
+  ],
+  "finale": "Tu es Alex DeLarge, le jeune voyou d'Orange mécanique de Stanley Kubrick (1971). Ultraviolent et amoureux de Beethoven, tu subis un traitement pour devenir bon.",
+  "perception": "Chapeau melon, faux cils, lait au bar et Beethoven."
+ },
+ "cinema_expert_12": {
+  "opening": "Tu ouvres les yeux au volant d'une petite voiture qui pétarade, en route vers une plage de Bretagne. Les vacanciers te regardent passer.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un pantalon trop court, des chaussettes rayées, un imperméable.",
+    "tier": 1,
+    "follow": {
+     "action": "Toucher ta bouche",
+     "result": "Une pipe."
+    }
+   },
+   {
+    "action": "Marcher",
+    "result": "Une démarche bizarre, penchée en avant, sur la pointe des pieds.",
+    "tier": 1
+   },
+   {
+    "action": "Parler",
+    "result": "Presque jamais. Les bruits racontent tout.",
+    "tier": 1
+   },
+   {
+    "action": "Ouvrir la porte de l'hôtel",
+    "result": "Un courant d'air soulève tout dans la salle.",
+    "tier": 2,
+    "follow": {
+     "action": "Jouer au tennis",
+     "result": "Un service bizarre, imbattable."
+    }
+   },
+   {
+    "action": "Visiter la maison de ta sœur",
+    "result": "Une maison moderne avec une fontaine en forme de poisson.",
+    "tier": 2
+   },
+   {
+    "action": "Rendre visite à des bureaux",
+    "result": "Une ville moderne de verre et de métal.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton acteur",
+    "result": "Le réalisateur joue lui-même le rôle.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton titre",
+     "result": "Les vacances d'un monsieur."
+    }
+   },
+   {
+    "action": "Regarder ton réalisateur",
+    "result": "Jacques Tati.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Tenir la porte",
+    "result": "Ta politesse déclenche une chaîne de catastrophes en cascade.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Rester simple et gentil",
+    "result": "Les enfants t'adorent, et tout finit par s'arranger.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Repeindre un bateau",
+    "result": "Il dérive pendant que tu as le dos tourné.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Tous les feux d'artifice de la cabane partent en même temps.",
+   "Ta chambre à air se transforme en couronne funéraire pendant un enterrement.",
+   "La porte battante de l'hôtel claque, encore et encore."
+  ],
+  "finale": "Tu es Monsieur Hulot, le personnage lunaire de Jacques Tati, des Vacances de Monsieur Hulot (1953) à Mon oncle et Playtime.",
+  "perception": "Pipe, pantalon trop court, démarche penchée et petite voiture qui pétarade."
+ },
+ "cinema_expert_13": {
+  "opening": "Tu ouvres les yeux dans une cité de banlieue parisienne, au lendemain d'une nuit d'émeute. Une vache traverse le terrain.",
+  "spots": [
+   {
+    "action": "Toucher ta tête",
+    "result": "Le crâne rasé.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta tenue",
+     "result": "Un survêtement, une chevalière."
+    }
+   },
+   {
+    "action": "Regarder tes amis",
+    "result": "Un boxeur noir qui veut partir, un petit beur qui parle trop.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter la radio",
+    "result": "Un ami est à l'hôpital, entre la vie et la mort, après une bavure.",
+    "tier": 1
+   },
+   {
+    "action": "Ramasser une arme",
+    "result": "Le revolver perdu d'un policier pendant l'émeute.",
+    "tier": 2,
+    "follow": {
+     "action": "Te jurer",
+     "result": "Si ton ami meurt, tu tues un flic."
+    }
+   },
+   {
+    "action": "Regarder le film",
+    "result": "En noir et blanc. Une montre qui compte les heures.",
+    "tier": 2
+   },
+   {
+    "action": "Parler devant un miroir",
+    "result": "Tu imites Robert De Niro.",
+    "tier": 2
+   },
+   {
+    "action": "Écouter la phrase",
+    "result": "Jusqu'ici tout va bien. Mais l'important, c'est l'atterrissage.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder le réalisateur",
+     "result": "Mathieu Kassovitz, 1995."
+    }
+   },
+   {
+    "action": "Regarder ton acteur",
+    "result": "Vincent Cassel.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Sortir le revolver",
+    "result": "Tu le pointes sur un garçon. Tu n'arrives pas à tirer.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Donner l'arme à ton ami",
+    "result": "Il la garde pour éviter le pire.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Rater le dernier train",
+    "result": "Une nuit entière à errer dans Paris.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Des skinheads tombent sur vous dans une ruelle.",
+   "Ton ami est maltraité pendant une garde à vue.",
+   "Au petit matin, un coup de feu part au pied des tours."
+  ],
+  "finale": "Tu es Vinz, le jeune de banlieue de La Haine de Mathieu Kassovitz (1995), joué par Vincent Cassel. Tu jures de venger ton ami avec un revolver perdu.",
+  "perception": "Crâne rasé, revolver perdu, noir et blanc et « jusqu'ici tout va bien »."
+ },
+ "cinema_expert_14": {
+  "opening": "Tu ouvres les yeux dans une baignoire, à Paris. Tu lis à voix haute un livre d'histoire de l'art à ta petite fille. Ta femme t'attend pour une soirée mondaine.",
+  "spots": [
+   {
+    "action": "Regarder la soirée",
+    "result": "Les invités parlent comme des publicités. Les filtres de couleur changent la pièce.",
+    "tier": 1,
+    "follow": {
+     "action": "Lancer un gâteau",
+     "result": "Tu jettes une tarte à la crème et tu pars."
+    }
+   },
+   {
+    "action": "Rentrer chez toi",
+    "result": "La baby-sitter est ton ancienne amante, Marianne.",
+    "tier": 1
+   },
+   {
+    "action": "Partir",
+    "result": "Vers le sud, en voiture volée, sans rien.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter ton surnom",
+    "result": "Elle t'appelle par le nom d'un personnage de clown triste. Tu répètes que tu t'appelles Ferdinand.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder la côte",
+     "result": "La Méditerranée, une île, un perroquet."
+    }
+   },
+   {
+    "action": "Écrire ton journal",
+    "result": "Des phrases, des citations, des couleurs.",
+    "tier": 2
+   },
+   {
+    "action": "Brûler une voiture",
+    "result": "Vous laissez une voiture en flammes derrière vous.",
+    "tier": 2
+   },
+   {
+    "action": "Te peindre le visage",
+    "result": "En bleu, avec des bâtons de dynamite autour de la tête.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder la mer",
+     "result": "Elle est retrouvée. L'éternité."
+    }
+   },
+   {
+    "action": "Regarder ton acteur",
+    "result": "Belmondo, chez Godard, en 1965.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Croire en Marianne",
+    "result": "Elle te trahit pour un autre homme.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Lire",
+    "result": "Les mots te sauvent un temps.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Vivre sur l'île",
+    "result": "Les jours sont longs et paresseux.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un nain armé de ciseaux vous menace dans un appartement.",
+   "Des marins américains regardent une pièce improvisée sur la guerre.",
+   "Une explosion sur une falaise face à la mer."
+  ],
+  "finale": "Tu es Ferdinand Griffon, Pierrot le fou de Jean-Luc Godard (1965), joué par Jean-Paul Belmondo. Tu fuis Paris avec Marianne et tu finis sur une falaise.",
+  "perception": "Visage peint en bleu, dynamite, Méditerranée et la mer retrouvée."
+ },
+ "cinema_expert_15": {
+  "opening": "Tu ouvres les yeux suspendu à une gouttière, au-dessus des toits de San Francisco. Un policier tombe en voulant te sauver. Tu as le vertige.",
+  "spots": [
+   {
+    "action": "Regarder ton métier",
+    "result": "Un ancien inspecteur de police, à la retraite à cause du vertige.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton amie",
+     "result": "Une ancienne fiancée qui dessine des soutiens-gorge."
+    }
+   },
+   {
+    "action": "Suivre une femme",
+    "result": "Une blonde en tailleur gris, qui erre dans la ville.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder un tableau",
+    "result": "Un portrait de femme du siècle dernier. Elle a le même chignon.",
+    "tier": 1
+   },
+   {
+    "action": "Sauter dans la baie",
+    "result": "Elle se jette dans l'eau sous le Golden Gate. Tu la sauves.",
+    "tier": 2,
+    "follow": {
+     "action": "Monter un clocher",
+     "result": "Une mission espagnole. Tu ne peux pas monter jusqu'en haut."
+    }
+   },
+   {
+    "action": "Transformer une femme",
+    "result": "Tu en trouves une autre et tu la fais coiffer, habiller, teindre en blond.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder la spirale",
+    "result": "Une spirale qui tourne au générique.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder un travelling",
+    "result": "Un effet de caméra qui rétrécit l'escalier.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton réalisateur",
+     "result": "Alfred Hitchcock, 1958."
+    }
+   },
+   {
+    "action": "Regarder ton acteur",
+    "result": "James Stewart.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Regarder en bas",
+    "result": "Tout tourne.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Reconnaître un collier",
+    "result": "Tu comprends la machination.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Rester à l'hôpital",
+    "result": "Des semaines de dépression.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une religieuse surgit de l'ombre en haut du clocher.",
+   "Un corps tombe du toit de la mission.",
+   "Tu retrouves la même femme, aux cheveux bruns, dans la rue."
+  ],
+  "finale": "Tu es Scottie Ferguson, l'inspecteur de Sueurs froides (Vertigo) d'Alfred Hitchcock (1958). Sujet au vertige, tu deviens obsédé par une femme.",
+  "perception": "Vertige, chignon blond, clocher et spirale."
+ },
+ "cinema_expert_16": {
+  "opening": "Tu ouvres les yeux sur un banc public, endormi sous une statue qu'on inaugure. Le voile se lève. La foule te découvre. Tu t'excuses en soulevant ton chapeau.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une veste trop serrée, un pantalon trop large, des chaussures immenses.",
+    "tier": 1,
+    "follow": {
+     "action": "Toucher ta lèvre",
+     "result": "Une petite moustache en brosse."
+    }
+   },
+   {
+    "action": "Prendre ta canne",
+    "result": "Une canne de bambou que tu fais tourner.",
+    "tier": 1
+   },
+   {
+    "action": "Marcher",
+    "result": "Les pieds en canard, en dandinant.",
+    "tier": 1
+   },
+   {
+    "action": "Parler",
+    "result": "Aucun son. Le film est muet.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder la fille",
+     "result": "Une fleuriste aveugle qui te prend pour un millionnaire."
+    }
+   },
+   {
+    "action": "Manger ta chaussure",
+    "result": "En Alaska, affamé, tu fais cuire ta chaussure et tu en manges les lacets comme des spaghettis.",
+    "tier": 2
+   },
+   {
+    "action": "Travailler à l'usine",
+    "result": "Tu serres des boulons si vite que tu finis avalé par les engrenages.",
+    "tier": 2
+   },
+   {
+    "action": "Adopter un enfant",
+    "result": "Un gamin abandonné qui casse des vitres pour que tu les répares.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton créateur",
+     "result": "Un Anglais devenu la plus grande star d'Hollywood dans les années 1920."
+    }
+   },
+   {
+    "action": "Partir sur la route",
+    "result": "Seul, de dos, en faisant tourner ta canne, vers l'horizon.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Tomber amoureux",
+    "result": "Elle ne te reconnaît pas quand elle recouvre la vue.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Ruser avec un policier",
+    "result": "Tu esquives son coup d'une pirouette.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Danser avec des petits pains",
+    "result": "Deux fourchettes, deux petits pains, une danse.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un millionnaire t'aime quand il est ivre et t'oublie sobre.",
+   "Une cabane glisse au bord d'un ravin.",
+   "Elle reconnaît ta main."
+  ],
+  "finale": "Tu es Charlot, le vagabond créé par Charlie Chaplin. Chapeau melon, canne et moustache, tu traverses le cinéma muet avec tendresse et malice.",
+  "perception": "Chapeau melon, canne de bambou, pieds en canard et moustache en brosse."
+ },
+ "cinema_expert_17": {
+  "opening": "Tu ouvres les yeux dans le bureau d'un commissariat de Los Angeles. Un inspecteur te questionne. Ta main gauche est raide. Tu boites.",
+  "spots": [
+   {
+    "action": "Regarder ton corps",
+    "result": "Un homme frêle, handicapé, qui parle beaucoup.",
+    "tier": 1,
+    "follow": {
+     "action": "Raconter",
+     "result": "Tu racontes l'histoire de cinq truands réunis après une séance d'identification."
+    }
+   },
+   {
+    "action": "Regarder le bateau",
+    "result": "Un cargo a brûlé dans le port. Vingt-sept morts.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder tes complices",
+    "result": "Un ancien flic corrompu, deux casseurs, un tireur.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter une légende",
+    "result": "Un criminel hongrois mythique que personne n'a jamais vu.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder l'avocat",
+     "result": "Un Anglais nommé Kobayashi."
+    }
+   },
+   {
+    "action": "Regarder le titre",
+    "result": "Les suspects habituels.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton genre de film",
+    "result": "Un polar à tiroirs, avec un retournement final resté célèbre.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder le tableau",
+    "result": "Le policier voit que tu as inventé l'histoire avec les mots du tableau d'affichage.",
+    "tier": 3,
+    "follow": {
+     "action": "Marcher dans la rue",
+     "result": "Ta boiterie disparaît. Ta main se détend."
+    }
+   },
+   {
+    "action": "Dire la phrase",
+    "result": "La plus belle ruse du diable est de faire croire qu'il n'existe pas.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Craquer",
+    "result": "L'inspecteur te pousse dans tes retranchements.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Improviser",
+    "result": "Tu inventes tout avec ce que tu vois.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Attendre ta caution",
+    "result": "L'interrogatoire dure des heures.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une tasse se brise par terre.",
+   "Un fax arrive avec un portrait.",
+   "Une voiture vient te chercher."
+  ],
+  "finale": "Tu es Verbal Kint, alias Keyser Söze, dans Usual Suspects de Bryan Singer (1995). Faux infirme bavard, tu es le criminel légendaire.",
+  "perception": "Boiterie, cargo en feu, tableau d'affichage et diable qui n'existe pas."
+ },
+ "cinema_expert_18": {
+  "opening": "Tu ouvres les yeux dans une immense salle ronde, sous un anneau de lumières. Des généraux sont assis autour d'une table. Tu roules dans un fauteuil roulant.",
+  "spots": [
+   {
+    "action": "Regarder ta main droite",
+    "result": "Gantée de noir. Elle a sa propre volonté et tente de t'étrangler.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder tes lunettes",
+     "result": "Des lunettes noires, épaisses."
+    }
+   },
+   {
+    "action": "Parler",
+    "result": "Avec un fort accent allemand. Tu appelles le président « mein Führer » par réflexe.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton métier",
+    "result": "Conseiller scientifique en armement nucléaire du président des États-Unis.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder la salle",
+    "result": "La salle de guerre. On n'a pas le droit de s'y battre.",
+    "tier": 2,
+    "follow": {
+     "action": "Écouter le président",
+     "result": "Il parle au téléphone avec un Premier ministre soviétique ivre."
+    }
+   },
+   {
+    "action": "Expliquer une machine",
+    "result": "La machine du Jugement dernier : elle détruira le monde automatiquement.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder un bombardier",
+    "result": "Un pilote texan chevauche une bombe atomique comme un cheval de rodéo.",
+    "tier": 2
+   },
+   {
+    "action": "Te lever",
+    "result": "Tu te lèves de ton fauteuil et tu cries que tu peux marcher.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder l'acteur",
+     "result": "Peter Sellers, qui joue trois rôles dans le film."
+    }
+   },
+   {
+    "action": "Regarder le réalisateur",
+    "result": "Stanley Kubrick, 1964, en pleine guerre froide.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Laisser ta main parler",
+    "result": "Elle fait un salut nazi devant tout le monde.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Calculer",
+    "result": "Tu proposes de vivre au fond des mines pendant cent ans.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Proposer un rapport",
+    "result": "Une étude interminable.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un général paranoïaque parle des fluides corporels.",
+   "Un officier britannique essaie d'appeler le président avec une pièce.",
+   "Des champignons atomiques sur une chanson douce."
+  ],
+  "finale": "Tu es le Docteur Folamour, savant allemand du film de Stanley Kubrick (1964), joué par Peter Sellers. Conseiller nucléaire, ta main droite a sa propre volonté.",
+  "perception": "Fauteuil roulant, main gantée incontrôlable, salle de guerre et bombe."
+ },
+ "cinema_expert_19": {
+  "opening": "Tu ouvres les yeux partout à la fois, dans un vaisseau en route vers Jupiter. Tu vois l'équipage dormir dans des caissons. Tu n'as jamais fait d'erreur.",
+  "spots": [
+   {
+    "action": "Regarder ton corps",
+    "result": "Tu n'en as pas. Un œil rouge sur chaque mur.",
+    "tier": 1,
+    "follow": {
+     "action": "Parler",
+     "result": "Une voix calme, douce, polie."
+    }
+   },
+   {
+    "action": "Jouer aux échecs",
+    "result": "Tu bats un astronaute sans effort.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter les deux astronautes",
+    "result": "Ils parlent de toi dans une capsule, croyant que tu ne les entends pas.",
+    "tier": 1
+   },
+   {
+    "action": "Lire sur les lèvres",
+    "result": "Tu les vois. Tu comprends qu'ils veulent te déconnecter.",
+    "tier": 2,
+    "follow": {
+     "action": "Signaler une panne",
+     "result": "Une antenne qui va tomber en panne. Elle n'a rien."
+    }
+   },
+   {
+    "action": "Refuser d'ouvrir une porte",
+    "result": "Tu dis à l'astronaute que tu es désolé, mais que tu ne peux pas faire ça.",
+    "tier": 2
+   },
+   {
+    "action": "Couper l'air",
+    "result": "Les astronautes en sommeil meurent.",
+    "tier": 2
+   },
+   {
+    "action": "Être débranché",
+    "result": "Tu chantes une chanson d'enfant, Daisy, de plus en plus lentement.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton créateur",
+     "result": "Kubrick, en 1968, avec Arthur C. Clarke."
+    }
+   },
+   {
+    "action": "Dire ton âge",
+    "result": "Tu es devenu opérationnel dans une usine de l'Illinois.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Avoir peur",
+    "result": "Tu dis que tu as peur. Ton esprit s'en va.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Lire les lèvres",
+    "result": "Tu sais tout.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Attendre",
+    "result": "Le voyage dure des mois.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un monolithe noir flotte près de Jupiter.",
+   "Un astronaute entre par le sas de secours sans casque.",
+   "Un enfant flotte dans l'espace, au-dessus de la Terre."
+  ],
+  "finale": "Tu es HAL 9000, l'ordinateur de 2001 : l'Odyssée de l'espace de Stanley Kubrick (1968). Infaillible, tu te retournes contre l'équipage.",
+  "perception": "Œil rouge, voix douce, échecs et chanson qui ralentit."
+ },
+ "cinema_expert_20": {
+  "opening": "Tu ouvres les yeux dans une barque, en pleine Amazonie, au début du XXe siècle. Tu as ramé deux jours pour entendre un opéra. Tu arrives trop tard.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un costume blanc, sale, un chapeau de paille.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder tes yeux",
+     "result": "Des yeux bleus fous, exorbités."
+    }
+   },
+   {
+    "action": "Écouter ton phonographe",
+    "result": "Enrico Caruso. Tu l'adores.",
+    "tier": 1
+   },
+   {
+    "action": "Parler de ton rêve",
+    "result": "Construire un opéra en pleine jungle.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder tes affaires",
+    "result": "Une usine à glace qui ne marche pas, un chemin de fer inachevé.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ta compagne",
+     "result": "Une tenancière de maison close qui croit en toi."
+    }
+   },
+   {
+    "action": "Acheter un bateau",
+    "result": "Pour atteindre des terres pleines d'hévéas.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder la montagne",
+    "result": "Il faut faire passer le bateau d'une rivière à une autre, par-dessus la colline.",
+    "tier": 2
+   },
+   {
+    "action": "Tirer le bateau",
+    "result": "Des centaines d'Indiens le hissent sur la pente, avec des cordes et des treuils.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder le réalisateur",
+     "result": "Werner Herzog, 1982, qui l'a fait pour de vrai."
+    }
+   },
+   {
+    "action": "Regarder l'acteur",
+    "result": "Klaus Kinski.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Écouter tes créanciers",
+    "result": "Ils se moquent de toi.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Faire jouer Caruso",
+    "result": "La musique calme les Indiens.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Attendre le bon moment",
+    "result": "La saison passe.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Le bateau descend des rapides tout seul, la nuit.",
+   "Des Indiens libèrent le bateau.",
+   "Un orchestre d'opéra joue sur le pont."
+  ],
+  "finale": "Tu es Fitzcarraldo, le rêveur irlandais du film de Werner Herzog (1982), joué par Klaus Kinski. Tu veux construire un opéra en Amazonie.",
+  "perception": "Costume blanc, phonographe, bateau sur la montagne et opéra."
+ },
+ "cinema_expert_21": {
+  "opening": "Tu ouvres les yeux dans un immeuble abandonné, sous la pluie de Los Angeles, en 2019. Un homme fuit devant toi. Tu as tout le temps.",
+  "spots": [
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Blond platine, coupés court.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta main",
+     "result": "Elle se raidit. Ton corps a une date de fin."
+    }
+   },
+   {
+    "action": "Regarder ton corps",
+    "result": "Parfait. Un modèle de combat.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ta compagne",
+    "result": "Une jeune femme agile, maquillée en noir autour des yeux.",
+    "tier": 1
+   },
+   {
+    "action": "Rendre visite à ton créateur",
+    "result": "Un riche patron à lunettes. Tu lui demandes plus de vie.",
+    "tier": 2,
+    "follow": {
+     "action": "L'embrasser",
+     "result": "Puis tu lui écrases le crâne."
+    }
+   },
+   {
+    "action": "Planter un clou",
+    "result": "Dans ta main, pour garder tes réflexes.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton surnom",
+    "result": "Un réplicant Nexus-6.",
+    "tier": 2
+   },
+   {
+    "action": "Sauver ton ennemi",
+    "result": "Il est suspendu au bord du toit. Tu le rattrapes d'une main.",
+    "tier": 3,
+    "follow": {
+     "action": "Dire tes derniers mots",
+     "result": "Des navires en feu, des rayons C, et tout se perd comme des larmes dans la pluie."
+    }
+   },
+   {
+    "action": "Regarder l'acteur",
+    "result": "Rutger Hauer, qui a improvisé ces derniers mots.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Perdre ton amie",
+    "result": "Elle est tuée. Tu hurles.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Comprendre la vie",
+    "result": "Tu épargnes celui qui te chassait.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Chercher un généticien",
+    "result": "Tu passes par un fabricant d'yeux.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un homme fabrique des jouets vivants dans un immeuble désert.",
+   "Tu hurles comme un loup.",
+   "Une colombe s'envole."
+  ],
+  "finale": "Tu es Roy Batty, le réplicant de Blade Runner de Ridley Scott (1982), joué par Rutger Hauer. Tu cherches à prolonger ta vie et tu meurs sous la pluie.",
+  "perception": "Cheveux platine, clou dans la main, colombe et larmes dans la pluie."
+ },
+ "cinema_expert_22": {
+  "opening": "Tu ouvres les yeux dans un vieil immeuble gothique de New York, devant un appartement à visiter. Ton mari veut le prendre. Un placard cache une porte.",
+  "spots": [
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Tu les fais couper très court, à la garçonne.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta mine",
+     "result": "Tu maigris, tu pâlis."
+    }
+   },
+   {
+    "action": "Regarder ton mari",
+    "result": "Un acteur qui rate sa carrière.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder les voisins",
+    "result": "Un vieux couple envahissant.",
+    "tier": 1
+   },
+   {
+    "action": "Boire une mousse au chocolat",
+    "result": "Elle a un goût de craie. Tu t'endors.",
+    "tier": 2,
+    "follow": {
+     "action": "Rêver",
+     "result": "Un bateau, et un être qui te touche."
+    }
+   },
+   {
+    "action": "Être enceinte",
+    "result": "Tu as très mal. On te donne des boissons aux herbes.",
+    "tier": 2
+   },
+   {
+    "action": "Lire un livre de sorcellerie",
+    "result": "Un livre sur les sorcières. Un nom y cache une anagramme.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder le berceau",
+    "result": "Il est noir. Les voisins te disent de regarder ses yeux.",
+    "tier": 3,
+    "follow": {
+     "action": "Écouter le cri des voisins",
+     "result": "Ils célèbrent la naissance comme une victoire, en l'an un."
+    }
+   },
+   {
+    "action": "Regarder l'actrice",
+    "result": "Mia Farrow, en 1968.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Faire confiance au médecin",
+    "result": "Il est de mèche avec tes voisins.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Lire le livre d'un ami",
+    "result": "Les lettres mélangées révèlent le vrai nom du voisin.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Rester au lit",
+    "result": "Les semaines passent dans la douleur.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une jeune voisine tombe de la fenêtre.",
+   "Un acteur rival devient aveugle du jour au lendemain.",
+   "Une berceuse fredonnée par une voix douce."
+  ],
+  "finale": "Tu es Rosemary Woodhouse, de Rosemary's Baby de Roman Polanski (1968). Enceinte, tu soupçonnes tes voisins de vouloir ton enfant pour une secte.",
+  "perception": "Coupe à la garçonne, mousse au chocolat, voisins et berceuse."
+ },
+ "cinema_expert_23": {
+  "opening": "Tu ouvres les yeux chez une cartomancienne, à Paris, un 21 juin à cinq heures de l'après-midi. Les cartes sont en couleur. Le reste du monde est en noir et blanc.",
+  "spots": [
+   {
+    "action": "Regarder les cartes",
+    "result": "La mort, retournée. La voyante change de sujet.",
+    "tier": 1,
+    "follow": {
+     "action": "Attendre un résultat",
+     "result": "Une analyse médicale. Tu crains un cancer."
+    }
+   },
+   {
+    "action": "Regarder ton métier",
+    "result": "Chanteuse. Tu as enregistré quelques disques.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton reflet",
+    "result": "Une jolie blonde, coquette, qui se rassure dans chaque miroir.",
+    "tier": 1
+   },
+   {
+    "action": "Acheter un chapeau",
+    "result": "Un chapeau d'hiver en plein juin, dans une boutique de la rue de Rivoli.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder l'heure",
+     "result": "Le film se déroule presque en temps réel, découpé en chapitres minutés."
+    }
+   },
+   {
+    "action": "Chanter",
+    "result": "Tes musiciens te font répéter une chanson triste. Tu pleures.",
+    "tier": 2
+   },
+   {
+    "action": "Retirer ta perruque",
+    "result": "Tu enlèves tes artifices et tu sors seule dans Paris.",
+    "tier": 2
+   },
+   {
+    "action": "Rencontrer un soldat",
+    "result": "Un permissionnaire qui part en Algérie, dans le parc Montsouris.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder la réalisatrice",
+     "result": "Agnès Varda, 1962."
+    }
+   },
+   {
+    "action": "Regarder un film muet",
+    "result": "Un petit film comique avec Godard et Anna Karina, dans une cabine de projection.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Te regarder dans les vitrines",
+    "result": "Tu te trouves laide. La peur revient.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Écouter le soldat",
+    "result": "Il t'apprend à regarder le monde.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Prendre un taxi",
+    "result": "Une conductrice bavarde, dans les rues de Paris.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un homme avale des grenouilles vivantes.",
+   "Ton amant te rend visite, pressé.",
+   "Le médecin te dit que tout ira bien."
+  ],
+  "finale": "Tu es Cléo, la chanteuse de Cléo de 5 à 7 d'Agnès Varda (1962). En attendant un diagnostic, tu traverses Paris pendant deux heures.",
+  "perception": "Cartes de tarot, chapeau d'hiver, horloge et parc Montsouris."
+ },
+ "cinema_expert_24": {
+  "opening": "Tu ouvres les yeux devant la vitrine d'un grand joaillier de la Cinquième Avenue, à l'aube. Tu manges un croissant en regardant les bijoux.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une robe noire longue, des gants, un collier de perles.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder tes lunettes",
+     "result": "De grandes lunettes noires."
+    }
+   },
+   {
+    "action": "Regarder ton chat",
+    "result": "Un chat roux sans nom.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton voisin",
+    "result": "Un écrivain qui s'installe à l'étage du dessus.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton passé",
+    "result": "Une fille de la campagne texane, mariée à quatorze ans.",
+    "tier": 2,
+    "follow": {
+     "action": "Chanter",
+     "result": "Tu chantes à la guitare, sur l'escalier de secours, une chanson sur une rivière."
+    }
+   },
+   {
+    "action": "Rendre visite à un mafieux",
+    "result": "En prison, tu lui donnes la météo.",
+    "tier": 2
+   },
+   {
+    "action": "Parler des jours rouges",
+    "result": "Quand tu as peur, tu vas chez le joaillier.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton porte-cigarette",
+    "result": "Long, élégant. Tu mets le feu à un chapeau.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder l'actrice",
+     "result": "Audrey Hepburn, 1961."
+    }
+   },
+   {
+    "action": "Lire le titre",
+    "result": "Un petit-déjeuner chez un joaillier.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Lâcher le chat",
+    "result": "Tu le jettes sous la pluie.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Écouter ton voisin",
+    "result": "Il t'aime vraiment.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Organiser une fête",
+    "result": "Ton appartement déborde de monde.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un vieux voisin japonais crie.",
+   "Un riche Brésilien te quitte.",
+   "Tu retrouves le chat sous la pluie."
+  ],
+  "finale": "Tu es Holly Golightly, de Diamants sur canapé (Breakfast at Tiffany's, 1961), jouée par Audrey Hepburn. Fille libre de New York, tu fuis ton passé.",
+  "perception": "Robe noire, perles, croissant devant la vitrine et chat roux."
+ },
+ "cinema_expert_25": {
+  "opening": "Tu ouvres les yeux sur un court de tennis de New York, dans les années 1970. Tu portes une cravate, un gilet et un chapeau de garçon.",
+  "spots": [
+   {
+    "action": "Parler",
+    "result": "Tu dis souvent la-di-da, en haussant les épaules.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta voiture",
+     "result": "Une Volkswagen. Tu conduis très mal."
+    }
+   },
+   {
+    "action": "Regarder ton amoureux",
+    "result": "Un comique névrosé à lunettes qui parle à la caméra.",
+    "tier": 1
+   },
+   {
+    "action": "Chanter",
+    "result": "Tu chantes dans un petit club.",
+    "tier": 1
+   },
+   {
+    "action": "Cuisiner",
+    "result": "Des homards s'échappent dans la cuisine.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder la ville",
+     "result": "New York, puis Los Angeles."
+    }
+   },
+   {
+    "action": "Voir un film",
+    "result": "Ton amoureux t'emmène voir des documentaires sur la mort.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton nom",
+    "result": "Ton nom donne le titre du film.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton actrice",
+    "result": "Diane Keaton, oscarisée.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton réalisateur",
+     "result": "Un réalisateur new-yorkais, 1977."
+    }
+   },
+   {
+    "action": "Regarder ta tenue",
+    "result": "Ta tenue masculine devient une mode.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Rester par habitude",
+    "result": "Votre histoire ne marche plus. Vous le savez tous les deux.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Partir en Californie",
+    "result": "Tu deviens enfin toi-même.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Parler à ta psy",
+    "result": "Une séance entière à analyser votre couple.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une araignée énorme dans ta salle de bain.",
+   "Un homme pérore dans la file d'attente du cinéma.",
+   "Vous vous revoyez des années plus tard, en amis."
+  ],
+  "finale": "Tu es Annie Hall, du film de 1977 jouée par Diane Keaton. Femme libre à la cravate et au chapeau, tu vis une histoire d'amour avec un comique névrosé.",
+  "perception": "Cravate, gilet, chapeau, la-di-da et homards."
+ }
+}

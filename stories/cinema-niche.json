@@ -1,0 +1,2102 @@
+{
+ "cinema_niche_1": {
+  "opening": "Tu ouvres les yeux dans un appartement modeste de New York. Tu as dormi assis sur une chaise, tout habillé, une arme à portée de main.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un long manteau, un bonnet noir, de petites lunettes rondes et sombres.",
+    "tier": 1,
+    "follow": {
+     "action": "Boire ton verre",
+     "result": "Du lait. Uniquement du lait."
+    }
+   },
+   {
+    "action": "Arroser la plante",
+    "result": "Une plante verte en pot. Tu la sors chaque matin au soleil, puis tu la rentres.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter ton accent",
+    "result": "Tu parles peu, avec un accent italien.",
+    "tier": 1
+   },
+   {
+    "action": "Ouvrir la porte",
+    "result": "Une gamine de douze ans, le nez en sang, te supplie de la laisser entrer.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ta profession",
+     "result": "Tu fais disparaître des gens pour un restaurateur du quartier."
+    }
+   },
+   {
+    "action": "Lui apprendre ton métier",
+    "result": "Elle veut que tu lui apprennes à tirer pour venger son petit frère.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton ennemi",
+    "result": "Un policier corrompu qui avale des pilules en écoutant Beethoven.",
+    "tier": 2
+   },
+   {
+    "action": "Lire ton nom sur l'affiche",
+    "result": "Le film porte ton prénom, et on te surnomme le nettoyeur.",
+    "tier": 3,
+    "follow": {
+     "action": "Écouter la fillette",
+     "result": "Mathilda, avec son carré brun et son tour de cou noir."
+    }
+   },
+   {
+    "action": "Sortir de l'immeuble encerclé",
+    "result": "Déguisé en policier blessé, tu marches vers la lumière.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Laisser quelqu'un s'attacher à toi",
+    "result": "Dans ton métier, c'est une faiblesse. Pourtant c'est déjà fait.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Observer avant d'entrer",
+    "result": "Tu vois l'homme caché avant qu'il te voie.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Aller au cinéma",
+    "result": "Une comédie musicale de Gene Kelly. Tu restes jusqu'au bout.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un policier hurle qu'il veut tout le monde.",
+   "La fillette replante la plante dans le jardin d'une école.",
+   "Une grenade se décroche dans un couloir."
+  ],
+  "finale": "Tu es Léon, le tueur à gages au grand cœur du film de Luc Besson. Tu protèges Mathilda, une enfant dont la famille a été tuée par un policier corrompu.",
+  "perception": "Bonnet, lunettes rondes, verre de lait et plante verte."
+ },
+ "cinema_niche_2": {
+  "opening": "Tu ouvres les yeux dans un appartement blanc et luxueux de Manhattan. Tu commences ta routine du matin, chronométrée à la seconde.",
+  "spots": [
+   {
+    "action": "Regarder ton visage",
+    "result": "Tu poses un masque à la menthe et tu attends qu'il sèche.",
+    "tier": 1,
+    "follow": {
+     "action": "Compter tes abdos",
+     "result": "Mille par jour."
+    }
+   },
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un costume gris parfaitement coupé, des bretelles, les cheveux plaqués.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter tes collègues",
+    "result": "Ils parlent de réservations dans des restaurants et de banques.",
+    "tier": 1
+   },
+   {
+    "action": "Sortir ta carte de visite",
+    "result": "Coquille d'œuf, police sobre. Un collègue en a une plus belle. Tu transpires.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ton métier",
+     "result": "Tu travailles à Wall Street, à la fin des années 1980."
+    }
+   },
+   {
+    "action": "Mettre un disque",
+    "result": "Tu commentes la pop de l'époque avec un sérieux absolu avant de passer à l'acte.",
+    "tier": 2
+   },
+   {
+    "action": "Poser un ciré",
+    "result": "Tu étales du papier journal par terre et tu enfiles un imperméable transparent.",
+    "tier": 2
+   },
+   {
+    "action": "Rendre une cassette vidéo",
+    "result": "Tu dois rendre des cassettes. C'est ton excuse pour tout.",
+    "tier": 3,
+    "follow": {
+     "action": "Confesser tes crimes",
+     "result": "Tu laisses un message à ton avocat. Il croit à une blague."
+    }
+   },
+   {
+    "action": "Lire le titre du livre",
+    "result": "Un psychopathe américain.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Perdre le contrôle en public",
+    "result": "Ton masque se fissure. Les gens commencent à te regarder.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Observer les autres",
+    "result": "Personne ne te voit vraiment. Personne ne remarque rien.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Chercher une table au restaurant à la mode",
+    "result": "Impossible d'avoir une réservation.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un détective te pose des questions polies.",
+   "Un distributeur de billets te demande de lui donner un chat.",
+   "Tes amis t'appellent par un autre nom."
+  ],
+  "finale": "Tu es Patrick Bateman, le golden boy d'American Psycho. Banquier de Wall Street obsédé par l'apparence, tu caches une folie meurtrière.",
+  "perception": "Masque à la menthe, cartes de visite, ciré transparent et cassettes à rendre."
+ },
+ "cinema_niche_3": {
+  "opening": "Tu ouvres les yeux dans une station-service du Texas, au milieu de nulle part. Le vieux gérant te regarde. Tu sors une pièce.",
+  "spots": [
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Une coupe au bol, noire, raide.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton expression",
+     "result": "Calme. Sans aucune émotion."
+    }
+   },
+   {
+    "action": "Lancer la pièce",
+    "result": "Tu demandes au gérant de choisir pile ou face, sans lui dire l'enjeu.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton arme",
+    "result": "Une bouteille d'air comprimé reliée à un pistolet pour abattre le bétail.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder la mallette",
+    "result": "Deux millions de dollars d'un trafic qui a mal tourné. Un chasseur l'a trouvée.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder le paysage",
+     "result": "Le désert de l'ouest du Texas, en 1980."
+    }
+   },
+   {
+    "action": "Lire ton récepteur",
+    "result": "Il bipe : un émetteur est caché dans la mallette.",
+    "tier": 2
+   },
+   {
+    "action": "Soigner ta jambe",
+    "result": "Tu fais sauter une pharmacie pour te soigner seul dans un motel.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder le shérif",
+    "result": "Un vieil homme fatigué qui ne comprend plus le monde. Ce pays n'est pas pour lui.",
+    "tier": 3,
+    "follow": {
+     "action": "Repenser au film",
+     "result": "Un film des frères Coen."
+    }
+   },
+   {
+    "action": "Avoir un accident",
+    "result": "Une voiture te percute. Tu achètes la chemise d'un enfant pour faire une attelle.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Changer tes règles",
+    "result": "Tu n'en changes jamais. Ça te rend prévisible.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Suivre le signal",
+    "result": "Le bip te guide jusqu'à la conduite d'aération du motel.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Attendre dans une chambre",
+    "result": "Assis dans le noir, tu attends des heures.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un chasseur de primes en costume te propose ses services.",
+   "Une femme refuse de choisir pile ou face.",
+   "Le vieux shérif raconte un rêve à sa femme."
+  ],
+  "finale": "Tu es Anton Chigurh, le tueur de No Country for Old Men. Froid, méthodique, tu traques un homme qui a pris une mallette d'argent, et tu laisses le hasard décider avec une pièce.",
+  "perception": "Coupe au bol, pièce lancée et pistolet d'abattoir."
+ },
+ "cinema_niche_4": {
+  "opening": "Tu ouvres les yeux devant une ferme laitière de la campagne française, en 1941. Un fermier coupe du bois. Tu descends de voiture, impeccable.",
+  "spots": [
+   {
+    "action": "Regarder ton uniforme",
+    "result": "Noir, avec des insignes de la SS. Une casquette à tête de mort.",
+    "tier": 1,
+    "follow": {
+     "action": "Sortir ta pipe",
+     "result": "Une énorme pipe courbée. Plus grande que celle du fermier."
+    }
+   },
+   {
+    "action": "Demander du lait",
+    "result": "Tu le bois lentement, en complimentant la ferme.",
+    "tier": 1
+   },
+   {
+    "action": "Parler",
+    "result": "Tu passes du français à l'anglais, de l'allemand à l'italien, avec aisance.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton surnom",
+    "result": "On t'appelle le chasseur de Juifs. Tu en es fier.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder sous le plancher",
+     "result": "Une famille entière est cachée. Tu le sais déjà."
+    }
+   },
+   {
+    "action": "Manger un strudel",
+    "result": "Dans un café parisien, avec de la crème. Tu attends que la jeune femme goûte.",
+    "tier": 2
+   },
+   {
+    "action": "Écouter les rumeurs",
+    "result": "Un commando américain scalpe les soldats allemands.",
+    "tier": 2
+   },
+   {
+    "action": "Négocier ta reddition",
+    "result": "Tu veux une médaille et une maison en échange de la fin de la guerre.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton front",
+     "result": "Un lieutenant américain y grave une croix gammée au couteau."
+    }
+   },
+   {
+    "action": "Regarder un italien",
+    "result": "Des Américains se font passer pour des Italiens au cinéma. Tu t'amuses à leur parler italien.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Montrer ton jeu trop tôt",
+    "result": "Ta proie comprend et s'enfuit.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Remarquer un détail",
+    "result": "Une chaussure perdue, une manière de compter sur les doigts. Rien ne t'échappe.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Discuter politesse",
+    "result": "Tu étires la conversation pour le plaisir.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une jeune femme s'enfuit à travers les champs.",
+   "Une salle de cinéma brûle avec les chefs nazis à l'intérieur.",
+   "Un lieutenant américain admire son œuvre."
+  ],
+  "finale": "Tu es Hans Landa, colonel SS d'Inglourious Basterds de Quentin Tarantino. Polyglotte, poli et redoutable, tu traques les Juifs cachés en France occupée.",
+  "perception": "Pipe démesurée, verre de lait, langues multiples et politesse glaçante."
+ },
+ "cinema_niche_5": {
+  "opening": "Tu ouvres les yeux dans une maison délabrée d'une rue industrielle. Le plafond fuit. Une ampoule pend. Tu fabriques du savon.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une veste en cuir rouge, une chemise à fleurs, des lunettes teintées.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder tes mains",
+     "result": "Pleines de cicatrices. Une brûlure en forme de baiser sur le dos de l'une."
+    }
+   },
+   {
+    "action": "Fumer",
+    "result": "Tu fumes sans arrêt. Tu n'as peur de rien.",
+    "tier": 1
+   },
+   {
+    "action": "Parler à ton ami",
+    "result": "Un employé de bureau insomniaque. Il t'a rencontré dans un avion.",
+    "tier": 1
+   },
+   {
+    "action": "Descendre au sous-sol d'un bar",
+    "result": "Des hommes se battent torse nu, à mains nues, sans arbitre.",
+    "tier": 2,
+    "follow": {
+     "action": "Énoncer les règles",
+     "result": "Première règle : on n'en parle pas. Deuxième règle : on n'en parle pas."
+    }
+   },
+   {
+    "action": "Regarder ton savon",
+    "result": "Fait avec de la graisse volée dans une clinique.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton armée",
+    "result": "Des hommes au crâne rasé, sans nom, qui exécutent tes plans.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton reflet",
+    "result": "Le narrateur se retourne. Tu n'es pas là. Tu n'as jamais été là.",
+    "tier": 3,
+    "follow": {
+     "action": "Lire le panneau",
+     "result": "Projet Chaos."
+    }
+   },
+   {
+    "action": "Regarder les tours",
+    "result": "Des immeubles de banques s'effondrent par la fenêtre, au son des Pixies.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Te mettre à la place de ton ami",
+    "result": "Il commence à comprendre. Tu perds du terrain.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Dire ce que les autres n'osent pas",
+    "result": "Tes discours retournent les esprits.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Travailler comme projectionniste",
+    "result": "Tu glisses des images interdites entre deux bobines. Ça prend des heures.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un homme au gros torse pleure dans les bras du narrateur.",
+   "Une femme fume et prétend être malade de partout.",
+   "Ton ami se tire une balle dans la joue pour te faire disparaître."
+  ],
+  "finale": "Tu es Tyler Durden, de Fight Club. Vendeur de savon anarchiste, tu fondes un club de combat clandestin… et tu n'es que l'autre personnalité du narrateur.",
+  "perception": "Veste en cuir rouge, savon, combats clandestins et règles qu'on ne dit pas."
+ },
+ "cinema_niche_6": {
+  "opening": "Tu ouvres les yeux aux commandes d'un camion-citerne énorme, en plein désert. Le sable est orange. Le moteur hurle.",
+  "spots": [
+   {
+    "action": "Toucher ta tête",
+    "result": "Ton crâne est rasé. Ton front est taché de graisse noire.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton bras",
+     "result": "Il te manque l'avant-bras gauche. Une prothèse de métal le remplace."
+    }
+   },
+   {
+    "action": "Regarder ta cargaison",
+    "result": "Cinq jeunes femmes cachées dans le réservoir.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder dans le rétroviseur",
+    "result": "Des dizaines de véhicules hérissés de piques te prennent en chasse.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton passé",
+    "result": "Enlevée enfant à un endroit vert. Tu veux y retourner.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder le tyran",
+     "result": "Un vieillard à masque respiratoire qui contrôle l'eau de la Citadelle."
+    }
+   },
+   {
+    "action": "Rencontrer un homme muselé",
+    "result": "Il a été attaché à l'avant d'une voiture. Il va t'aider, sans dire son nom.",
+    "tier": 2
+   },
+   {
+    "action": "Écouter les guitares",
+    "result": "Un guitariste aveugle crache des flammes, sur un camion de tambours.",
+    "tier": 2
+   },
+   {
+    "action": "Tirer sur la route",
+    "result": "Un homme pose son fusil sur ton épaule. Tu tires, il t'aide.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton grade",
+     "result": "Imperator."
+    }
+   },
+   {
+    "action": "Revenir à la Citadelle",
+    "result": "L'eau coule pour tout le monde.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Croire que l'endroit vert existe encore",
+    "result": "Il n'y a plus que des marais empoisonnés. Tu tombes à genoux.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Faire demi-tour",
+    "result": "Le seul lieu sûr est celui que vous avez fui.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Traverser la tempête",
+    "result": "Un tourbillon de sable et d'éclairs vous ralentit.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Des garçons au crâne blanc crient qu'ils iront au Valhalla.",
+   "De vieilles femmes à moto gardent des graines.",
+   "Un homme fait une transfusion pour te sauver."
+  ],
+  "finale": "Tu es Furiosa, l'Imperator de Mad Max: Fury Road. Avec Max, tu fais fuir les épouses du tyran Immortan Joe à travers le désert.",
+  "perception": "Crâne rasé, bras de métal, graisse noire et camion-citerne."
+ },
+ "cinema_niche_7": {
+  "opening": "Tu ouvres les yeux au volant d'une voiture, entre des sapins immenses. Tu parles dans un magnétophone à une certaine Diane.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un costume noir, une cravate, un manteau. Tu es agent du FBI.",
+    "tier": 1,
+    "follow": {
+     "action": "Écouter ta voix",
+     "result": "Enthousiaste, gentiment étrange."
+    }
+   },
+   {
+    "action": "Commander",
+    "result": "Un café noir comme une nuit sans lune. Et une part de tarte aux cerises.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder la rivière",
+    "result": "Un cadavre enveloppé dans du plastique, sur la rive.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder le nom de la ville",
+    "result": "Une petite ville forestière du nord-ouest des États-Unis, au nom de deux pics.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder la victime",
+     "result": "Laura Palmer, la reine du bal du lycée."
+    }
+   },
+   {
+    "action": "Lancer des pierres",
+    "result": "Tu jettes des pierres sur une bouteille. Ta méthode d'enquête vient d'un rêve tibétain.",
+    "tier": 2
+   },
+   {
+    "action": "Rêver",
+    "result": "Une pièce aux rideaux rouges et au sol en zigzag. Un nain danse à l'envers.",
+    "tier": 2
+   },
+   {
+    "action": "Rencontrer une femme et sa bûche",
+    "result": "Sa bûche voit tout ce qui se passe.",
+    "tier": 3,
+    "follow": {
+     "action": "Te regarder dans le miroir",
+     "result": "Ton visage ricane. Ce n'est plus toi."
+    }
+   },
+   {
+    "action": "Écouter le générique",
+    "result": "Une musique planante au synthétiseur, de Badalamenti.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Entrer dans la loge rouge",
+    "result": "Ton double en sort à ta place.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Croire à tes rêves",
+    "result": "Ils t'apprennent ce que les preuves ne disent pas.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Goûter toutes les tartes",
+    "result": "Le café du coin est vraiment trop bon.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une chouette te regarde depuis un arbre.",
+   "Un géant apparaît et te donne trois indices.",
+   "Un homme aux cheveux gris apparaît derrière un lit."
+  ],
+  "finale": "Tu es l'agent Dale Cooper, de Twin Peaks de David Lynch. Agent du FBI amateur de café et de tarte, tu enquêtes sur le meurtre de Laura Palmer.",
+  "perception": "Café noir, tarte aux cerises, rideaux rouges et magnétophone."
+ },
+ "cinema_niche_8": {
+  "opening": "Tu ouvres les yeux dans un bureau de Madison Avenue, au début des années 1960. Tu as un verre de whisky à la main. Il est dix heures du matin.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un costume gris impeccable, un chapeau, les cheveux brillantinés.",
+    "tier": 1,
+    "follow": {
+     "action": "Fumer",
+     "result": "Tout le monde fume, partout."
+    }
+   },
+   {
+    "action": "Regarder ton métier",
+    "result": "Tu diriges la création d'une agence de publicité.",
+    "tier": 1
+   },
+   {
+    "action": "Rentrer chez toi",
+    "result": "Une maison en banlieue, une femme blonde parfaite, des enfants.",
+    "tier": 1
+   },
+   {
+    "action": "Présenter une campagne",
+    "result": "Un projecteur de diapositives. Tu l'appelles le carrousel, et tout le monde pleure.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ta secrétaire",
+     "result": "Une jeune femme qui devient rédactrice."
+    }
+   },
+   {
+    "action": "Regarder ton vrai nom",
+    "result": "Tu as pris l'identité d'un officier mort en Corée.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton passé",
+    "result": "Une enfance dans une maison close.",
+    "tier": 2
+   },
+   {
+    "action": "Méditer au bord de la mer",
+    "result": "Dans une retraite en Californie, tu souris. Une pub de soda te vient.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton générique",
+     "result": "Un homme tombe entre des gratte-ciel."
+    }
+   },
+   {
+    "action": "Écouter ton nom",
+    "result": "Ton prénom est celui d'un noble espagnol.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Mentir encore",
+    "result": "Ta femme découvre une boîte de photos.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Vendre une émotion",
+    "result": "Tu vends un souvenir, pas un produit.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Boire au déjeuner",
+    "result": "L'après-midi passe dans un brouillard.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une secrétaire roule une tondeuse dans le bureau.",
+   "Un client exige du cheddar.",
+   "Le président Kennedy est assassiné."
+  ],
+  "finale": "Tu es Don Draper, le publicitaire de Mad Men. Génie de la publicité new-yorkaise des années 1960, tu caches une fausse identité.",
+  "perception": "Costume gris, whisky au bureau, publicité et fausse identité."
+ },
+ "cinema_niche_9": {
+  "opening": "Tu ouvres les yeux dans un petit bureau situé au fond d'un salon de manucure. Tu répètes une plaidoirie devant un miroir.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un costume aux couleurs voyantes, une cravate criarde.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta pub",
+     "result": "Une affiche géante avec ton visage, et un numéro de téléphone."
+    }
+   },
+   {
+    "action": "Parler",
+    "result": "Tu parles vite. Tu as toujours une combine.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ta ville",
+    "result": "Albuquerque, au Nouveau-Mexique.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder tes clients",
+    "result": "Un professeur de chimie et son ancien élève.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ton slogan",
+     "result": "Mieux vaut appeler ton avocat."
+    }
+   },
+   {
+    "action": "Regarder ton vrai nom",
+    "result": "Ton vrai nom est irlandais. Ton nom d'avocat est un jeu de mots.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton frère",
+    "result": "Un avocat brillant qui a peur de l'électricité.",
+    "tier": 2
+   },
+   {
+    "action": "Travailler à Omaha",
+    "result": "Tu fais des cinnamon rolls dans une galerie marchande, sous un faux nom.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ta compagne",
+     "result": "Kim, une avocate brillante."
+    }
+   },
+   {
+    "action": "Avouer",
+    "result": "Tu choisis de dire la vérité au tribunal.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Tricher encore",
+    "result": "Ta combine se retourne contre toi.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Trouver une faille",
+    "result": "Tu en trouves toujours une.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Faire une pub",
+    "result": "Tu tournes une pub ringarde toute la journée.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un homme à la clochette, cloué dans un fauteuil roulant, sonne pour répondre.",
+   "Un ancien policier silencieux règle les problèmes sans laisser de traces.",
+   "Ton affiche géante est démontée au bord de l'autoroute."
+  ],
+  "finale": "Tu es Saul Goodman, l'avocat véreux de Breaking Bad et de Better Call Saul. Né Jimmy McGill, tu défends les criminels avec des combines.",
+  "perception": "Costume voyant, affiches, combines et salon de manucure."
+ },
+ "cinema_niche_10": {
+  "opening": "Tu ouvres les yeux dans une belle maison du New Jersey. Tu sors chercher le journal en peignoir. Des canards nagent dans ta piscine.",
+  "spots": [
+   {
+    "action": "Regarder ton corps",
+    "result": "Massif, avec une bonne bedaine.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta tenue",
+     "result": "Un peignoir, un maillot de corps."
+    }
+   },
+   {
+    "action": "Regarder les canards",
+    "result": "Ils partent. Tu fais une crise de panique.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ta psy",
+    "result": "Une femme brillante, que tu vois en secret.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton commerce",
+    "result": "Les déchets, officiellement.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ton club",
+     "result": "Un club de strip-tease, le Bada Bing."
+    }
+   },
+   {
+    "action": "Regarder ta famille",
+    "result": "Une femme, deux enfants, une mère redoutable.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton oncle",
+    "result": "Un vieux mafieux qui veut ta place.",
+    "tier": 2
+   },
+   {
+    "action": "Manger des rondelles d'oignon",
+    "result": "Dans un restaurant, avec ta famille. Une chanson de Journey.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder l'écran",
+     "result": "Noir."
+    }
+   },
+   {
+    "action": "Regarder ton titre",
+    "result": "Chef d'une famille mafieuse italo-américaine.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Te confier",
+    "result": "Ce que tu dis à ta psy pourrait te coûter cher.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Parler à ta psy",
+    "result": "Tu comprends un peu mieux.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Faire la sieste",
+    "result": "Tu rêves longtemps.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un ours entre dans ton jardin, à côté de la piscine.",
+   "Un ami d'enfance porte un micro pour le FBI.",
+   "Dans un petit restaurant, la clochette de la porte tinte. L'écran devient noir."
+  ],
+  "finale": "Tu es Tony Soprano, chef mafieux du New Jersey dans Les Soprano. Tu consultes une psy pour tes crises d'angoisse, entre ta famille et la mafia.",
+  "perception": "Peignoir, canards dans la piscine, psy et rondelles d'oignon."
+ },
+ "cinema_niche_11": {
+  "opening": "Tu ouvres les yeux devant un ordinateur portable, dans un appartement mal rangé de Stockholm. Il fait nuit. Tu tapes très vite.",
+  "spots": [
+   {
+    "action": "Toucher ton visage",
+    "result": "Des piercings au sourcil, au nez, aux lèvres.",
+    "tier": 1,
+    "follow": {
+     "action": "Toucher tes cheveux",
+     "result": "Noirs, coupés court, avec une crête."
+    }
+   },
+   {
+    "action": "Regarder ta tenue",
+    "result": "Du cuir noir, des rangers, des t-shirts provocateurs.",
+    "tier": 1
+   },
+   {
+    "action": "Ouvrir ton frigo",
+    "result": "Des pizzas surgelées et du coca. Rien d'autre.",
+    "tier": 1
+   },
+   {
+    "action": "Pirater un ordinateur",
+    "result": "Tu entres dans n'importe quel système. Tu as une mémoire photographique.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ton tuteur",
+     "result": "L'État t'a déclarée incapable. Ton nouveau tuteur abuse de son pouvoir."
+    }
+   },
+   {
+    "action": "Monter sur ta moto",
+    "result": "Une petite moto que tu conduis vite, sous la pluie.",
+    "tier": 2
+   },
+   {
+    "action": "Rencontrer un journaliste",
+    "result": "Un journaliste ruiné par un procès te demande de l'aide pour une vieille disparition.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton dos",
+    "result": "Un grand tatouage de dragon, de l'épaule à la hanche.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton passé",
+     "result": "Enfant, tu as mis le feu à ton père avec un bidon d'essence."
+    }
+   },
+   {
+    "action": "Lire le titre du roman",
+    "result": "Une trilogie suédoise appelée Millénium.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Faire confiance à l'État",
+    "result": "On t'enferme une fois de plus.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Fouiller les archives",
+    "result": "Des photos anciennes révèlent un regard dans la foule.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Pirater encore un serveur",
+    "result": "La nuit entière y passe.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un industriel te montre sa cave insonorisée.",
+   "Tu te venges de ton tuteur avec une aiguille à tatouer.",
+   "Tu vides le compte d'un milliardaire corrompu."
+  ],
+  "finale": "Tu es Lisbeth Salander, la hackeuse de Millénium. Punk et solitaire, tu aides le journaliste Mikael Blomkvist à résoudre une vieille disparition.",
+  "perception": "Piercings, cuir noir, moto, ordinateur et tatouage de dragon."
+ },
+ "cinema_niche_12": {
+  "opening": "Tu ouvres les yeux au Caire, en 1955, dans un hôtel élégant. Tu ajustes ta cravate devant le miroir et tu te souris. Tu te trouves irrésistible.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un costume clair impeccable, des cheveux gominés.",
+    "tier": 1,
+    "follow": {
+     "action": "Sourire",
+     "result": "Tu as les dents très blanches et un sourire très sûr de lui."
+    }
+   },
+   {
+    "action": "Rire",
+    "result": "Un rire nasal, très long, très gênant.",
+    "tier": 1
+   },
+   {
+    "action": "Parler",
+    "result": "Tu dis des choses déplacées avec un aplomb total.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton employeur",
+    "result": "Les services secrets français. Tu as un matricule.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ton ami",
+     "result": "Jack, mort avant le début de ta mission."
+    }
+   },
+   {
+    "action": "Être réveillé par le muezzin",
+    "result": "Tu exiges qu'on le fasse taire, sans comprendre où tu es.",
+    "tier": 2
+   },
+   {
+    "action": "Couper un poulet",
+    "result": "Dans un entrepôt de volailles, tu te bats avec des poulets.",
+    "tier": 2
+   },
+   {
+    "action": "Te présenter",
+    "result": "Tu déclines ton nom à particule, interminable, en le savourant.",
+    "tier": 3,
+    "follow": {
+     "action": "Partir en mission",
+     "result": "Après Le Caire, Rio, en 1967."
+    }
+   },
+   {
+    "action": "Lire tes répliques",
+    "result": "Écrites pour moquer la France gaulliste et ses clichés.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Parler de religion",
+    "result": "Tu vexes tout le monde.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Faire confiance à ta chance",
+    "result": "Elle te sauve par miracle.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Danser",
+    "result": "Un twist ou un mambo, toute la nuit.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une espionne soviétique te charme.",
+   "Une princesse te séduit.",
+   "Tu chantes Bambino."
+  ],
+  "finale": "Tu es OSS 117, Hubert Bonisseur de La Bath, l'espion français vaniteux joué par Jean Dujardin. Tu accumules les gaffes avec un aplomb total.",
+  "perception": "Costume clair, cheveux gominés, rire nasal et gaffes."
+ },
+ "cinema_niche_13": {
+  "opening": "Tu ouvres les yeux au bord d'une piscine, dans un club de vacances au soleil d'Afrique. Tu rentres le ventre. Une jolie vacancière passe.",
+  "spots": [
+   {
+    "action": "Toucher ta lèvre",
+    "result": "Une fine moustache, soigneusement entretenue.",
+    "tier": 1,
+    "follow": {
+     "action": "Toucher ton crâne",
+     "result": "Le front se dégarnit. Tu as plaqué ce qui reste."
+    }
+   },
+   {
+    "action": "Aborder la vacancière",
+    "result": "Ta phrase d'approche tombe à plat. Elle s'éloigne poliment.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton bracelet",
+    "result": "Des perles de couleur pour payer les boissons du club.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter tes amis",
+    "result": "Une bande de Parisiens en vacances, un couple qui se dispute, un gentil organisateur dragueur.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ta peau",
+     "result": "Elle ne bronze pas. Elle rougit."
+    }
+   },
+   {
+    "action": "Partir aux sports d'hiver",
+    "result": "Des années plus tard, tu retrouves la bande dans une station de ski.",
+    "tier": 2
+   },
+   {
+    "action": "Chausser des skis",
+    "result": "Tu fonces tout droit. Tu ne sais pas tourner.",
+    "tier": 2
+   },
+   {
+    "action": "Donner ton conseil de séduction",
+    "result": "Il faut oublier que tu n'as aucune chance, et foncer. On ne sait jamais.",
+    "tier": 3,
+    "follow": {
+     "action": "Te perdre en montagne",
+     "result": "Un montagnard t'offre une liqueur à l'échalote et une spécialité qui fait peur."
+    }
+   },
+   {
+    "action": "Chanter au coin du feu",
+    "result": "Une chanson très simple sur le fait de vouloir conclure.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Insister lourdement",
+    "result": "Une gifle bien sonore.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Ne pas lâcher",
+    "result": "Une fois, rarement, ça marche presque.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Prendre le télésiège",
+    "result": "Il s'arrête, et toi avec, suspendu dans le vide.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une animatrice organise un jeu de plage collectif.",
+   "Ton télésiège s'arrête au-dessus de la piste.",
+   "La bande rentre à Paris, aussi bronzée que fatiguée."
+  ],
+  "finale": "Tu es Jean-Claude Dusse, le dragueur malchanceux des Bronzés, joué par Michel Blanc. Tu tentes ta chance avec toutes les femmes, sans jamais réussir.",
+  "perception": "Fine moustache, front dégarni, club de vacances et dragues ratées."
+ },
+ "cinema_niche_14": {
+  "opening": "Tu ouvres les yeux dans le hall du Louvre, en tenue d'agent d'entretien. Tu pousses ton chariot vers une salle où un collier est exposé.",
+  "spots": [
+   {
+    "action": "Regarder ton reflet",
+    "result": "Un homme grand, élégant, au regard rieur.",
+    "tier": 1,
+    "follow": {
+     "action": "Fouiller ta poche",
+     "result": "Plusieurs faux badges, plusieurs faux noms."
+    }
+   },
+   {
+    "action": "Regarder ton plan",
+    "result": "Préparé depuis des années, à l'envers, comme un tour de magie.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton fils",
+    "result": "Un adolescent qui t'admire.",
+    "tier": 1
+   },
+   {
+    "action": "Ouvrir un livre ancien",
+    "result": "Les aventures d'un gentleman cambrioleur, offertes par ton père.",
+    "tier": 2,
+    "follow": {
+     "action": "Repenser à ton père",
+     "result": "Accusé d'un vol qu'il n'a pas commis, il est mort en prison."
+    }
+   },
+   {
+    "action": "Changer d'apparence",
+    "result": "Des lunettes, une casquette, une démarche : personne ne te reconnaît.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ta cible",
+    "result": "Une riche famille, les Pellegrini.",
+    "tier": 2
+   },
+   {
+    "action": "Te présenter",
+    "result": "Ton nom d'emprunt est l'anagramme de celui de ton héros.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ta ville",
+     "result": "Paris, et les plages d'Étretat."
+    }
+   },
+   {
+    "action": "Regarder ta série",
+    "result": "Une série française à succès mondial.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Te faire repérer par une policière",
+    "result": "Elle commence à comprendre ton jeu.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Relire ton livre fétiche",
+    "result": "La solution s'y trouve toujours.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Préparer un déguisement de plus",
+    "result": "Tu passes la soirée à te maquiller.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un collier de reine disparaît sous les yeux de la presse.",
+   "Ton fils est enlevé à Étretat.",
+   "Tu sors d'une cellule par la porte, en uniforme."
+  ],
+  "finale": "Tu es Assane Diop, le héros de la série Lupin joué par Omar Sy. Inspiré par Arsène Lupin, tu venges ton père contre la famille Pellegrini.",
+  "perception": "Faux badges, déguisements, livre d'Arsène Lupin et collier volé."
+ },
+ "cinema_niche_15": {
+  "opening": "Tu ouvres les yeux derrière le comptoir d'un motel vide, au bord d'une route abandonnée. Il pleut. Une voiture s'arrête.",
+  "spots": [
+   {
+    "action": "Regarder ton reflet",
+    "result": "Un jeune homme mince, timide, au sourire nerveux.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton passe-temps",
+     "result": "Des oiseaux empaillés partout."
+    }
+   },
+   {
+    "action": "Regarder la maison",
+    "result": "Une maison gothique sur la colline. Ta mère y vit.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder la cliente",
+    "result": "Une femme blonde avec une enveloppe d'argent volé.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder le mur",
+    "result": "Un trou derrière un tableau.",
+    "tier": 2,
+    "follow": {
+     "action": "Écouter ta mère",
+     "result": "Elle crie. Elle te gronde."
+    }
+   },
+   {
+    "action": "Proposer un sandwich",
+    "result": "La cliente mange en parlant de pièges.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder une douche",
+    "result": "Des violons stridents. Une silhouette.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder la cave",
+    "result": "Ta mère est assise sur une chaise. Elle ne bouge plus depuis des années.",
+    "tier": 3,
+    "follow": {
+     "action": "Lire l'enseigne",
+     "result": "Un motel qui porte ton nom de famille."
+    }
+   },
+   {
+    "action": "Regarder le réalisateur",
+    "result": "Un réalisateur britannique bedonnant qui apparaît dans ses propres films.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Être grondé",
+    "result": "Ta mère te dit que tu es méchant.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Rester calme",
+    "result": "On ne te soupçonne pas.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Nettoyer",
+    "result": "La salle de bain prend des heures.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une voiture coule dans un marais.",
+   "Un détective monte l'escalier.",
+   "Une mouche se pose sur ta main."
+  ],
+  "finale": "Tu es Norman Bates, de Psychose d'Alfred Hitchcock. Gérant timide d'un motel, tu vis sous l'emprise de ta mère morte.",
+  "perception": "Motel vide, oiseaux empaillés, maison gothique et violons."
+ },
+ "cinema_niche_16": {
+  "opening": "Tu ouvres les yeux dans une maquette de ville miniature, dans un grenier. Tu es minuscule. Tu as le visage verdâtre.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un costume à rayures noires et blanches.",
+    "tier": 1,
+    "follow": {
+     "action": "Toucher tes cheveux",
+     "result": "Ébouriffés, verdâtres comme de la moisissure."
+    }
+   },
+   {
+    "action": "Regarder ta pub",
+    "result": "Une publicité : bio-exorciste. Tu chasses les vivants.",
+    "tier": 1
+   },
+   {
+    "action": "Parler",
+    "result": "Tu parles très fort, tu fais des blagues de mauvais goût.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder tes clients",
+    "result": "Un couple de fantômes récemment morts qui veulent chasser une famille.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder la fille",
+     "result": "Une adolescente gothique qui voit les fantômes."
+    }
+   },
+   {
+    "action": "Regarder l'au-delà",
+    "result": "Une salle d'attente bureaucratique remplie de morts.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder le désert",
+    "result": "Des vers des sables géants rayés.",
+    "tier": 2
+   },
+   {
+    "action": "Répéter ton nom",
+    "result": "Il faut le dire trois fois pour t'appeler.",
+    "tier": 3,
+    "follow": {
+     "action": "Danser",
+     "result": "Les invités dansent malgré eux sur du calypso."
+    }
+   },
+   {
+    "action": "Regarder ton créateur",
+    "result": "Un réalisateur américain amateur de gothique, de rayures et de cimetières.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Être appelé trop tôt",
+    "result": "On ne prononce ton nom que deux fois. Tu restes bloqué de l'autre côté.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Te transformer en serpent géant",
+    "result": "Les vivants hurlent. Tu fais ton métier.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Attendre qu'on t'appelle",
+    "result": "Tu tournes en rond derrière la maquette.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une décoratrice snob veut transformer la maison en œuvre d'art.",
+   "Tu essaies d'épouser l'adolescente en robe rouge.",
+   "Un ver des sables géant t'avale d'un coup."
+  ],
+  "finale": "Tu es Beetlejuice, le fantôme farceur de Tim Burton. Bio-exorciste, tu aides des fantômes à chasser des vivants, à condition qu'on dise ton nom trois fois.",
+  "perception": "Costume rayé, cheveux moisis, blagues et nom répété trois fois."
+ },
+ "cinema_niche_17": {
+  "opening": "Tu ouvres les yeux sous une pluie acide, dans une rue bondée de Los Angeles. Des publicités géantes clignotent sur les immeubles. Tu commandes des nouilles.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un long manteau brun, une chemise froissée.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder l'année",
+     "result": "2019. Un futur sombre, imaginé au début des années 1980."
+    }
+   },
+   {
+    "action": "Lever les yeux",
+    "result": "Des voitures volantes passent entre les tours.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton arme",
+    "result": "Un pistolet lourd et étrange.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton métier",
+    "result": "Tu traques des androïdes humains qui se sont échappés.",
+    "tier": 2,
+    "follow": {
+     "action": "Faire passer un test",
+     "result": "Tu poses des questions sur une tortue retournée en observant la pupille."
+    }
+   },
+   {
+    "action": "Regarder une femme",
+    "result": "Rachel. Elle croit être humaine. Elle ne l'est pas.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton piano",
+    "result": "Des photos anciennes. Des souvenirs qui ne sont peut-être pas les tiens.",
+    "tier": 2
+   },
+   {
+    "action": "Être sauvé sur un toit",
+    "result": "Ton ennemi te sauve, puis parle de rayons C près de la porte de Tannhäuser, sous la pluie.",
+    "tier": 3,
+    "follow": {
+     "action": "Ramasser un origami",
+     "result": "Une licorne en papier, laissée devant ta porte."
+    }
+   },
+   {
+    "action": "Regarder ton titre",
+    "result": "On t'appelle un blade runner.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Douter de toi",
+    "result": "Et si tu étais une machine, toi aussi ?",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Agrandir une photo",
+    "result": "Ta machine zoome dans l'image et révèle un reflet.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Boire seul",
+    "result": "Tu bois du whisky dans ton appartement vide.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un androïde blond aux cheveux blancs serre une colombe.",
+   "Une danseuse traverse des vitrines.",
+   "Les larmes se perdent dans la pluie."
+  ],
+  "finale": "Tu es Rick Deckard, le blade runner de Ridley Scott. Dans un Los Angeles futuriste, tu chasses des androïdes réplicants, sans être sûr d'être humain toi-même.",
+  "perception": "Pluie acide, voitures volantes, licorne en origami et test de la tortue."
+ },
+ "cinema_niche_18": {
+  "opening": "Tu ouvres les yeux au volant d'un taxi jaune, la nuit, à New York. La vapeur sort des bouches d'égout. Tu ne dors plus.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une veste militaire avec un écusson.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton passé",
+     "result": "Un ancien marine, revenu du Vietnam."
+    }
+   },
+   {
+    "action": "Écrire dans ton journal",
+    "result": "Tu y écris que quelqu'un devrait nettoyer cette ville.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder les rues",
+    "result": "Des prostituées, des drogués, des néons.",
+    "tier": 1
+   },
+   {
+    "action": "Inviter une femme",
+    "result": "Tu l'emmènes voir un film pornographique au premier rendez-vous.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder une jeune fille",
+     "result": "Une adolescente qui se prostitue. Tu veux la sauver."
+    }
+   },
+   {
+    "action": "Acheter des armes",
+    "result": "Un vendeur te propose plusieurs pistolets dans une chambre d'hôtel.",
+    "tier": 2
+   },
+   {
+    "action": "Couper tes cheveux",
+    "result": "Une crête iroquoise.",
+    "tier": 2
+   },
+   {
+    "action": "Parler dans un miroir",
+    "result": "Tu demandes à ton reflet si c'est à toi qu'il parle.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder le réalisateur",
+     "result": "Martin Scorsese."
+    }
+   },
+   {
+    "action": "Regarder un candidat",
+    "result": "Tu fais un meeting politique, armé.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "T'isoler",
+    "result": "Ta solitude devient dangereuse.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Écouter l'enfant",
+    "result": "Elle a besoin d'aide.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Rouler la nuit",
+    "result": "Tu roules jusqu'à l'aube.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une fusillade dans un immeuble.",
+   "Les journaux te prennent pour un héros.",
+   "Ton taxi repart dans la nuit."
+  ],
+  "finale": "Tu es Travis Bickle, de Taxi Driver. Ancien marine insomniaque, chauffeur de taxi à New York, tu sombres dans la violence.",
+  "perception": "Taxi jaune, crête iroquoise, miroir et veste militaire."
+ },
+ "cinema_niche_19": {
+  "opening": "Tu ouvres les yeux dans une jolie maison d'une ville parfaite au bord de la mer. Tu sors. Ton voisin te salue avec un sourire trop large.",
+  "spots": [
+   {
+    "action": "Saluer tes voisins",
+    "result": "Tu leur souhaites bonjour, bon après-midi, bonsoir et bonne nuit, au cas où vous ne vous reverriez pas.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton métier",
+     "result": "Agent d'assurance."
+    }
+   },
+   {
+    "action": "Regarder le ciel",
+    "result": "Un projecteur tombe du ciel, juste devant toi.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter ta femme",
+    "result": "Elle vante un produit de cuisine en souriant face à toi.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder la mer",
+    "result": "Tu as peur de l'eau depuis que ton père s'est noyé.",
+    "tier": 2,
+    "follow": {
+     "action": "Repenser à une étudiante",
+     "result": "Elle t'a dit que tout était faux, avant d'être emmenée."
+    }
+   },
+   {
+    "action": "Écouter la radio",
+    "result": "Elle diffuse tes déplacements.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton ami",
+    "result": "Il te dit qu'il ne te mentirait jamais. Une voix lui souffle ses mots.",
+    "tier": 2
+   },
+   {
+    "action": "Toucher l'horizon",
+    "result": "Ton bateau heurte un mur peint en ciel. Il y a une porte.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder la lune",
+     "result": "Un studio. Un réalisateur te parle depuis là-haut."
+    }
+   },
+   {
+    "action": "Regarder l'émission",
+    "result": "Ta vie entière est un programme télé.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Croire que tout est normal",
+    "result": "Tu restes prisonnier sans le savoir.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Observer les détails",
+    "result": "Les mêmes personnes passent dans le même ordre.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Prendre le ferry",
+    "result": "Tu as trop peur de l'eau.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une tempête artificielle s'abat sur ton bateau.",
+   "Le monde entier te regarde à la télé.",
+   "Tu salues une dernière fois et tu passes la porte."
+  ],
+  "finale": "Tu es Truman Burbank, du Truman Show. Né devant les caméras, tu découvres que ta vie entière est une émission de télé.",
+  "perception": "Ville parfaite, projecteur tombé du ciel, mur peint en ciel et porte de sortie."
+ },
+ "cinema_niche_20": {
+  "opening": "Tu ouvres les yeux à six heures pile, dans une chambre d'hôtel. La radio passe une chanson. Les animateurs disent qu'il fait froid.",
+  "spots": [
+   {
+    "action": "Regarder ton métier",
+    "result": "Présentateur météo à la télé de Pittsburgh. Tu es arrogant.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder la ville",
+     "result": "Une petite ville de Pennsylvanie."
+    }
+   },
+   {
+    "action": "Sortir",
+    "result": "Un ancien camarade de lycée, vendeur d'assurances, te harcèle.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder l'animal",
+    "result": "Une marmotte que l'on sort pour prédire l'hiver.",
+    "tier": 1
+   },
+   {
+    "action": "Te réveiller encore",
+    "result": "La même chanson, la même date. Le 2 février.",
+    "tier": 2,
+    "follow": {
+     "action": "Marcher dans une flaque",
+     "result": "Tu y marches chaque matin."
+    }
+   },
+   {
+    "action": "Apprendre le piano",
+    "result": "Tu as tout le temps du monde.",
+    "tier": 2
+   },
+   {
+    "action": "Séduire ta productrice",
+    "result": "Rita. Tu apprends tout d'elle.",
+    "tier": 2
+   },
+   {
+    "action": "Voler une marmotte",
+    "result": "Tu la mets au volant et tu fonces dans un ravin.",
+    "tier": 3,
+    "follow": {
+     "action": "Sauver un enfant",
+     "result": "Il tombe d'un arbre chaque jour."
+    }
+   },
+   {
+    "action": "Regarder le titre du film",
+    "result": "Un jour sans fin.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Profiter de tout",
+    "result": "Ça devient vide et triste.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Changer",
+    "result": "Tu deviens un homme meilleur.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Revivre la journée",
+    "result": "La même journée, encore et encore, sans fin en vue.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "La marmotte voit son ombre.",
+   "Tu sculptes un visage dans la glace.",
+   "Le 3 février arrive enfin."
+  ],
+  "finale": "Tu es Phil Connors, le présentateur météo d'Un jour sans fin joué par Bill Murray. Tu revis le même 2 février jusqu'à devenir meilleur.",
+  "perception": "Radio à six heures, marmotte, flaque et 2 février sans fin."
+ },
+ "cinema_niche_21": {
+  "opening": "Tu ouvres les yeux dans ta chambre d'adolescent, un beau matin de printemps. Tu tousses un peu trop fort. Tes parents, inquiets, te bordent.",
+  "spots": [
+   {
+    "action": "Regarder autour de toi",
+    "result": "Personne d'autre dans la pièce. Pourtant tu parles face à la caméra, avec un clin d'œil.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta tenue",
+     "result": "Un gilet à motifs sous une veste en cuir."
+    }
+   },
+   {
+    "action": "Écouter ta sœur",
+    "result": "Elle sait que tu fais semblant. Elle enrage que personne ne la croie.",
+    "tier": 1
+   },
+   {
+    "action": "Appeler ton meilleur ami",
+    "result": "Il est au lit, persuadé d'être gravement malade. Il ne l'est pas.",
+    "tier": 1
+   },
+   {
+    "action": "Emprunter une voiture",
+    "result": "Une décapotable rouge de collection, la fierté du père de ton ami. Personne ne doit y toucher.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder la ville",
+     "result": "Les gratte-ciel de Chicago au bord du lac."
+    }
+   },
+   {
+    "action": "Monter sur un char de défilé",
+    "result": "Tu chantes un vieux tube des Beatles en playback. Toute la rue danse.",
+    "tier": 2
+   },
+   {
+    "action": "Visiter un musée",
+    "result": "Ton ami fixe une toile faite de milliers de petits points, jusqu'à s'y perdre.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder le principal du lycée",
+    "result": "Il a juré de te prendre en faute. Il fouille ta maison, se fait mordre par le chien.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder tes absences",
+     "result": "Neuf jours d'absence ce semestre. Le dixième te fera redoubler."
+    }
+   },
+   {
+    "action": "Rentrer chez toi",
+    "result": "Tu cours à travers les jardins des voisins pour arriver avant tes parents.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Te faire voir par ta mère en ville",
+    "result": "Elle passe à un mètre de toi en taxi. Ton cœur s'arrête.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Improviser un mensonge",
+    "result": "Tu te fais passer pour le roi des saucisses de Chicago. Ça marche.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Profiter du paysage",
+    "result": "La vie passe vite. Si tu ne t'arrêtes pas, tu risques de la manquer.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Le compteur de la voiture affiche des kilomètres en trop.",
+   "La décapotable recule à travers une baie vitrée et tombe dans le ravin.",
+   "Le lycée entier organise une collecte pour te sauver la vie."
+  ],
+  "finale": "Tu es Ferris Bueller, l'ado de La Folle Journée de Ferris Bueller. Tu sèches les cours pour une journée à Chicago avec ton meilleur ami et ta copine.",
+  "perception": "Clin d'œil au public, décapotable rouge, défilé et principal à tes trousses."
+ },
+ "cinema_niche_22": {
+  "opening": "Tu ouvres les yeux dans un lit d'hôpital. Tu sors d'un coma de quatre ans. Un moustique te pique. Tu te souviens de tout.",
+  "spots": [
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Blonds, longs.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton ventre",
+     "result": "Tu étais enceinte. Tu ne l'es plus."
+    }
+   },
+   {
+    "action": "Essayer de bouger tes pieds",
+    "result": "Tu fixes ton gros orteil et tu lui ordonnes de bouger. Des heures.",
+    "tier": 1
+   },
+   {
+    "action": "Repenser à ton mariage",
+    "result": "Une petite chapelle au Texas. Un massacre en robe blanche.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une combinaison jaune à bandes noires.",
+    "tier": 2,
+    "follow": {
+     "action": "Écouter le sifflement",
+     "result": "Une infirmière à cache-œil siffle un air inquiétant."
+    }
+   },
+   {
+    "action": "Ouvrir ta liste",
+    "result": "Cinq noms. Tu en barres un après chaque vengeance.",
+    "tier": 2
+   },
+   {
+    "action": "Prendre l'avion pour Okinawa",
+    "result": "Un vieux maître forgeron te fabrique un sabre.",
+    "tier": 2
+   },
+   {
+    "action": "Combattre à Tokyo",
+    "result": "Des dizaines de combattants masqués, dans une maison de thé, sous la neige.",
+    "tier": 3,
+    "follow": {
+     "action": "Repenser à ton maître",
+     "result": "Un vieux maître chinois à la barbe blanche. Tu lui as arraché un œil, plus tard."
+    }
+   },
+   {
+    "action": "Regarder ta cible finale",
+    "result": "Ton ancien amant, qui joue de la flûte.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Être enterrée vivante",
+    "result": "Un cercueil, une lampe de poche. Tu respires lentement.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Te souvenir des leçons",
+    "result": "Tu brises le couvercle à coups de poing, à trois pouces.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Chercher les noms",
+    "result": "Cinq tueurs, dispersés dans le monde.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une écolière japonaise fait tourner un fléau.",
+   "Ta fille est vivante, elle a quatre ans.",
+   "La technique des cinq points qui fait exploser le cœur."
+  ],
+  "finale": "Tu es Beatrix Kiddo, la Mariée de Kill Bill de Quentin Tarantino. Laissée pour morte, tu te venges un à un de ceux qui t'ont trahie.",
+  "perception": "Combinaison jaune, sabre, liste de cinq noms et orteil qui bouge."
+ },
+ "cinema_niche_23": {
+  "opening": "Tu ouvres les yeux dans un garage encombré de machines bricolées. Tu rotes au milieu d'une phrase. Ton petit-fils te regarde, inquiet.",
+  "spots": [
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Gris-bleu, hérissés en pointes.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta tenue",
+     "result": "Une blouse blanche par-dessus un pull bleu clair."
+    }
+   },
+   {
+    "action": "Boire à ta flasque",
+    "result": "De l'alcool. Encore. Tu bois même en conduisant.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton petit-fils",
+    "result": "Un ado nerveux, qui bégaie, et que tu entraînes partout.",
+    "tier": 1
+   },
+   {
+    "action": "Tirer avec ton pistolet",
+    "result": "Un portail vert tourbillonnant s'ouvre sur un autre monde.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ta voiture",
+     "result": "Une soucoupe volante bricolée avec des pièces de récupération."
+    }
+   },
+   {
+    "action": "Regarder ta fille",
+    "result": "Une vétérinaire spécialisée en chevaux, qui te pardonne tout.",
+    "tier": 2
+   },
+   {
+    "action": "Parler des autres versions de toi",
+    "result": "Une citadelle entière remplie de toi-même, venus d'autres dimensions.",
+    "tier": 2
+   },
+   {
+    "action": "Te transformer",
+    "result": "Tu deviens un cornichon pour éviter une séance de thérapie familiale.",
+    "tier": 3,
+    "follow": {
+     "action": "Crier ton cri de guerre",
+     "result": "Un charabia absurde qui veut dire que tu souffres."
+    }
+   },
+   {
+    "action": "Regarder ta série",
+    "result": "Une série animée pour adultes, d'Adult Swim.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Avouer que tu tiens à ta famille",
+    "result": "Tu détestes ce moment. Tu bois pour l'oublier.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Utiliser ton génie",
+    "result": "Tu bricoles une machine en trente secondes.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Chercher des graines rares",
+    "result": "Ton petit-fils doit les cacher dans un endroit humiliant.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un monstre réalise les vœux en devenant de plus en plus fou.",
+   "Une famille de clones te regarde avec reproche.",
+   "Ta flasque est vide au mauvais moment."
+  ],
+  "finale": "Tu es Rick Sanchez, le savant fou de Rick et Morty. Génie cynique et alcoolique, tu entraînes ton petit-fils Morty dans des aventures interdimensionnelles.",
+  "perception": "Cheveux en pointes, blouse blanche, flasque et portail vert."
+ },
+ "cinema_niche_24": {
+  "opening": "Tu ouvres les yeux dans une grande maison de Los Angeles. Tu parles dans un micro à un invité. Tu l'observes sur un écran de surveillance.",
+  "spots": [
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Un carré noir, net, avec une frange droite.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta tenue",
+     "result": "Une chemise blanche, un pantalon noir, du vernis rouge."
+    }
+   },
+   {
+    "action": "Regarder tes pieds",
+    "result": "Nus. Tu marches pieds nus dans la maison.",
+    "tier": 1
+   },
+   {
+    "action": "Parler du film que tu as tourné",
+    "result": "Un pilote de série télé qui n'a pas marché.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton mari",
+    "result": "Un caïd de la pègre. Il t'a confié à l'un de ses hommes pour la soirée.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder le restaurant",
+     "result": "Un restaurant des années 1950, des serveurs déguisés en vedettes."
+    }
+   },
+   {
+    "action": "Commander",
+    "result": "Un milkshake à cinq dollars. Ton cavalier n'en revient pas.",
+    "tier": 2
+   },
+   {
+    "action": "Danser",
+    "result": "Un concours de twist. Tu danses avec ton cavalier, en faisant le geste d'un rectangle.",
+    "tier": 2
+   },
+   {
+    "action": "Prendre une poudre",
+    "result": "Tu crois prendre de la cocaïne. C'est de l'héroïne. Ton nez saigne.",
+    "tier": 3,
+    "follow": {
+     "action": "Recevoir une piqûre",
+     "result": "Une seringue d'adrénaline en plein cœur."
+    }
+   },
+   {
+    "action": "Raconter ta blague",
+    "result": "Une blague sur trois tomates. Elle n'est pas drôle.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Fouiller la poche de ton cavalier",
+    "result": "La poudre te fait perdre connaissance.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Lire les silences",
+    "result": "Tu sais quand quelqu'un se sent mal à l'aise.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Raconter ta blague",
+    "result": "Tu la racontes enfin. C'est long.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un trophée de danse sur le buffet.",
+   "Un dealer cherche un livre médical.",
+   "Tu promets de ne rien dire à ton mari."
+  ],
+  "finale": "Tu es Mia Wallace, de Pulp Fiction. Femme du caïd Marsellus Wallace, tu danses le twist avec Vincent Vega avant une overdose.",
+  "perception": "Carré noir, frange, milkshake, twist et seringue."
+ },
+ "cinema_niche_25": {
+  "opening": "Tu ouvres les yeux dans un château du Moyen Âge, transporté par une potion. Tu sens très mauvais. Tu es content de toi.",
+  "spots": [
+   {
+    "action": "Regarder tes dents",
+    "result": "Noires et pourries.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta tenue",
+     "result": "Des haillons sales."
+    }
+   },
+   {
+    "action": "Parler",
+    "result": "Un cri, un mot étrange que tu répètes comme une exclamation.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton maître",
+    "result": "Un chevalier noble et hautain.",
+    "tier": 1
+   },
+   {
+    "action": "Arriver en 1993",
+    "result": "Une potion mal dosée t'envoie au futur.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder une voiture",
+     "result": "Tu l'appelles un chariot du diable."
+    }
+   },
+   {
+    "action": "Boire du parfum",
+    "result": "Tu bois une bouteille de parfum, et tu trouves ça bon.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ta descendance",
+    "result": "Un descendant snob, qui vit dans ton château devenu hôtel.",
+    "tier": 2
+   },
+   {
+    "action": "Dire ton cri",
+    "result": "Tu cries quelque chose comme « Okay » d'une manière très particulière.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton maître",
+     "result": "Un chevalier noble, comte de Montmirail, qui s'est trompé de potion."
+    }
+   },
+   {
+    "action": "Écouter ton patron t'appeler",
+    "result": "Il t'appelle par ton prénom et un surnom de vaurien.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Accepter un bain",
+    "result": "Tu cries qu'on veut te noyer. Tout le monde te regarde.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Profiter de l'époque moderne",
+    "result": "Lumière électrique, eau courante : tu ne veux plus repartir.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Visiter un supermarché",
+    "result": "Tu remplis ton chariot de tout ce qui brille.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une descendante de ton maître te prend pour un cousin fou.",
+   "Ton descendant snob est un bijoutier qui te ressemble trait pour trait.",
+   "Tu piques la potion du retour et tu restes au 20e siècle."
+  ],
+  "finale": "Tu es Jacquouille la Fripouille, l'écuyer crasseux des Visiteurs joué par Christian Clavier. Transporté du Moyen Âge en 1993, tu adores le monde moderne.",
+  "perception": "Dents noires, haillons, mauvaise odeur et cri étrange."
+ }
+}

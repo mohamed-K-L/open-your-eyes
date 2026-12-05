@@ -1,0 +1,627 @@
+{
+"cinema_grand_public_1": {
+"opening": "Tu ouvres les yeux dans un placard étroit, sous un escalier. Des araignées pendent au-dessus de ta tête. Quelqu'un tambourine à la porte en criant ton prénom.",
+"spots": [
+{"action": "Toucher ton front", "result": "Une fine cicatrice en forme d'éclair, juste sous tes cheveux en bataille.", "tier": 1, "follow": {"action": "Remonter tes lunettes", "result": "Des lunettes rondes, rafistolées avec du ruban adhésif au milieu."}},
+{"action": "Écouter la maison", "result": "Un cousin énorme descend l'escalier en sautant. La poussière te tombe sur le nez.", "tier": 1},
+{"action": "Regarder ta tenue", "result": "Des vêtements trois fois trop grands, hérités de quelqu'un d'autre.", "tier": 1},
+{"action": "Ouvrir une lettre", "result": "Une enveloppe en parchemin, adressée au placard sous l'escalier. L'encre est verte.", "tier": 2, "follow": {"action": "Regarder la fenêtre", "result": "Des dizaines de hiboux sont posés sur le toit d'en face. Ils te fixent."}},
+{"action": "Parler à un serpent du zoo", "result": "Il te répond. Tu le comprends parfaitement, et la vitre devant lui disparaît.", "tier": 2},
+{"action": "Prendre un train", "result": "Voie neuf trois quarts. Tu fonces dans un mur de briques entre deux quais.", "tier": 2},
+{"action": "Monter sur un balai", "result": "Tu décolles sans effort. Une petite balle dorée avec des ailes file devant toi.", "tier": 3, "follow": {"action": "Regarder ton écharpe", "result": "Rouge et or. Le blason d'un lion."}},
+{"action": "Brandir une baguette", "result": "Bois de houx, plume de phénix. Sa jumelle appartient à un mage sans nez.", "tier": 3}
+],
+"risks": [
+{"action": "Prononcer à voix haute le nom interdit", "result": "Tout le monde se fige. Un frisson glacé parcourt la pièce.", "good": false, "effect": "heart"},
+{"action": "Écouter le géant barbu qui te parle", "result": "Il te dit que tu es un sorcier. Tout s'éclaire d'un coup.", "good": true, "effect": "insight"},
+{"action": "Chercher la sortie du labyrinthe d'escaliers", "result": "Les escaliers changent de place. Tu tournes en rond.", "good": false, "effect": "time"}
+],
+"events": [
+"Une chouette blanche se pose sur ton épaule.",
+"Un chapeau rapiécé hésite longtemps au-dessus de ta tête.",
+"Un mage au visage de serpent lève sa baguette vers toi. Le sort rebondit."
+],
+"finale": "Tu es Harry Potter, le garçon qui a survécu. Élevé dans un placard, tu découvres à onze ans que tu es sorcier et tu entres à Poudlard, où tu affrontes Voldemort.",
+"perception": "Cicatrice en éclair, lunettes rondes et lettres portées par des hiboux."
+},
+"cinema_grand_public_2": {
+"opening": "Tu ouvres les yeux dans le noir complet. Un bruit de respiration mécanique, lent et profond, remplit tout. C'est le tien.",
+"spots": [
+{"action": "Toucher ton visage", "result": "Un masque noir, lisse et froid, soudé à un casque.", "tier": 1, "follow": {"action": "Respirer plus fort", "result": "Le souffle grince dans un appareil. Sans lui, tu étoufferais."}},
+{"action": "Regarder tes mains", "result": "Des gants noirs. Sous l'un d'eux, une main qui n'est plus de chair.", "tier": 1},
+{"action": "Sentir ton dos", "result": "Une longue cape noire qui frôle un sol métallique.", "tier": 1},
+{"action": "Regarder par le hublot", "result": "Des étoiles à perte de vue, et une station grise ronde comme une lune.", "tier": 2, "follow": {"action": "Écouter les soldats", "result": "Des armures blanches claquent des talons à ton passage. Ils ont peur de toi."}},
+{"action": "Lever la main vers un officier", "result": "Sans le toucher, tu serres. Il porte les mains à sa gorge.", "tier": 2},
+{"action": "Allumer l'objet à ta ceinture", "result": "Un faisceau rouge jaillit en vibrant.", "tier": 2},
+{"action": "Affronter un jeune pilote", "result": "Tu lui tranches la main sur une passerelle et tu lui révèles une vérité terrible sur sa famille.", "tier": 3, "follow": {"action": "Repenser à ton passé", "result": "Autrefois, tu étais un enfant esclave sur une planète désertique, puis un chevalier prometteur."}},
+{"action": "Saluer ton maître", "result": "Un vieil homme encapuchonné, au visage ravagé, qui se fait appeler l'Empereur.", "tier": 3}
+],
+"risks": [
+{"action": "Retirer ton casque", "result": "L'air te brûle les poumons. Tu tombes à genoux.", "good": false, "effect": "heart"},
+{"action": "Écouter la musique qui accompagne tes pas", "result": "Une marche militaire grave, aux cuivres menaçants. Tout le monde la connaît.", "good": true, "effect": "insight"},
+{"action": "Attendre un rapport des officiers", "result": "Ils bafouillent des excuses. Tu perds patience, et du temps.", "good": false, "effect": "time"}
+],
+"events": [
+"Une alarme hurle : un petit vaisseau a pénétré la station.",
+"La grande station sphérique explose dans un éclair blanc.",
+"Ton fils te retire ton masque, et tu le regardes enfin avec tes propres yeux."
+],
+"finale": "Tu es Dark Vador, autrefois Anakin Skywalker. Seigneur Sith au service de l'Empereur dans Star Wars, tu finis par te retourner contre lui pour sauver ton fils Luke.",
+"perception": "Masque noir, respiration mécanique et sabre rouge."
+},
+"cinema_grand_public_3": {
+"opening": "Tu ouvres les yeux accroché à un mur, très haut au-dessus d'une avenue de New York. Tes doigts collent à la brique. Tu ne tombes pas.",
+"spots": [
+{"action": "Regarder ta tenue", "result": "Une combinaison rouge et bleue, couverte d'un fin motif de toile.", "tier": 1, "follow": {"action": "Toucher ton visage", "result": "Un masque intégral, avec de grands yeux blancs."}},
+{"action": "Sentir ta nuque", "result": "Un picotement électrique. Il se passe quelque chose de dangereux, tout près.", "tier": 1},
+{"action": "Écouter la rue", "result": "Klaxons, sirènes, taxis jaunes. Quelqu'un crie au secours.", "tier": 1},
+{"action": "Tendre le poignet", "result": "Un fil blanc jaillit et s'accroche à un immeuble. Tu te balances.", "tier": 2, "follow": {"action": "Regarder ton sac à dos", "result": "Un appareil photo et des devoirs de lycée."}},
+{"action": "Repenser à une visite de labo", "result": "Une petite araignée t'a mordu la main. Le lendemain, tu n'avais plus besoin de lunettes.", "tier": 2},
+{"action": "Penser à ton oncle", "result": "Il t'a dit qu'un grand pouvoir impliquait de grandes responsabilités. Il n'est plus là.", "tier": 2},
+{"action": "Livrer des photos à un journal", "result": "Un rédacteur en chef moustachu hurle qu'il veut des photos du héros masqué. Les tiennes.", "tier": 3, "follow": {"action": "Regarder la voisine", "result": "Une rousse qui s'appelle Mary Jane."}},
+{"action": "Affronter un ennemi en vert", "result": "Il te lance des citrouilles explosives depuis un planeur.", "tier": 3}
+],
+"risks": [
+{"action": "Retirer ton masque en pleine rue", "result": "Un passant sort son téléphone. Ton secret ne tient qu'à un fil.", "good": false, "effect": "heart"},
+{"action": "Faire confiance à ton picotement", "result": "Tu esquives un coup avant même qu'il parte.", "good": true, "effect": "insight"},
+{"action": "Chercher où accrocher ta toile dans un champ", "result": "Pas un seul immeuble à l'horizon. Tu marches.", "good": false, "effect": "time"}
+],
+"events": [
+"Ta tante t'appelle : tu es encore en retard.",
+"Tu arrêtes à mains nues un métro lancé à pleine vitesse.",
+"Tu t'embrasses tête en bas sous la pluie avec la fille d'à côté."
+],
+"finale": "Tu es Spider-Man, alias Peter Parker. Mordu par une araignée, tu deviens le héros masqué de New York, entre tes cours, tes photos et ta tante May.",
+"perception": "Combinaison rouge et bleue, fils de toile et picotement d'alerte."
+},
+"cinema_grand_public_4": {
+"opening": "Tu ouvres les yeux dans une grotte sombre. Une batterie de voiture est branchée sur ta poitrine. Des hommes armés te surveillent.",
+"spots": [
+{"action": "Toucher ta poitrine", "result": "Un disque lumineux bleu, encastré dans ta cage thoracique. Il te maintient en vie.", "tier": 1, "follow": {"action": "Regarder l'atelier", "result": "Des pièces de missiles et un vieux poste à souder."}},
+{"action": "Lisser ta barbe", "result": "Un bouc taillé au millimètre.", "tier": 1},
+{"action": "Parler à ton codétenu", "result": "Il te demande ce que tu vas construire. Tu souris. Une armure.", "tier": 1},
+{"action": "Rentrer chez toi", "result": "Une villa de verre sur une falaise en Californie. Une voix synthétique t'accueille.", "tier": 2, "follow": {"action": "Ouvrir le garage", "result": "Des voitures de sport et des armures rouge et or alignées."}},
+{"action": "Lire un journal", "result": "Ton entreprise d'armement fait la une. Tu viens d'annoncer qu'elle arrête les armes.", "tier": 2},
+{"action": "Lever la paume", "result": "Un rayon d'énergie jaillit de ton gant.", "tier": 2},
+{"action": "Tenir une conférence de presse", "result": "Tu repousses tes notes et tu lâches au micro qui tu es vraiment.", "tier": 3, "follow": {"action": "Regarder ton assistante", "result": "Une rousse efficace nommée Pepper."}},
+{"action": "Voler au-dessus de New York", "result": "Tu pousses un missile dans un portail ouvert dans le ciel, avec d'autres héros en bas.", "tier": 3}
+],
+"risks": [
+{"action": "Retirer le disque de ta poitrine", "result": "Ton cœur s'emballe. Les éclats se rapprochent.", "good": false, "effect": "heart"},
+{"action": "Interroger ton intelligence artificielle", "result": "Elle répond avec un accent britannique et un plan détaillé.", "good": true, "effect": "insight"},
+{"action": "Peaufiner une armure de plus", "result": "Tu en es à la quarante-deuxième. Les heures défilent.", "good": false, "effect": "time"}
+],
+"events": [
+"Ton armure gèle en altitude et tu chutes.",
+"Un homme au bouclier rond se dispute avec toi.",
+"Tu claques des doigts, avec toutes les pierres au gant. Puis plus rien."
+],
+"finale": "Tu es Iron Man, alias Tony Stark. Milliardaire inventeur, tu construis une armure pour t'évader d'une grotte et tu deviens un héros des Avengers.",
+"perception": "Armure rouge et or, réacteur bleu dans la poitrine et bouc soigné."
+},
+"cinema_grand_public_5": {
+"opening": "Tu ouvres les yeux sur le toit d'un gratte-ciel, sous une pluie froide. La ville en dessous est sale et bruyante. Tu portes du noir de la tête aux pieds.",
+"spots": [
+{"action": "Toucher ta tête", "result": "Une cagoule rigide, avec deux petites oreilles pointues.", "tier": 1, "follow": {"action": "Regarder ta ceinture", "result": "Une ceinture jaune pleine de gadgets."}},
+{"action": "Sentir tes épaules", "result": "Une lourde cape qui se déploie comme des ailes.", "tier": 1},
+{"action": "Écouter la ville", "result": "Un cri dans une ruelle. Tu sautes sans hésiter.", "tier": 1},
+{"action": "Repenser à ton enfance", "result": "Une ruelle, un collier de perles qui se brise, tes parents tués sous tes yeux.", "tier": 2, "follow": {"action": "Regarder ton manoir", "result": "Un immense manoir, et un majordome anglais qui t'attend avec du thé."}},
+{"action": "Lever les yeux vers le ciel", "result": "Un projecteur dessine ton symbole sur les nuages.", "tier": 2},
+{"action": "Descendre sous le manoir", "result": "Une grotte pleine de chauves-souris, d'ordinateurs et d'un véhicule noir blindé.", "tier": 2},
+{"action": "Affronter un rire", "result": "Un homme au visage blanc et au sourire rouge te pose une devinette mortelle.", "tier": 3, "follow": {"action": "Saluer le commissaire", "result": "Un policier moustachu nommé Gordon."}},
+{"action": "Dire ton nom à un voyou", "result": "Tu le tiens au-dessus du vide et tu grondes d'une voix rauque.", "tier": 3}
+],
+"risks": [
+{"action": "Prendre une arme à feu", "result": "Tu as juré de ne jamais tuer. Tu hésites, l'ennemi en profite.", "good": false, "effect": "heart"},
+{"action": "Utiliser ton instinct de détective", "result": "Une trace de craie et de gaz te mène droit au repaire.", "good": true, "effect": "insight"},
+{"action": "Aller à un gala mondain", "result": "Ton double milliardaire doit sourire et trinquer. La nuit avance.", "good": false, "effect": "time"}
+],
+"events": [
+"Un voleur en costume violet brûle une montagne de billets.",
+"Ton fidèle majordome recoud une plaie sur ton épaule.",
+"Le signal s'allume à nouveau. La ville t'appelle."
+],
+"finale": "Tu es Batman, alias Bruce Wayne. Orphelin milliardaire, tu protèges Gotham la nuit, sans pouvoirs, contre le Joker et les criminels.",
+"perception": "Cape noire, oreilles pointues et signal dans les nuages."
+},
+"cinema_grand_public_6": {
+"opening": "Tu ouvres les yeux debout sur le mât d'un petit bateau qui coule doucement. Tu le chevauches jusqu'au quai, comme si c'était prévu.",
+"spots": [
+{"action": "Toucher tes cheveux", "result": "Des dreadlocks emmêlées, pleines de perles et de breloques.", "tier": 1, "follow": {"action": "Regarder tes yeux dans un miroir", "result": "Soulignés de noir, avec un regard vague."}},
+{"action": "Ouvrir ta bouche", "result": "Plusieurs dents en or.", "tier": 1},
+{"action": "Goûter ta gourde", "result": "Du rhum. Elle est déjà vide.", "tier": 1},
+{"action": "Ouvrir ta boussole", "result": "Elle n'indique jamais le nord, seulement ce que tu désires le plus.", "tier": 2, "follow": {"action": "Regarder ton tricorne", "result": "Un chapeau de cuir usé que tu ne perds jamais longtemps."}},
+{"action": "Remonter ta manche", "result": "La marque au fer rouge d'un P, et un tatouage d'hirondelle.", "tier": 2},
+{"action": "Regarder l'horizon", "result": "Un navire aux voiles noires. Tu dis qu'il est à toi.", "tier": 2},
+{"action": "Exiger qu'on t'appelle correctement", "result": "Tu corriges un soldat : il faut ajouter « Capitaine ».", "tier": 3, "follow": {"action": "Regarder tes ennemis à la lune", "result": "Leurs corps deviennent des squelettes. Une malédiction aztèque."}},
+{"action": "Parler à un forgeron", "result": "Will Turner te menace d'une épée. Vous finirez alliés.", "tier": 3}
+],
+"risks": [
+{"action": "Te battre loyalement", "result": "Ce n'est pas ton style. Tu prends un coup bête.", "good": false, "effect": "heart"},
+{"action": "Négocier", "result": "Tu inventes un marché que personne ne comprend. Ça marche.", "good": true, "effect": "insight"},
+{"action": "Chercher le rhum", "result": "Pourquoi le rhum a-t-il toujours disparu ? Tu fouilles la cale.", "good": false, "effect": "time"}
+],
+"events": [
+"Des soldats anglais en perruque te passent les menottes.",
+"Un pirate au visage couvert de tentacules réclame ton âme.",
+"Ton navire aux voiles noires vient te chercher au bout du quai."
+],
+"finale": "Tu es le capitaine Jack Sparrow, pirate rusé et imprévisible de Pirates des Caraïbes, toujours à la recherche de ton navire, le Black Pearl.",
+"perception": "Dreadlocks à breloques, tricorne, rhum et boussole folle."
+},
+"cinema_grand_public_7": {
+"opening": "Tu ouvres les yeux au sommet d'un rocher, sous le soleil. Un singe te soulève au-dessus du vide. En bas, des milliers d'animaux s'inclinent.",
+"spots": [
+{"action": "Regarder tes pattes", "result": "Des petites pattes dorées de lionceau.", "tier": 1, "follow": {"action": "Rugir", "result": "Un tout petit couinement. Les oiseaux rient."}},
+{"action": "Regarder ton père", "result": "Un grand lion à la crinière sombre. Il te dit que tout ce que touche la lumière sera à toi.", "tier": 1},
+{"action": "Écouter la savane", "result": "Des tambours, des chœurs africains, des éléphants qui barrissent.", "tier": 1},
+{"action": "Aller au cimetière des éléphants", "result": "Trois hyènes ricanent dans la brume. Tu as désobéi.", "tier": 2, "follow": {"action": "Regarder ton oncle", "result": "Une cicatrice sur l'œil et une voix doucereuse."}},
+{"action": "Courir dans une gorge", "result": "Un troupeau de gnous charge. Ton père saute pour te sauver.", "tier": 2},
+{"action": "Fuir dans le désert", "result": "Tu t'effondres. Un suricate et un phacochère te ramassent.", "tier": 2},
+{"action": "Chanter avec tes nouveaux amis", "result": "Un refrain sans souci : ça veut dire « pas de problème ».", "tier": 3, "follow": {"action": "Regarder ton reflet", "result": "Un vieux babouin te montre que ton père vit en toi."}},
+{"action": "Remonter sur le rocher", "result": "Tu as grandi, ta crinière est rousse. Tu rugis et toute la savane répond.", "tier": 3}
+],
+"risks": [
+{"action": "Croire ton oncle", "result": "Il te dit que tout est ta faute. Tu as envie de disparaître.", "good": false, "effect": "heart"},
+{"action": "Regarder les étoiles", "result": "Les grands rois du passé veillent sur toi.", "good": true, "effect": "insight"},
+{"action": "Manger des insectes en paresseux", "result": "Des larves gluantes, sous un arbre. Les années passent.", "good": false, "effect": "time"}
+],
+"events": [
+"Un calao bavard te répète les règles du royaume.",
+"La terre de ton enfance est devenue grise et sèche.",
+"La pluie tombe enfin sur la terre des lions."
+],
+"finale": "Tu es Simba, le lionceau du Roi Lion. Héritier de Mufasa, tu fuis après sa mort puis reviens détrôner ton oncle Scar.",
+"perception": "Lionceau doré, rocher royal et cicatrice d'un oncle traître."
+},
+"cinema_grand_public_8": {
+"opening": "Tu ouvres les yeux dans une chambre fermée à clé. Le froid entre par ta fenêtre. Il y a du givre sur tes gants.",
+"spots": [
+{"action": "Enlever tes gants", "result": "Des fleurs de glace poussent sous tes doigts.", "tier": 1, "follow": {"action": "Les remettre", "result": "Il ne faut pas ressentir. Il ne faut rien montrer."}},
+{"action": "Écouter derrière la porte", "result": "Ta petite sœur te demande si tu veux faire un bonhomme de neige.", "tier": 1},
+{"action": "Toucher tes cheveux", "result": "Une longue tresse blond platine.", "tier": 1},
+{"action": "Monter les marches d'une chapelle", "result": "On pose une couronne sur ta tête. Tout le royaume te regarde.", "tier": 2, "follow": {"action": "Regarder le paysage", "result": "Un fjord, des montagnes, un port nordique."}},
+{"action": "Perdre ton calme au bal", "result": "Des pointes de glace jaillissent du sol. Les invités crient au monstre.", "tier": 2},
+{"action": "Fuir dans la montagne", "result": "Tu lâches tout. Un palais de glace surgit sous tes pas, et ta robe devient bleue.", "tier": 2},
+{"action": "Rencontrer un bonhomme de neige qui parle", "result": "Il aime les gros câlins et rêve de l'été.", "tier": 3, "follow": {"action": "Chanter sur la montagne", "result": "Une chanson de libération que le monde entier a chantée."}},
+{"action": "Embrasser ta sœur gelée", "result": "Un acte d'amour véritable fait fondre la glace.", "tier": 3}
+],
+"risks": [
+{"action": "Toucher ta sœur sous le coup de la peur", "result": "Ta magie l'atteint en plein cœur. Elle pâlit.", "good": false, "effect": "heart"},
+{"action": "Comprendre que l'amour dégèle", "result": "Le royaume entier se réchauffe en un instant.", "good": true, "effect": "insight"},
+{"action": "Rester enfermée des années", "result": "Les saisons passent derrière ta porte.", "good": false, "effect": "time"}
+],
+"events": [
+"Un prince charmant se révèle être un traître.",
+"Un renne mange une carotte dans la bouche d'un jeune livreur de glace.",
+"Tu crées une patinoire géante au milieu de la cour du château."
+],
+"finale": "Tu es Elsa, reine d'Arendelle dans La Reine des neiges. Tu caches ton pouvoir de glace avant de l'accepter grâce à l'amour de ta sœur Anna.",
+"perception": "Tresse platine, gants pour cacher la glace et palais gelé."
+},
+"cinema_grand_public_9": {
+"opening": "Tu ouvres les yeux dans une cabane au fond d'un marais. Ça sent la vase et tu es très content. Une pancarte dehors dit « Défense d'entrer ».",
+"spots": [
+{"action": "Regarder tes mains", "result": "Énormes, et vertes.", "tier": 1, "follow": {"action": "Toucher ta tête", "result": "Deux petites oreilles en forme de trompette."}},
+{"action": "Te laver le matin", "result": "Avec de la boue. Puis une bougie faite de cire d'oreille.", "tier": 1},
+{"action": "Ouvrir ta porte", "result": "Des créatures de contes ont envahi ton marais : trois souris aveugles, un loup en chemise de nuit.", "tier": 1},
+{"action": "Parler à un âne", "result": "Il ne s'arrête jamais de parler. Il veut être ton ami.", "tier": 2, "follow": {"action": "Lui expliquer qui tu es", "result": "Tu es comme un oignon : tu as des couches."}},
+{"action": "Rencontrer un petit seigneur", "result": "Il t'envoie délivrer une princesse gardée par un dragon.", "tier": 2},
+{"action": "Délivrer la princesse", "result": "Elle se change chaque nuit en quelqu'un qui te ressemble.", "tier": 2},
+{"action": "Rencontrer ses parents", "result": "Un roi et une reine d'un royaume nommé Fort Fort Lointain.", "tier": 3, "follow": {"action": "Croiser un chat botté", "result": "Il te fait des yeux immenses et suppliants."}},
+{"action": "Te marier dans le marais", "result": "Ta femme reste verte, comme toi. Tout le monde danse.", "tier": 3}
+],
+"risks": [
+{"action": "Croire que tout le monde te juge", "result": "Tu repousses celle que tu aimes. Ça fait mal.", "good": false, "effect": "heart"},
+{"action": "Écouter l'âne pour une fois", "result": "Il avait raison : il faut lui dire ce que tu ressens.", "good": true, "effect": "insight"},
+{"action": "Demander « On est bientôt arrivés ? »", "result": "L'âne le demande cent fois. Le voyage s'allonge.", "good": false, "effect": "time"}
+],
+"events": [
+"Un bonhomme en pain d'épice refuse de parler sous la torture.",
+"La dragonne tombe amoureuse de l'âne.",
+"Une fée marraine te propose une potion pour devenir beau."
+],
+"finale": "Tu es Shrek, l'ogre vert du marais. Tu pars délivrer la princesse Fiona avec l'Âne et découvres que l'amour se fiche des apparences.",
+"perception": "Peau verte, oreilles en trompette et âne bavard."
+},
+"cinema_grand_public_10": {
+"opening": "Tu ouvres les yeux assis sur un banc, à un arrêt de bus. Une plume blanche danse dans l'air et vient se poser à tes pieds.",
+"spots": [
+{"action": "Ouvrir la boîte sur tes genoux", "result": "Des chocolats. Maman disait qu'on ne sait jamais sur lequel on va tomber.", "tier": 1, "follow": {"action": "Regarder tes chaussures", "result": "Des baskets blanches, très usées."}},
+{"action": "Regarder ton costume", "result": "Un costume clair un peu trop raide, bien boutonné.", "tier": 1},
+{"action": "Parler à ta voisine de banc", "result": "Tu lui racontes ta vie avec un accent du Sud des États-Unis.", "tier": 1},
+{"action": "Repenser à ton enfance", "result": "Des attelles aux jambes, et une petite fille qui te crie de courir.", "tier": 2, "follow": {"action": "Courir", "result": "Les attelles volent en morceaux. Tu cours plus vite que tout le monde."}},
+{"action": "Te souvenir de la guerre", "result": "Une jungle, la pluie, et ton meilleur ami qui ne parle que de crevettes.", "tier": 2},
+{"action": "Jouer au ping-pong", "result": "Tu es si fort qu'on t'envoie jouer en Chine.", "tier": 2},
+{"action": "Penser à ton grand amour", "result": "Jenny. Tu l'aimes depuis toujours.", "tier": 3, "follow": {"action": "Courir sans raison", "result": "Tu traverses le pays d'un océan à l'autre pendant trois ans, avec des gens derrière toi."}},
+{"action": "Rencontrer des présidents", "result": "Tu serres la main de plusieurs d'entre eux et tu montres tes fesses à l'un d'eux.", "tier": 3}
+],
+"risks": [
+{"action": "Croire que tu n'es pas assez malin", "result": "On te traite d'idiot. Ça te pique.", "good": false, "effect": "heart"},
+{"action": "Écouter ta maman", "result": "« Stupide est celui qui fait des choses stupides. » Tu redresses la tête.", "good": true, "effect": "insight"},
+{"action": "Pêcher la crevette", "result": "Ton bateau tourne des jours sans rien attraper.", "good": false, "effect": "time"}
+],
+"events": [
+"Un lieutenant sans jambes te traite d'imbécile, puis devient ton associé.",
+"Un ouragan coule tous les bateaux de pêche sauf le tien.",
+"Un petit garçon qui porte ton prénom t'attend à l'arrêt du bus scolaire."
+],
+"finale": "Tu es Forrest Gump, homme simple et sincère de l'Alabama. Tu traverses l'histoire des États-Unis sans le vouloir, en aimant Jenny toute ta vie.",
+"perception": "Banc, boîte de chocolats, plume blanche et course sans fin."
+},
+"cinema_grand_public_11": {
+"opening": "Tu ouvres les yeux au bar d'un casino, en smoking. Un homme te demande ton nom. Tu réponds d'abord par ton nom de famille.",
+"spots": [
+{"action": "Commander un verre", "result": "Un martini. Au shaker, pas à la cuillère.", "tier": 1, "follow": {"action": "Toucher ta veste", "result": "Un pistolet compact sous l'aisselle."}},
+{"action": "Regarder la table de jeu", "result": "Des plaques empilées devant toi. Tu gagnes.", "tier": 1},
+{"action": "Regarder ta montre", "result": "Elle tire un laser.", "tier": 1},
+{"action": "Écouter ton chef", "result": "Une femme qu'on appelle M. Elle te rappelle que tu as le permis de tuer.", "tier": 2, "follow": {"action": "Regarder ton matricule", "result": "Deux zéros, puis un sept."}},
+{"action": "Passer voir l'armurier", "result": "Un vieux savant te présente un stylo explosif et te demande de faire attention.", "tier": 2},
+{"action": "Monter dans ta voiture", "result": "Une Aston Martin avec un siège éjectable.", "tier": 2},
+{"action": "Affronter un méchant au chat blanc", "result": "Il caresse son chat sur un fauteuil et veut dominer le monde.", "tier": 3, "follow": {"action": "Regarder ton employeur", "result": "Les services secrets de Sa Majesté, à Londres."}},
+{"action": "Rencontrer un tueur aux dents d'acier", "result": "Il croque un câble de téléphérique.", "tier": 3}
+],
+"risks": [
+{"action": "Faire confiance à une inconnue trop charmante", "result": "Elle travaille pour l'ennemi. Un piège se referme.", "good": false, "effect": "heart"},
+{"action": "Utiliser le gadget du jour", "result": "Il sert exactement au bon moment.", "good": true, "effect": "insight"},
+{"action": "Gagner encore une partie de baccara", "result": "Tu te prends au jeu. La nuit file.", "good": false, "effect": "time"}
+],
+"events": [
+"Un canon de pistolet tourne dans un viseur, et tu tires vers le public.",
+"Une femme sort de la mer en maillot blanc.",
+"Un méchant te laisse attaché sous un laser, en pensant que tu ne t'en sortiras pas."
+],
+"finale": "Tu es James Bond, agent 007 des services secrets britanniques. Smoking, martini et permis de tuer, tu sauves le monde des méchants depuis 1962.",
+"perception": "Smoking, martini au shaker et matricule à deux zéros."
+},
+"cinema_grand_public_12": {
+"opening": "Tu ouvres les yeux dans un temple en pleine jungle. Devant toi, une idole en or posée sur un socle. Tu pèses un sac de sable dans ta main.",
+"spots": [
+{"action": "Toucher ta tête", "result": "Un chapeau de feutre brun cabossé.", "tier": 1, "follow": {"action": "Regarder ta ceinture", "result": "Un fouet enroulé."}},
+{"action": "Sentir ta veste", "result": "Un blouson de cuir usé et une sacoche en bandoulière.", "tier": 1},
+{"action": "Échanger l'idole", "result": "Le sol tremble. Un énorme rocher roule vers toi.", "tier": 1},
+{"action": "Entrer dans une salle de cours", "result": "Tu donnes un cours d'archéologie. Une étudiante a écrit « je t'aime » sur ses paupières.", "tier": 2, "follow": {"action": "Repenser à ton père", "result": "Lui aussi cherche des reliques. Il t'appelle Junior."}},
+{"action": "Ouvrir une fosse", "result": "Des serpents partout. Tu détestes les serpents.", "tier": 2},
+{"action": "Fuir des soldats en uniforme", "result": "Des nazis veulent l'Arche d'alliance.", "tier": 2},
+{"action": "Choisir une coupe parmi cent", "result": "La plus simple, celle d'un charpentier. Le Graal.", "tier": 3, "follow": {"action": "Faire face à un sabreur", "result": "Il fait des moulinets impressionnants. Tu sors ton revolver."}},
+{"action": "Te faire appeler par ton vrai prénom", "result": "Henry. Tu préfères le nom de ton chien.", "tier": 3}
+],
+"risks": [
+{"action": "Tomber dans la fosse aux serpents", "result": "Pourquoi fallait-il que ce soit des serpents ?", "good": false, "effect": "heart"},
+{"action": "Déchiffrer un carnet ancien", "result": "Les notes de ton père révèlent le chemin.", "good": true, "effect": "insight"},
+{"action": "Prendre le temps d'étudier la relique", "result": "Les ennemis te rattrapent.", "good": false, "effect": "time"}
+],
+"events": [
+"Ton avion ne t'attend pas, son pilote joue avec son serpent.",
+"On ouvre l'Arche et des visages fondent.",
+"Tu pars au coucher du soleil, à cheval avec ton père."
+],
+"finale": "Tu es Indiana Jones, archéologue aventurier au chapeau et au fouet. Tu cours le monde pour sauver des reliques comme l'Arche d'alliance ou le Graal.",
+"perception": "Chapeau de feutre, fouet, blouson de cuir et rocher qui roule."
+},
+"cinema_grand_public_13": {
+"opening": "Tu ouvres les yeux à cinq heures du matin dans un appartement froid de Philadelphie. Tu casses des œufs crus dans un verre et tu les avales.",
+"spots": [
+{"action": "Regarder tes mains", "result": "Des jointures abîmées. Tu frappes depuis longtemps.", "tier": 1, "follow": {"action": "Parler", "result": "Ta voix est lente, avec un accent italien de quartier."}},
+{"action": "Aller à la boucherie", "result": "Tu cognes sur des carcasses de bœuf suspendues.", "tier": 1},
+{"action": "Courir dans la ville", "result": "Des enfants te suivent en courant.", "tier": 1},
+{"action": "Monter un escalier de musée", "result": "En haut des grandes marches, tu lèves les bras. Une trompette retentit.", "tier": 2, "follow": {"action": "Regarder la vitrine", "result": "Une animalerie, et une vendeuse timide."}},
+{"action": "Écouter ton entraîneur", "result": "Un vieux bonhomme bougon nommé Mickey.", "tier": 2},
+{"action": "Accepter un combat", "result": "Le champion du monde te choisit au hasard. Personne ne te donne une chance.", "tier": 2},
+{"action": "Tenir jusqu'à la fin", "result": "Quinze rounds. Le visage en sang, tu cries un prénom : Adrian.", "tier": 3, "follow": {"action": "Regarder ton adversaire", "result": "Apollo Creed, flamboyant."}},
+{"action": "T'entraîner en Russie", "result": "Tu cours dans la neige et tu soulèves des troncs.", "tier": 3}
+],
+"risks": [
+{"action": "Baisser ta garde", "result": "Un crochet te met au tapis.", "good": false, "effect": "heart"},
+{"action": "Te relever", "result": "Ce n'est pas la force des coups qui compte, c'est d'avancer encore.", "good": true, "effect": "insight"},
+{"action": "Jouer au collecteur de dettes", "result": "Ton petit boulot pour un usurier te fait perdre la matinée.", "good": false, "effect": "time"}
+],
+"events": [
+"La cloche sonne.",
+"Une tortue nommée Cuff traîne dans ton bocal.",
+"Ton fils te demande de mettre des gants une dernière fois."
+],
+"finale": "Tu es Rocky Balboa, boxeur italo-américain de Philadelphie. Inconnu, tu tiens quinze rounds face au champion Apollo Creed et tu deviens une légende.",
+"perception": "Œufs crus, marches du musée et cri pour Adrian."
+},
+"cinema_grand_public_14": {
+"opening": "Tu ouvres les yeux sur un lit d'enfant. Tu ne peux plus bouger dès qu'un humain entre dans la pièce.",
+"spots": [
+{"action": "Regarder ton corps", "result": "Du tissu et des membres mous. Tu es un jouet.", "tier": 1, "follow": {"action": "Toucher ta tête", "result": "Un chapeau de cow-boy."}},
+{"action": "Tirer sur ton dos", "result": "Une ficelle. Une voix enregistrée annonce qu'il y a un serpent dans ta botte.", "tier": 1},
+{"action": "Regarder tes pieds", "result": "Des bottes. Sous l'une d'elles, un prénom d'enfant écrit au feutre.", "tier": 1},
+{"action": "Réunir les jouets", "result": "Un cochon tirelire, un dinosaure peureux et des petits soldats verts t'écoutent.", "tier": 2, "follow": {"action": "Regarder ton badge", "result": "Une étoile de shérif."}},
+{"action": "Découvrir le nouveau jouet", "result": "Un astronaute en plastique qui se croit vraiment un héros de l'espace.", "tier": 2},
+{"action": "Monter dans un camion de déménagement", "result": "Tu cours après ton enfant Andy qui part.", "tier": 2},
+{"action": "Être volé par un collectionneur", "result": "Il veut t'exposer au Japon avec une cow-girl et un cheval.", "tier": 3, "follow": {"action": "Chanter", "result": "Tu as un ami en toi, dit la chanson."}},
+{"action": "Dire au revoir", "result": "Andy, devenu grand, donne ses jouets à une petite fille.", "tier": 3}
+],
+"risks": [
+{"action": "Être jaloux du nouveau jouet", "result": "Tu le fais tomber par la fenêtre, plus ou moins exprès.", "good": false, "effect": "heart"},
+{"action": "Faire équipe avec l'astronaute", "result": "Ensemble, vers l'infini et au-delà.", "good": true, "effect": "insight"},
+{"action": "Rester figé", "result": "Un humain te regarde. Impossible de bouger.", "good": false, "effect": "time"}
+],
+"events": [
+"Le voisin Sid démonte des jouets pour en faire des monstres.",
+"Des petits extraterrestres à trois yeux vénèrent une pince.",
+"Vous glissez tous vers un incinérateur, main dans la main."
+],
+"finale": "Tu es Woody, le cow-boy shérif de Toy Story. Jouet préféré d'Andy, tu apprends à partager sa chambre avec Buzz l'Éclair.",
+"perception": "Chapeau de cow-boy, ficelle dans le dos et prénom sous la botte."
+},
+"cinema_grand_public_15": {
+"opening": "Tu ouvres les yeux devant un miroir ébréché. Ton visage est blanc, tes lèvres rouge vif. Tu éclates de rire sans savoir pourquoi.",
+"spots": [
+{"action": "Toucher tes cheveux", "result": "Verts et gras.", "tier": 1, "follow": {"action": "Toucher ta bouche", "result": "Des cicatrices remontent aux coins des lèvres."}},
+{"action": "Regarder ta tenue", "result": "Un costume violet, une chemise verte.", "tier": 1},
+{"action": "Ouvrir tes poches", "result": "Des cartes à jouer, et des grenades.", "tier": 1},
+{"action": "Raconter l'histoire de tes cicatrices", "result": "Tu la racontes, et ce n'est jamais la même version.", "tier": 2, "follow": {"action": "Danser dans un escalier", "result": "Un grand escalier de pierre, cigarette aux lèvres."}},
+{"action": "Brûler une montagne d'argent", "result": "Ce n'est pas l'argent qui compte, c'est le message.", "tier": 2},
+{"action": "Regarder ton ennemi", "result": "Un homme en cape noire avec des oreilles pointues. Vous êtes faits l'un pour l'autre.", "tier": 2},
+{"action": "Demander « Pourquoi tant de sérieux ? »", "result": "Tu le demandes en approchant un couteau.", "tier": 3, "follow": {"action": "Sortir d'un hôpital", "result": "Tu en sors en blouse d'infirmière, et il explose derrière toi."}},
+{"action": "Tomber dans une cuve", "result": "Des produits chimiques. Ta peau a perdu toutes ses couleurs.", "tier": 3}
+],
+"risks": [
+{"action": "Faire un plan", "result": "Tu n'es pas un homme à plans. Tout s'écroule.", "good": false, "effect": "heart"},
+{"action": "Semer le chaos", "result": "Ta logique folle prend tout le monde de court.", "good": true, "effect": "insight"},
+{"action": "Monter un tour de magie", "result": "Le crayon disparaît. Mais il faut du temps pour installer.", "good": false, "effect": "time"}
+],
+"events": [
+"Ta carte est retrouvée près d'une victime.",
+"Deux bateaux remplis de passagers ont chacun un détonateur.",
+"Tu es suspendu à l'envers, et tu ris encore."
+],
+"finale": "Tu es le Joker, ennemi juré de Batman à Gotham. Clown criminel au visage blanc et au sourire rouge, tu sèmes le chaos pour le plaisir.",
+"perception": "Visage blanc, sourire rouge, cheveux verts et carte à jouer."
+},
+"cinema_grand_public_16": {
+"opening": "Tu ouvres les yeux devant un écran d'ordinateur. Des lettres vertes tombent en cascade. Un message apparaît : suis le lapin blanc.",
+"spots": [
+{"action": "Regarder ton bureau", "result": "Un open space gris. Tu es programmeur le jour.", "tier": 1, "follow": {"action": "Regarder tes logiciels", "result": "La nuit, tu es un pirate informatique."}},
+{"action": "Regarder ton reflet", "result": "Un miroir liquide qui te monte sur les bras.", "tier": 1},
+{"action": "Choisir une pilule", "result": "Un homme en lunettes rondes te tend une bleue et une rouge.", "tier": 1},
+{"action": "Te réveiller", "result": "Dans une capsule pleine de liquide, avec des câbles dans le dos.", "tier": 2, "follow": {"action": "Regarder l'horizon", "result": "Des champs infinis de capsules humaines."}},
+{"action": "Apprendre en une seconde", "result": "On te branche un programme. Tu connais le kung-fu.", "tier": 2},
+{"action": "Rencontrer une oracle", "result": "Elle fait des cookies et te dit que tu n'es pas l'Élu. Peut-être pas encore.", "tier": 2},
+{"action": "Esquiver une balle", "result": "Tu te penches en arrière, le temps ralentit, les balles passent au ralenti.", "tier": 3, "follow": {"action": "Affronter un agent", "result": "Costume, oreillette, et toujours le même mot : M. Anderson."}},
+{"action": "Lever la main", "result": "Les balles s'arrêtent en l'air devant toi.", "tier": 3}
+],
+"risks": [
+{"action": "Croire que la chute est réelle", "result": "Tu tombes du toit. Ta bouche saigne en vrai.", "good": false, "effect": "heart"},
+{"action": "Voir le code", "result": "Le monde entier devient des lettres vertes. Tu comprends tout.", "good": true, "effect": "insight"},
+{"action": "Chercher le bon téléphone qui sonne", "result": "Il faut trouver une ligne pour sortir.", "good": false, "effect": "time"}
+],
+"events": [
+"Un chat noir passe deux fois, exactement pareil.",
+"Une femme en cuir noir court sur les murs.",
+"Des machines creusent vers la dernière ville humaine."
+],
+"finale": "Tu es Neo, de Matrix. Pirate informatique, tu découvres que le monde est une simulation des machines et tu deviens l'Élu.",
+"perception": "Lettres vertes, pilule rouge et balles au ralenti."
+},
+"cinema_grand_public_17": {
+"opening": "Tu ouvres les yeux sur une charrette qui grince, dans une campagne très verte. Des petites gens courent vers toi en criant de joie.",
+"spots": [
+{"action": "Toucher ta tête", "result": "Un grand chapeau pointu, gris.", "tier": 1, "follow": {"action": "Toucher ton menton", "result": "Une longue barbe grise."}},
+{"action": "Regarder ta charrette", "result": "Des feux d'artifice. Un dragon en étincelles s'envole.", "tier": 1},
+{"action": "Prendre ton bâton", "result": "Un long bâton de bois noueux.", "tier": 1},
+{"action": "Parler à un petit hôte", "result": "Il a les pieds poilus et vit dans un trou douillet. Il fête ses cent onze ans.", "tier": 2, "follow": {"action": "Jeter un anneau au feu", "result": "Une écriture de flammes apparaît dessus."}},
+{"action": "Allumer ta pipe", "result": "Tu fais des ronds de fumée qui prennent la forme d'un navire.", "tier": 2},
+{"action": "Affronter un démon de feu", "result": "Sur un pont étroit de pierre, tu frappes le sol de ton bâton : il ne passera pas.", "tier": 2},
+{"action": "Revenir de la mort", "result": "Ta robe est devenue blanche, ainsi que ton nom.", "tier": 3, "follow": {"action": "Appeler les aigles", "result": "Un papillon de nuit porte ton message."}},
+{"action": "Arriver au point du jour", "result": "Le cinquième jour, à l'aube, à l'est, avec des cavaliers.", "tier": 3}
+],
+"risks": [
+{"action": "Toucher l'anneau", "result": "Une voix murmure, un œil de feu te cherche.", "good": false, "effect": "heart"},
+{"action": "Consulter les vieux livres", "result": "Les archives confirment ce qu'est l'anneau.", "good": true, "effect": "insight"},
+{"action": "Monter dans la tour d'un ancien ami", "result": "Il te trahit et t'enferme au sommet.", "good": false, "effect": "time"}
+],
+"events": [
+"Neuf cavaliers noirs galopent dans la nuit.",
+"Une communauté de neuf compagnons quitte une vallée elfique.",
+"Un volcan engloutit l'anneau. Une tour s'écroule."
+],
+"finale": "Tu es Gandalf, le magicien du Seigneur des Anneaux. Le Gris puis le Blanc, tu guides Frodon et la Communauté contre Sauron.",
+"perception": "Chapeau pointu, longue barbe, bâton et feux d'artifice."
+},
+"cinema_grand_public_18": {
+"opening": "Tu ouvres les yeux dans un train à vapeur. Tu entres dans un compartiment et tu demandes si quelqu'un a vu un crapaud.",
+"spots": [
+{"action": "Toucher tes cheveux", "result": "Une masse de boucles touffues.", "tier": 1, "follow": {"action": "Regarder tes bras", "result": "Une pile de livres énormes."}},
+{"action": "Lever la main en classe", "result": "Toujours la première. Tu connais déjà la réponse.", "tier": 1},
+{"action": "Parler de tes parents", "result": "Ils sont dentistes. Ils ne savent rien de ce monde-là.", "tier": 1},
+{"action": "Corriger un camarade", "result": "Il prononce mal une formule pour faire voler une plume. Tu insistes sur la syllabe.", "tier": 2, "follow": {"action": "Regarder ton écharpe", "result": "Rouge et or."}},
+{"action": "Remonter le temps", "result": "Un petit sablier autour du cou te permet de suivre deux cours à la fois.", "tier": 2},
+{"action": "Gifler un garçon blond", "result": "Il se moquait de tes origines. Ça fait du bien.", "tier": 2},
+{"action": "Défendre les elfes de maison", "result": "Tu fondes une association pour leurs droits. Personne n'adhère.", "tier": 3, "follow": {"action": "Regarder tes amis", "result": "Un garçon à cicatrice et un rouquin maladroit."}},
+{"action": "Danser au bal", "result": "Une robe bleue, au bras d'un champion bulgare.", "tier": 3}
+],
+"risks": [
+{"action": "Te laisser traiter de « sang-de-bourbe »", "result": "Le mot te blesse plus que tu ne l'avoues.", "good": false, "effect": "heart"},
+{"action": "Aller à la bibliothèque", "result": "La réponse était dans un livre. Comme toujours.", "good": true, "effect": "insight"},
+{"action": "Faire les devoirs de tout le monde", "result": "Tes amis te supplient. La soirée y passe.", "good": false, "effect": "time"}
+],
+"events": [
+"Un troll entre dans les toilettes des filles.",
+"Une potion te donne des poils de chat.",
+"Tu effaces le souvenir de toi de la mémoire de tes parents."
+],
+"finale": "Tu es Hermione Granger, la sorcière la plus brillante de Poudlard, amie fidèle de Harry Potter et de Ron Weasley.",
+"perception": "Boucles touffues, livres, main levée et écharpe rouge et or."
+},
+"cinema_grand_public_19": {
+"opening": "Tu ouvres les yeux dans un pensionnat gothique. Tout le monde porte des couleurs, sauf toi. Tu ne clignes presque pas des yeux.",
+"spots": [
+{"action": "Toucher tes cheveux", "result": "Deux longues tresses noires.", "tier": 1, "follow": {"action": "Regarder ta tenue", "result": "Robe noire, col blanc."}},
+{"action": "Sourire", "result": "Tu essaies. Ça ne vient pas naturellement.", "tier": 1},
+{"action": "Taper à la machine", "result": "Tu écris un roman policier tous les soirs.", "tier": 1},
+{"action": "Regarder ta famille", "result": "Un père moustachu très passionné, une mère pâle et élégante, un frère qu'on fait exploser.", "tier": 2, "follow": {"action": "Regarder ton aide", "result": "Une main coupée qui marche seule sur ses doigts."}},
+{"action": "Danser", "result": "Une danse saccadée et étrange au bal du lycée. Elle fait le tour du monde.", "tier": 2},
+{"action": "Avoir une vision", "result": "Tu touches quelqu'un et tu vois l'avenir.", "tier": 2},
+{"action": "Jouer du violoncelle", "result": "Seule, sur un toit, sous la pluie.", "tier": 3, "follow": {"action": "Regarder ta colocataire", "result": "Une louve-garou multicolore et souriante."}},
+{"action": "Être nommée", "result": "Comme le troisième jour de la semaine.", "tier": 3}
+],
+"risks": [
+{"action": "Montrer tes sentiments", "result": "Tu te sens vulnérable. Tu détestes ça.", "good": false, "effect": "heart"},
+{"action": "Enquêter", "result": "Ton sens morbide du détail te mène au coupable.", "good": true, "effect": "insight"},
+{"action": "Écouter la psy de l'école", "result": "Tu fixes la pendule pendant toute la séance.", "good": false, "effect": "time"}
+],
+"events": [
+"Un monstre rôde dans les bois autour de Nevermore.",
+"Tu lâches des piranhas dans la piscine du lycée.",
+"Ta mère te rend visite. Vous ne vous entendez pas."
+],
+"finale": "Tu es Mercredi Addams, fille sombre et impassible de la famille Addams, élève détective à l'académie Nevermore.",
+"perception": "Tresses noires, col blanc, visage impassible et main qui marche."
+},
+"cinema_grand_public_20": {
+"opening": "Tu ouvres les yeux dans un camping-car au milieu du désert. Tu portes un tablier et un masque à gaz. Il fait très chaud.",
+"spots": [
+{"action": "Regarder ton reflet", "result": "Un homme d'une cinquantaine d'années, fatigué, chauve.", "tier": 1, "follow": {"action": "Toucher ton menton", "result": "Une barbiche bien taillée."}},
+{"action": "Regarder ta liste de courses", "result": "Des produits chimiques très précis.", "tier": 1},
+{"action": "Repenser à ton métier", "result": "Tu enseignes la chimie dans un lycée. Tu sais tout et tu es mal payé.", "tier": 1},
+{"action": "Écouter le médecin", "result": "Un cancer. Tu penses à ta famille et à leur avenir.", "tier": 2, "follow": {"action": "Regarder ton associé", "result": "Un ancien élève en sweat à capuche qui dit « yo »."}},
+{"action": "Observer tes cristaux", "result": "Bleus, d'une pureté jamais vue.", "tier": 2},
+{"action": "Regarder la ville", "result": "Albuquerque, au Nouveau-Mexique.", "tier": 2},
+{"action": "Mettre un chapeau", "result": "Un chapeau noir et des lunettes de soleil. Tu changes de nom.", "tier": 3, "follow": {"action": "Dire ton vrai prénom", "result": "Ton pseudonyme est celui d'un physicien allemand."}},
+{"action": "Dire à ta femme qui tu es", "result": "Tu n'es pas en danger. Le danger, c'est toi.", "tier": 3}
+],
+"risks": [
+{"action": "Mentir à ta famille", "result": "Les mensonges s'empilent. Ta femme ne te croit plus.", "good": false, "effect": "heart"},
+{"action": "Appliquer la science", "result": "La chimie résout tout.", "good": true, "effect": "insight"},
+{"action": "Chercher une mouche dans le labo", "result": "Une mouche t'obsède des heures.", "good": false, "effect": "time"}
+],
+"events": [
+"Un patron de fast-food de poulet te regarde avec un calme glacial.",
+"Ton beau-frère, de la brigade des stupéfiants, trouve un livre.",
+"Tu meurs dans un laboratoire en caressant une cuve."
+],
+"finale": "Tu es Walter White, professeur de chimie de Breaking Bad. Malade, tu fabriques de la drogue et tu deviens le redouté Heisenberg.",
+"perception": "Masque à gaz, camping-car, cristaux bleus et chapeau noir."
+},
+"cinema_grand_public_21": {
+"opening": "Tu ouvres les yeux dans une forêt la nuit. Ton vaisseau s'envole sans toi. Des lampes de poche approchent.",
+"spots": [
+{"action": "Regarder ton corps", "result": "Petit, brun, ridé, avec un très long cou.", "tier": 1, "follow": {"action": "Regarder tes doigts", "result": "Longs, fins."}},
+{"action": "Avancer dans une cabane de jardin", "result": "Un enfant te lance une balle. Tu la renvoies.", "tier": 1},
+{"action": "Manger des bonbons", "result": "Des petits bonbons colorés. Tu adores.", "tier": 1},
+{"action": "Toucher ton cœur", "result": "Il s'illumine en rouge.", "tier": 2, "follow": {"action": "Toucher une blessure", "result": "Ton doigt brille et la guérit."}},
+{"action": "Te déguiser", "result": "Un drap blanc et une perruque pour Halloween.", "tier": 2},
+{"action": "Boire de la bière", "result": "Tu titubes, et l'enfant à l'école aussi.", "tier": 2},
+{"action": "Monter sur un vélo", "result": "Il décolle devant la lune.", "tier": 3, "follow": {"action": "Construire un appareil", "result": "Avec un jouet parlant et une scie."}},
+{"action": "Parler", "result": "Tu montres le ciel et tu veux téléphoner maison.", "tier": 3}
+],
+"risks": [
+{"action": "Rester trop longtemps", "result": "Tu deviens gris, malade.", "good": false, "effect": "heart"},
+{"action": "Faire confiance à Elliott", "result": "Vous êtes liés. Il ressent ce que tu ressens.", "good": true, "effect": "insight"},
+{"action": "Regarder la télé", "result": "Tu apprends des mots, mais lentement.", "good": false, "effect": "time"}
+],
+"events": [
+"Des hommes en combinaison mettent la maison sous bâche.",
+"Une fleur fanée se redresse.",
+"Le vaisseau revient. Tu dis à Elliott que tu seras toujours là."
+],
+"finale": "Tu es E.T., l'extraterrestre de Spielberg. Oublié sur Terre, tu deviens l'ami d'Elliott et tu cherches à rentrer chez toi.",
+"perception": "Long cou, doigt lumineux et vélo devant la lune."
+},
+"cinema_grand_public_22": {
+"opening": "Tu ouvres les yeux dans un grenier de campagne. Une vieille dame tire au fusil sur toi. Tu fuis par les égouts.",
+"spots": [
+{"action": "Regarder ton corps", "result": "Petit, poilu, gris-bleu, avec une queue.", "tier": 1, "follow": {"action": "Renifler", "result": "Ton odorat est extraordinaire."}},
+{"action": "Marcher", "result": "Tu marches debout pour ne pas salir tes pattes avant.", "tier": 1},
+{"action": "Regarder ta famille", "result": "Une colonie de rats qui mangent des ordures.", "tier": 1},
+{"action": "Lire un livre", "result": "Un livre de recettes d'un grand chef : tout le monde peut cuisiner.", "tier": 2, "follow": {"action": "Regarder la ville", "result": "Paris, la tour Eiffel, et un restaurant célèbre."}},
+{"action": "Tirer des cheveux", "result": "Tu diriges un jeune commis maladroit en tirant sur ses mèches.", "tier": 2},
+{"action": "Goûter un fromage et un fruit", "result": "Les saveurs explosent en couleurs dans ta tête.", "tier": 2},
+{"action": "Servir un critique", "result": "Un critique sinistre goûte ta ratatouille et revient à son enfance.", "tier": 3, "follow": {"action": "Parler à ton frère", "result": "Émile, qui mange de tout."}},
+{"action": "Voir le fantôme du chef", "result": "Gusteau te parle dans ta tête.", "tier": 3}
+],
+"risks": [
+{"action": "Être vu en cuisine", "result": "Un rat en cuisine ! Tout le monde hurle.", "good": false, "effect": "heart"},
+{"action": "Faire confiance à ton nez", "result": "Il manque une herbe. Tu la trouves.", "good": true, "effect": "insight"},
+{"action": "Chercher dans les ordures avec ta colonie", "result": "Ton père veut que tu goûtes les poubelles.", "good": false, "effect": "time"}
+],
+"events": [
+"Le commis tombe amoureux d'une cuisinière à moto.",
+"Ton père amène toute la colonie pour cuisiner.",
+"Un petit bistrot nommé La Ratatouille ouvre."
+],
+"finale": "Tu es Rémy, le rat cuisinier de Ratatouille. Tu cuisines en secret à Paris dans le restaurant de Gusteau, avec le jeune Linguini.",
+"perception": "Rat gris-bleu, odorat fin, Paris et mèches tirées."
+},
+"cinema_grand_public_23": {
+"opening": "Tu ouvres les yeux dans un laboratoire détruit, en lambeaux de vêtements. Les murs ont des trous en forme de poings.",
+"spots": [
+{"action": "Regarder tes mains", "result": "Normales, tremblantes, de scientifique.", "tier": 1, "follow": {"action": "Remonter tes lunettes", "result": "Elles sont brisées."}},
+{"action": "Regarder ton pantalon", "result": "Violet. Le seul vêtement qui a résisté.", "tier": 1},
+{"action": "Calmer ton pouls", "result": "Il faut rester calme. Toujours.", "tier": 1},
+{"action": "Repenser à l'accident", "result": "Une bombe à rayons gamma. Tu as sauvé un jeune homme, et tu as tout pris.", "tier": 2, "follow": {"action": "Laisser monter ta colère", "result": "Ta peau devient verte. Tu doubles de taille."}},
+{"action": "Frapper le sol", "result": "Une onde de choc renverse des tanks.", "tier": 2},
+{"action": "Regarder ton surnom", "result": "L'armée te traque. Un général te voue une haine personnelle.", "tier": 2},
+{"action": "Dire ton secret", "result": "Tu es toujours en colère. C'est comme ça que tu contrôles.", "tier": 3, "follow": {"action": "Écraser un dieu", "result": "Tu le cognes contre le sol comme une poupée : un dieu chétif."}},
+{"action": "Rejoindre une équipe", "result": "Un homme en armure rouge, un soldat au bouclier.", "tier": 3}
+],
+"risks": [
+{"action": "Perdre le contrôle en ville", "result": "Tu détruis tout. Des innocents fuient.", "good": false, "effect": "heart"},
+{"action": "Écouter une voix douce", "result": "Le soleil se couche. Ta colère retombe.", "good": true, "effect": "insight"},
+{"action": "Te cacher dans un pays lointain", "result": "Tu fuis des années.", "good": false, "effect": "time"}
+],
+"events": [
+"Des vêtements déchirés jonchent la rue.",
+"Tu sautes de plusieurs kilomètres.",
+"Ta forme verte et toi finissez par fusionner, à lunettes."
+],
+"finale": "Tu es Hulk, alias Bruce Banner. Savant irradié aux rayons gamma, tu te transformes en colosse vert quand la colère monte.",
+"perception": "Peau verte, pantalon violet et colère incontrôlable."
+},
+"cinema_grand_public_24": {
+"opening": "Tu ouvres les yeux dans un pub, face à une partie de poker. Tu mises tout. Tu gagnes deux billets pour un paquebot.",
+"spots": [
+{"action": "Regarder ta tenue", "result": "Une veste élimée, des bretelles. Tu es pauvre.", "tier": 1, "follow": {"action": "Ouvrir ton carnet", "result": "Des dessins au fusain."}},
+{"action": "Courir vers le quai", "result": "Le navire part dans quelques minutes. Il est immense.", "tier": 1},
+{"action": "Monter à la proue", "result": "Tu cries que tu es le roi du monde.", "tier": 1},
+{"action": "Sauver une jeune femme", "result": "Elle veut sauter à l'arrière du bateau. Tu la convaincs de revenir.", "tier": 2, "follow": {"action": "Regarder sa famille", "result": "Riche, guindée, en première classe."}},
+{"action": "Danser en troisième classe", "result": "Musique irlandaise, bière, et elle danse avec toi.", "tier": 2},
+{"action": "Dessiner", "result": "Elle ne porte qu'un collier au diamant bleu.", "tier": 2},
+{"action": "Regarder l'eau", "result": "Un iceberg déchire la coque une nuit d'avril 1912.", "tier": 3, "follow": {"action": "Lâcher une planche", "result": "Une porte flottante qui ne peut porter qu'une seule personne."}},
+{"action": "Faire une promesse", "result": "Elle doit survivre et ne jamais abandonner.", "tier": 3}
+],
+"risks": [
+{"action": "Te laisser menotter", "result": "Ils t'accusent d'avoir volé le diamant.", "good": false, "effect": "heart"},
+{"action": "Lui apprendre à cracher", "result": "Tu lui apprends à vivre sans manières.", "good": true, "effect": "insight"},
+{"action": "Chercher une issue dans les ponts inférieurs", "result": "L'eau monte. Les grilles sont fermées.", "good": false, "effect": "time"}
+],
+"events": [
+"Un orchestre continue de jouer sur le pont.",
+"Le navire se casse en deux et se dresse vers le ciel.",
+"Une vieille dame jette un diamant à la mer."
+],
+"finale": "Tu es Jack Dawson, jeune artiste pauvre du film Titanic. Tu tombes amoureux de Rose à bord et tu meurs dans l'eau glacée après le naufrage.",
+"perception": "Proue du navire, carnet de dessins et iceberg."
+},
+"cinema_grand_public_25": {
+"opening": "Tu ouvres les yeux nu, accroupi dans une ruelle la nuit, au milieu d'éclairs bleus. Tu te redresses lentement.",
+"spots": [
+{"action": "Regarder ta vision", "result": "Tout est rouge, avec des chiffres et des analyses qui défilent.", "tier": 1, "follow": {"action": "Toucher ta peau", "result": "Elle recouvre un squelette en métal."}},
+{"action": "Demander des vêtements", "result": "Tu prends ceux d'un motard : cuir, lunettes noires.", "tier": 1},
+{"action": "Parler", "result": "Une voix grave, un fort accent autrichien.", "tier": 1},
+{"action": "Lire ta mission", "result": "Une liste de femmes portant toutes le même nom : Sarah Connor.", "tier": 2, "follow": {"action": "Regarder l'année", "result": "1984. Tu viens de 2029."}},
+{"action": "Réparer ton œil", "result": "Tu l'enlèves au scalpel. Une lumière rouge dessous.", "tier": 2},
+{"action": "Annoncer ton retour", "result": "Tu dis au policier de l'accueil que tu reviendras. Tu reviens en voiture.", "tier": 2},
+{"action": "Changer de camp", "result": "Dans le deuxième film, tu protèges un adolescent, John.", "tier": 3, "follow": {"action": "Plonger dans l'acier", "result": "Le pouce levé, tu descends dans le métal en fusion."}},
+{"action": "Dire au revoir", "result": "Un adolescent t'apprend à dire « Hasta la vista ».", "tier": 3}
+],
+"risks": [
+{"action": "Ressentir de la douleur", "result": "Tu ne connais pas la douleur. Tes systèmes signalent seulement des dégâts.", "good": false, "effect": "heart"},
+{"action": "Analyser la scène", "result": "Ton œil électronique repère la cible.", "good": true, "effect": "insight"},
+{"action": "Chercher dans l'annuaire", "result": "Il y a trop de Sarah Connor. Tu les vérifies une à une.", "good": false, "effect": "time"}
+],
+"events": [
+"Un robot de métal liquide sort d'un mur.",
+"Une usine de Skynet se déclare : le jugement dernier approche.",
+"Une main en métal sort des flammes."
+],
+"finale": "Tu es le Terminator, un cyborg T-800 envoyé du futur. D'abord tueur de Sarah Connor, tu deviens le protecteur de son fils John.",
+"perception": "Squelette de métal, vision rouge, blouson de cuir et accent autrichien."
+}
+}

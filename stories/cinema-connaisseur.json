@@ -1,0 +1,2102 @@
+{
+ "cinema_connaisseur_1": {
+  "opening": "Tu ouvres les yeux sur le parking d'un centre commercial, en pleine nuit. Une voiture en inox aux portières qui s'ouvrent vers le haut fonce vers toi.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un gilet matelassé rouge, une chemise à carreaux, des baskets.",
+    "tier": 1,
+    "follow": {
+     "action": "Toucher ton sac",
+     "result": "Une planche à roulettes coincée sous le bras."
+    }
+   },
+   {
+    "action": "Jouer de la guitare",
+    "result": "Tu branches sur un ampli géant. Le souffle te projette à travers la pièce.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder l'année sur un journal",
+    "result": "1955. Tu étais en 1985 il y a une minute.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder tes parents",
+    "result": "Ils ont ton âge. Ta mère te fait les yeux doux.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder une photo",
+     "result": "Tes frère et sœur s'effacent un à un."
+    }
+   },
+   {
+    "action": "Lire l'étiquette de ton slip",
+    "result": "Un prénom de créateur que ta mère prend pour le tien : Calvin Klein.",
+    "tier": 2
+   },
+   {
+    "action": "Te faire traiter de poule mouillée",
+    "result": "Tu ne le supportes pas. Tu fonces tête baissée, même dans les pires idées.",
+    "tier": 2
+   },
+   {
+    "action": "Attendre la foudre",
+    "result": "Elle frappe l'horloge d'une mairie à 22 h 04. Il faut atteindre 88 miles à l'heure.",
+    "tier": 3,
+    "follow": {
+     "action": "Jouer au bal",
+     "result": "Un rock endiablé qui n'existe pas encore."
+    }
+   },
+   {
+    "action": "Monter sur un hoverboard",
+    "result": "En 2015, une planche flottante, et des lacets automatiques.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Embrasser ta future mère",
+    "result": "Malaise total. Ta main devient transparente.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Écouter le savant",
+    "result": "Il a tout calculé avec des maquettes.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Attendre le bon moment pour ton père",
+    "result": "Il est trop timide. Les jours filent.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une brute nommée Biff te bouscule.",
+   "Un almanach sportif tombe en de mauvaises mains.",
+   "Ton père, devenu confiant, assomme la brute d'un seul coup."
+  ],
+  "finale": "Tu es Marty McFly, de Retour vers le futur. Adolescent de 1985, tu voyages en DeLorean avec le Doc et tu dois réunir tes parents en 1955.",
+  "perception": "Gilet rouge, planche à roulettes et voiture qui remonte le temps."
+ },
+ "cinema_connaisseur_2": {
+  "opening": "Tu ouvres les yeux dans une cellule vitrée, au fond d'un couloir de prison. Tu es debout, immobile, comme si tu attendais une visite.",
+  "spots": [
+   {
+    "action": "Regarder tes murs",
+    "result": "Des dessins à la mine de plomb, très précis, de Florence.",
+    "tier": 1,
+    "follow": {
+     "action": "Écouter le couloir",
+     "result": "Des voisins qui crient. Toi, tu ne cries jamais."
+    }
+   },
+   {
+    "action": "Sentir l'air",
+    "result": "Tu sens le parfum d'une visiteuse et le savon de sa peau.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une combinaison blanche de détenu.",
+    "tier": 1
+   },
+   {
+    "action": "Parler à une jeune agente",
+    "result": "Elle vient du FBI. Tu lui demandes ses souvenirs d'enfance contre tes conseils.",
+    "tier": 2,
+    "follow": {
+     "action": "Lui demander",
+     "result": "Les agneaux ont-ils cessé de crier ?"
+    }
+   },
+   {
+    "action": "Repenser à ton métier",
+    "result": "Psychiatre, brillant, raffiné. Tu adores la grande cuisine.",
+    "tier": 2
+   },
+   {
+    "action": "Parler d'un recenseur",
+    "result": "Tu as mangé son foie avec des fèves et un bon chianti.",
+    "tier": 2
+   },
+   {
+    "action": "Porter un masque",
+    "result": "On te transporte avec une muselière métallique.",
+    "tier": 3,
+    "follow": {
+     "action": "T'évader",
+     "result": "Tu portes le visage d'un gardien."
+    }
+   },
+   {
+    "action": "Téléphoner",
+    "result": "Tu as un vieil ami pour dîner.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Montrer de la colère",
+    "result": "Tu perds ton élégance. Ça te dégoûte.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Lire l'agente",
+    "result": "Ses chaussures, son sac, son accent te disent tout d'elle.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Dessiner encore",
+    "result": "Tu prends ton temps. Tu as tout le temps.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un tueur en série surnommé Buffalo Bill enlève des femmes.",
+   "Ton geôlier se retrouve suspendu dans la cage.",
+   "Clarice Starling reçoit une lettre de toi."
+  ],
+  "finale": "Tu es Hannibal Lecter, psychiatre cannibale du Silence des agneaux. Enfermé, tu aides l'agente Clarice Starling à traquer un tueur.",
+  "perception": "Cellule vitrée, muselière, chianti et politesse glaçante."
+ },
+ "cinema_connaisseur_3": {
+  "opening": "Tu ouvres les yeux dans une capsule de sommeil. Le couvercle se relève. Un vaisseau commercial t'a réveillée avant la Terre.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un débardeur et une culotte. Le froid du vaisseau te mord.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton chat",
+     "result": "Un chat roux nommé Jones."
+    }
+   },
+   {
+    "action": "Écouter l'ordinateur",
+    "result": "Un signal venu d'une planète inconnue. Il faut aller voir.",
+    "tier": 1
+   },
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Bouclés, châtains, puis rasés plus tard.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder un collègue blessé",
+    "result": "Une créature est collée à son visage.",
+    "tier": 2,
+    "follow": {
+     "action": "Dîner avec l'équipage",
+     "result": "Quelque chose sort de sa poitrine."
+    }
+   },
+   {
+    "action": "Regarder l'officier scientifique",
+    "result": "Il a du lait blanc à la place du sang. C'est un androïde.",
+    "tier": 2
+   },
+   {
+    "action": "Lire le règlement",
+    "result": "L'équipage est sacrifiable.",
+    "tier": 2
+   },
+   {
+    "action": "Piloter un exosquelette",
+    "result": "Tu affrontes la reine de la créature en criant de la lâcher.",
+    "tier": 3,
+    "follow": {
+     "action": "Protéger une petite fille",
+     "result": "Newt, survivante d'une colonie."
+    }
+   },
+   {
+    "action": "Chasser la créature",
+    "result": "Un lance-flammes, et un sas que tu ouvres sur le vide.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Ouvrir le sas à ton collègue contaminé",
+    "result": "Ils te désobéissent. Tu as raison, mais seule.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Suivre le détecteur de mouvements",
+    "result": "Il bipe de plus en plus vite.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Chercher le chat",
+    "result": "Tu perds de précieuses minutes avant l'autodestruction.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une sirène et un compte à rebours d'autodestruction.",
+   "Des soldats coloniaux trop sûrs d'eux.",
+   "Dans l'espace, personne ne t'entend crier."
+  ],
+  "finale": "Tu es Ellen Ripley, officier du Nostromo dans Alien. Seule survivante face à la créature, tu deviens l'héroïne de toute la saga.",
+  "perception": "Capsule de sommeil, chat roux, lance-flammes et créature acide."
+ },
+ "cinema_connaisseur_4": {
+  "opening": "Tu ouvres les yeux dans un bureau aux volets fermés, un jour de mariage. Dehors, la fête bat son plein. Dedans, on te demande des faveurs.",
+  "spots": [
+   {
+    "action": "Caresser ce qui est sur tes genoux",
+    "result": "Un chat gris.",
+    "tier": 1,
+    "follow": {
+     "action": "Parler",
+     "result": "Une voix rauque, basse, que tout le monde écoute."
+    }
+   },
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un smoking, une rose rouge à la boutonnière.",
+    "tier": 1
+   },
+   {
+    "action": "Recevoir un homme",
+    "result": "Il te baise la main et t'appelle « Parrain ».",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ta famille",
+    "result": "Trois fils : un colérique, un faible, un héros de guerre.",
+    "tier": 2,
+    "follow": {
+     "action": "Repenser à ton enfance",
+     "result": "Un petit garçon arrive seul à Ellis Island, venu de Sicile."
+    }
+   },
+   {
+    "action": "Faire une offre",
+    "result": "Une offre qu'on ne peut pas refuser.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder un lit",
+    "result": "Une tête de cheval dans les draps d'un producteur.",
+    "tier": 2
+   },
+   {
+    "action": "Jouer avec ton petit-fils",
+    "result": "Dans un jardin de tomates, tu mets une écorce d'orange en guise de dents.",
+    "tier": 3,
+    "follow": {
+     "action": "Repenser à ton village",
+     "result": "Un village de Sicile dont tu portes le nom depuis ton arrivée en Amérique."
+    }
+   },
+   {
+    "action": "Refuser la drogue",
+    "result": "Tu refuses d'investir dans les stupéfiants. On te tire dessus.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Montrer de la faiblesse",
+    "result": "Un ennemi en profite.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Garder tes amis près et tes ennemis plus près",
+    "result": "Tu sens venir la trahison.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Négocier avec les autres familles",
+    "result": "Une réunion interminable.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Tu fais semblant d'être endormi à l'hôpital.",
+   "Ton fils aîné est tué à un péage.",
+   "Ton plus jeune fils prend ta place."
+  ],
+  "finale": "Tu es Vito Corleone, le Parrain. Venu de Sicile, tu bâtis un empire mafieux à New York et tu protèges ta famille par la peur et la loyauté.",
+  "perception": "Chat gris, rose à la boutonnière et offre qu'on ne refuse pas."
+ },
+ "cinema_connaisseur_5": {
+  "opening": "Tu ouvres les yeux dans un café de Montmartre. Tu es serveuse. Tu plonges la main dans un sac de grains secs. Tu adores ça.",
+  "spots": [
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Une coupe au carré, brune, avec une frange courte.",
+    "tier": 1,
+    "follow": {
+     "action": "Briser une croûte",
+     "result": "La croûte d'une crème brûlée, à la cuillère."
+    }
+   },
+   {
+    "action": "Jeter un galet",
+    "result": "Tu fais des ricochets sur le canal Saint-Martin.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder Paris",
+    "result": "Des couleurs vertes et rouges, une musique d'accordéon.",
+    "tier": 1
+   },
+   {
+    "action": "Trouver une boîte cachée",
+    "result": "Derrière une plinthe, des jouets d'un enfant d'autrefois.",
+    "tier": 2,
+    "follow": {
+     "action": "La rendre",
+     "result": "Le vieil homme pleure. Tu décides d'aider les autres."
+    }
+   },
+   {
+    "action": "Ramasser un album",
+    "result": "Des photomatons déchirés, recollés par un inconnu.",
+    "tier": 2
+   },
+   {
+    "action": "Voyager avec un nain de jardin",
+    "result": "Il envoie des photos depuis le monde entier.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton voisin",
+    "result": "Un vieux peintre aux os fragiles qui refait chaque année le même tableau de Renoir.",
+    "tier": 3,
+    "follow": {
+     "action": "Te cacher",
+     "result": "Tu donnes rendez-vous à un garçon, puis tu n'oses pas."
+    }
+   },
+   {
+    "action": "Regarder la télé",
+    "result": "Les funérailles d'une princesse, un soir d'août 1997.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Rester spectatrice de ta propre vie",
+    "result": "Le garçon repart. Tu fonds en eau.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Suivre les flèches bleues",
+    "result": "Ton jeu de piste mène où tu voulais.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Rêvasser au cinéma",
+    "result": "Tu te retournes pour regarder les visages des spectateurs plutôt que le film.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "L'épicier méchant trouve ses pantoufles trop petites.",
+   "Une lettre tombée d'il y a quarante ans.",
+   "Tu pars à mobylette, enlacée."
+  ],
+  "finale": "Tu es Amélie Poulain, serveuse à Montmartre dans Le Fabuleux Destin d'Amélie Poulain. Tu fais le bonheur des autres en secret avant d'oser le tien.",
+  "perception": "Carré brun, crème brûlée, ricochets et nain de jardin voyageur."
+ },
+ "cinema_connaisseur_6": {
+  "opening": "Tu ouvres les yeux dans un bureau d'immigration à Miami. Un agent te pose des questions. Tu réponds avec un fort accent cubain.",
+  "spots": [
+   {
+    "action": "Toucher ton visage",
+    "result": "Une cicatrice sur la joue.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton bras",
+     "result": "Un tatouage de prisonnier."
+    }
+   },
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une chemise à fleurs, puis des costumes blancs.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton ami",
+    "result": "Manny, ton complice depuis Cuba.",
+    "tier": 1
+   },
+   {
+    "action": "Travailler dans un stand",
+    "result": "Tu fais frire des hamburgers. Tu veux le monde.",
+    "tier": 2,
+    "follow": {
+     "action": "Lire un dirigeable",
+     "result": "Le monde est à toi, dit-il."
+    }
+   },
+   {
+    "action": "Regarder ta sœur",
+    "result": "Tu la protèges trop, jusqu'à la folie.",
+    "tier": 2
+   },
+   {
+    "action": "Monter les échelons",
+    "result": "Tu deviens le roi de la cocaïne en Floride.",
+    "tier": 2
+   },
+   {
+    "action": "Brandir une arme",
+    "result": "Un lance-grenades. Tu cries de dire bonjour à ton petit ami.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton bureau",
+     "result": "Une montagne de poudre blanche."
+    }
+   },
+   {
+    "action": "Regarder ta femme",
+    "result": "Elvira, blonde et lasse.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Te servir de ta marchandise",
+    "result": "Ta paranoïa te ronge.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Faire confiance à ta parole",
+    "result": "Tu ne trahis jamais ta parole. On le respecte.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Compter tes billets",
+    "result": "Il y en a tellement qu'il faut des machines.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une tronçonneuse dans une salle de bain.",
+   "Tu refuses de tuer des enfants.",
+   "Ton manoir est assiégé."
+  ],
+  "finale": "Tu es Tony Montana, réfugié cubain de Scarface. Tu deviens baron de la drogue à Miami avant de sombrer dans la paranoïa.",
+  "perception": "Cicatrice, accent cubain, chemise à fleurs et dirigeable « le monde est à toi »."
+ },
+ "cinema_connaisseur_7": {
+  "opening": "Tu ouvres les yeux au rayon frais d'un supermarché, en peignoir. Tu signes un chèque de 69 cents pour une brique de crème.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Un peignoir, des sandales, un short.",
+    "tier": 1,
+    "follow": {
+     "action": "Toucher tes cheveux",
+     "result": "Longs, gras, et une barbe."
+    }
+   },
+   {
+    "action": "Boire un verre",
+    "result": "Un cocktail blanc à la vodka et à la crème.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter ta radio",
+    "result": "Le bruit des quilles qui tombent.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton tapis",
+    "result": "Des types ont uriné dessus. Il donnait de l'unité à la pièce.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ton nom",
+     "result": "Un millionnaire porte le même nom que toi."
+    }
+   },
+   {
+    "action": "Jouer au bowling",
+    "result": "Avec un vétéran du Vietnam colérique et un ami qui ne finit jamais ses phrases.",
+    "tier": 2
+   },
+   {
+    "action": "Rêver",
+    "result": "Un rêve psychédélique de bowling et de danseuses.",
+    "tier": 2
+   },
+   {
+    "action": "Te présenter",
+    "result": "Tu refuses ton vrai prénom. Tu préfères un surnom décontracté, en anglais.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton adversaire",
+     "result": "Jesus, en résille violette."
+    }
+   },
+   {
+    "action": "Répéter une phrase",
+    "result": "Tu répètes que tu tiens le coup, quoi qu'il arrive.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Te laisser stresser",
+    "result": "Le stress, ce n'est pas toi.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Rester zen",
+    "result": "Ton calme désarme tout le monde.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Écouter ton ami parler du Vietnam",
+    "result": "Encore, et encore.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une rançon dans une mallette de sous-vêtements.",
+   "Des nihilistes allemands veulent ton argent.",
+   "Les cendres d'un ami s'envolent dans ton visage."
+  ],
+  "finale": "Tu es le Duc, Jeffrey Lebowski, dans The Big Lebowski. Fainéant au peignoir, tu es pris dans une affaire d'enlèvement à cause de ton nom.",
+  "perception": "Peignoir, cocktail à la crème, bowling et tapis souillé."
+ },
+ "cinema_connaisseur_8": {
+  "opening": "Tu ouvres les yeux au milieu d'un bûcher immense, dans une plaine d'herbe sèche. Les flammes te lèchent la peau, mais tu n'as pas mal.",
+  "spots": [
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Ils sont longs, presque blancs, tressés à la manière des cavaliers des plaines.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder tes vêtements",
+     "result": "Il n'en reste rien. Le feu a tout pris, sauf toi."
+    }
+   },
+   {
+    "action": "Écouter autour de toi",
+    "result": "Des cris aigus, petits, qui ressemblent à ceux d'oiseaux de proie.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder les gens au loin",
+    "result": "Des guerriers à cheval tombent à genoux en te voyant sortir des cendres.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder sur tes épaules",
+    "result": "Trois petites créatures écailleuses, ailées, sorties d'œufs de pierre.",
+    "tier": 2,
+    "follow": {
+     "action": "Repenser à ton frère",
+     "result": "Il te vendait comme une monnaie d'échange pour obtenir une couronne. Il a reçu une couronne d'or fondu."
+    }
+   },
+   {
+    "action": "Marcher vers une cité d'esclaves",
+    "result": "Tu achètes une armée de soldats muets, puis tu leur ordonnes d'être libres.",
+    "tier": 2
+   },
+   {
+    "action": "Écouter tes titres",
+    "result": "On t'en donne une liste interminable : née de la tempête, briseuse de chaînes, imbrûlable.",
+    "tier": 2
+   },
+   {
+    "action": "Prononcer un mot en haut valyrien",
+    "result": "Un ordre très court. Une gerbe de feu jaillit de la gueule de ta créature.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder le blason de ta famille",
+     "result": "Un dragon rouge à trois têtes sur fond noir."
+    }
+   },
+   {
+    "action": "Traverser la mer vers l'ouest",
+    "result": "Tu veux reprendre le trône forgé avec les épées des vaincus, perdu par ton père, le roi fou.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Laisser ta colère décider",
+    "result": "Les cloches de la ville sonnent la reddition, mais tu ne t'arrêtes pas. Quelque chose se brise en toi.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Écouter ton conseiller de petite taille",
+    "result": "Il te rappelle qu'on ne règne pas sur des cendres. Tu comprends mieux le jeu.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Rester gouverner une cité lointaine",
+    "result": "Tu règles des querelles de bergers pendant des saisons entières.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "L'une de tes créatures est abattue par une lance de glace.",
+   "Un neveu que tu ne connaissais pas a plus de droits que toi sur le trône.",
+   "Une grande capitale s'écroule sous le feu, briques après briques."
+  ],
+  "finale": "Tu es Daenerys Targaryen, de Game of Thrones. Mère des dragons, libératrice des esclaves, tu veux reprendre le Trône de fer de ta famille.",
+  "perception": "Cheveux platine, bûcher, trois dragons et chaînes brisées."
+ },
+ "cinema_connaisseur_9": {
+  "opening": "Tu ouvres les yeux dans une taverne bruyante, une coupe de vin à la main. Les grands gaillards autour de toi baissent les yeux pour te parler.",
+  "spots": [
+   {
+    "action": "Regarder ton corps",
+    "result": "Tes jambes touchent à peine le sol depuis le banc. Tu es très petit.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton livre",
+     "result": "Un gros traité. Un esprit a besoin de livres comme une épée d'une pierre à aiguiser, dis-tu."
+    }
+   },
+   {
+    "action": "Goûter ta coupe",
+    "result": "Un vin rouge, épais. Tu sais boire, et tu sais des choses.",
+    "tier": 1
+   },
+   {
+    "action": "Penser à ton père",
+    "result": "Il te méprise. Ta mère est morte en te mettant au monde.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder tes bagues",
+    "result": "Un lion d'or sur fond rouge. Ta famille est la plus riche du royaume.",
+    "tier": 2,
+    "follow": {
+     "action": "Penser à ta sœur",
+     "result": "Une reine blonde, qui te hait depuis ta naissance."
+    }
+   },
+   {
+    "action": "Défendre la capitale",
+    "result": "Tu fais exploser un feu vert sur la baie et tu sauves la ville. On t'oublie aussitôt.",
+    "tier": 2
+   },
+   {
+    "action": "Comparaître devant un tribunal",
+    "result": "On t'accuse d'avoir empoisonné un roi enfant. Tu réclames un procès par combat.",
+    "tier": 2
+   },
+   {
+    "action": "Entrer dans les latrines",
+    "result": "Ton père y est assis. Tu tiens une arbalète.",
+    "tier": 3,
+    "follow": {
+     "action": "Toucher ton visage",
+     "result": "Une cicatrice te barre le nez depuis la bataille."
+    }
+   },
+   {
+    "action": "Prendre une nouvelle fonction",
+    "result": "Main de la Reine, au service d'une souveraine aux dragons.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Faire confiance à celle que tu aimes",
+    "result": "Elle témoigne contre toi au procès.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Parler au lieu de te battre",
+    "result": "Ta langue te sauve une fois de plus.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Négocier avec un geôlier",
+    "result": "Tu es enfermé dans une cellule ouverte sur le vide. Les heures sont longues.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un roi cruel s'étouffe à son propre mariage.",
+   "Ta famille dit toujours qu'elle paie ses dettes.",
+   "Tu proposes un roi que personne n'attendait."
+  ],
+  "finale": "Tu es Tyrion Lannister, de Game of Thrones. Petit par la taille, grand par l'esprit, tu survis par ta ruse dans une famille qui te méprise.",
+  "perception": "Petite taille, vin, livres et lion d'or."
+ },
+ "cinema_connaisseur_10": {
+  "opening": "Tu ouvres les yeux dans une forêt la nuit, pieds nus, en blouse d'hôpital. Il pleut. Tu as très faim.",
+  "spots": [
+   {
+    "action": "Toucher ta tête",
+    "result": "Ton crâne est rasé de près.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton poignet",
+     "result": "Un numéro tatoué, à l'encre noire."
+    }
+   },
+   {
+    "action": "Entrer dans un restaurant",
+    "result": "Tu dévores des frites en cuisine, en silence.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder qui te trouve",
+    "result": "Trois garçons à vélo, avec des talkies-walkies.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder fixement une porte",
+    "result": "Elle claque toute seule. Un filet de sang coule de ton nez.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder où tu es",
+     "result": "Une petite ville de l'Indiana, dans les années 1980."
+    }
+   },
+   {
+    "action": "Repenser au laboratoire",
+    "result": "Un homme aux cheveux blancs que tu devais appeler papa. Des expériences, une cuve.",
+    "tier": 2
+   },
+   {
+    "action": "Ouvrir une brèche",
+    "result": "Un monde à l'envers, froid, gris, où flottent des particules.",
+    "tier": 2
+   },
+   {
+    "action": "Manger ton plat préféré",
+    "result": "Des gaufres surgelées, que tu caches dans ta poche.",
+    "tier": 3,
+    "follow": {
+     "action": "Te déguiser",
+     "result": "Une perruque blonde et une robe rose. Tu te trouves jolie."
+    }
+   },
+   {
+    "action": "Affronter une créature",
+    "result": "Un monstre dont la tête s'ouvre comme une fleur.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Pousser tes pouvoirs trop loin",
+    "result": "Tu t'effondres, le visage en sang.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Plonger dans un bain d'eau salée",
+    "result": "Dans le noir, tu retrouves la trace de celui qui a disparu.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Rester cachée dans une cabane",
+    "result": "Le shérif te protège, mais t'interdit de sortir.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Des guirlandes de Noël clignotent pour un garçon disparu.",
+   "Un ami te dit que les amis ne mentent pas.",
+   "Une horloge ancienne sonne dans une maison abandonnée."
+  ],
+  "finale": "Tu es Onze (Eleven), de Stranger Things. Enfant aux pouvoirs psychiques, tu t'échappes d'un laboratoire et tu aides tes amis contre le monde à l'envers.",
+  "perception": "Crâne rasé, nez qui saigne, gaufres et numéro au poignet."
+ },
+ "cinema_connaisseur_11": {
+  "opening": "Tu ouvres les yeux à cheval dans une rue noire de fumée. Des usines crachent du feu. Les gens s'écartent sur ton passage.",
+  "spots": [
+   {
+    "action": "Toucher ta casquette",
+    "result": "Une casquette plate. Des lames de rasoir sont cousues dans la visière.",
+    "tier": 1,
+    "follow": {
+     "action": "Toucher ta nuque",
+     "result": "Rasée de près sur les côtés."
+    }
+   },
+   {
+    "action": "Fouiller ta poche",
+    "result": "Un étui à cigarettes. Tu fumes sans arrêt.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter les passants",
+    "result": "Un accent ouvrier anglais, des Midlands.",
+    "tier": 1
+   },
+   {
+    "action": "Repenser à la guerre",
+    "result": "Tu creusais des tunnels sous les lignes allemandes en France. Tu en rêves encore.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder tes frères",
+     "result": "Un aîné colérique à moustache, un cadet qui veut faire ses preuves."
+    }
+   },
+   {
+    "action": "Entrer dans ton pub",
+    "result": "Le Garrison. Tout le monde te salue.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton commerce",
+    "result": "Des paris illégaux sur les courses de chevaux.",
+    "tier": 2
+   },
+   {
+    "action": "Signer un ordre",
+    "result": "Tu l'envoies au nom de ton gang, qui doit son nom aux lames dans les casquettes.",
+    "tier": 3,
+    "follow": {
+     "action": "Écouter ta tante",
+     "result": "Elle a tenu la famille pendant la guerre."
+    }
+   },
+   {
+    "action": "Monter à Londres",
+    "result": "Tu deviens député, sans renoncer à rien.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Faire confiance à un inspecteur venu de Belfast",
+    "result": "Il est là pour te faire tomber.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Penser trois coups d'avance",
+    "result": "Ton plan se déroule pendant que les autres réagissent.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Boire seul la nuit",
+    "result": "Tu ne dors pas. Les tunnels reviennent.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un gangster londonien te sourit en mangeant.",
+   "Des caisses d'armes volées arrivent dans ton entrepôt.",
+   "Un chant de deuil gitan s'élève au bord d'un canal."
+  ],
+  "finale": "Tu es Thomas Shelby, chef des Peaky Blinders à Birmingham. Ancien soldat de 14-18, tu bâtis un empire criminel puis politique.",
+  "perception": "Casquette à lames, cigarette, fumée d'usine et paris clandestins."
+ },
+ "cinema_connaisseur_12": {
+  "opening": "Tu ouvres les yeux dans une boîte en carton, sur le lit d'un enfant. Tu te redresses et tu annonces ta mission à voix haute.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une combinaison blanche, verte et violette, pleine de boutons.",
+    "tier": 1,
+    "follow": {
+     "action": "Appuyer sur ton poignet",
+     "result": "Un petit voyant rouge s'allume en bipant."
+    }
+   },
+   {
+    "action": "Appuyer sur ta poitrine",
+    "result": "Deux ailes se déplient dans ton dos.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton casque",
+    "result": "Une bulle transparente qui se rabat.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder les autres jouets",
+    "result": "Un cow-boy te regarde avec une jalousie évidente.",
+    "tier": 2,
+    "follow": {
+     "action": "Énoncer ta mission",
+     "result": "Protéger la galaxie d'un empereur maléfique."
+    }
+   },
+   {
+    "action": "Voler",
+    "result": "Tu rebondis sur une balle, une voiture, un mobile. Tu appelles ça tomber avec style.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder une pub à la télé",
+    "result": "Toi, en vente au magasin. Tu n'es qu'un jouet.",
+    "tier": 2
+   },
+   {
+    "action": "Lancer ton cri",
+    "result": "Vers l'infini, et au-delà.",
+    "tier": 3,
+    "follow": {
+     "action": "Changer de mode",
+     "result": "Bloqué en version espagnole, tu danses le flamenco."
+    }
+   },
+   {
+    "action": "Regarder sous ton pied",
+    "result": "Le même prénom d'enfant que sous la botte du cow-boy.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Sauter d'une rambarde",
+    "result": "Tu t'écrases. Ton bras se détache.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Accepter ce que tu es",
+    "result": "Un jouet aimé vaut mieux qu'un héros imaginaire.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Prendre le thé avec des poupées",
+    "result": "Une fillette t'a coiffé d'un chapeau. Tu restes là un moment.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Des petits extraterrestres à trois yeux te prennent pour un dieu.",
+   "Un voisin attache une fusée sur ton dos.",
+   "Tu fonces vers un camion de déménagement, le cow-boy dans les bras."
+  ],
+  "finale": "Tu es Buzz l'Éclair, le ranger de l'espace de Toy Story. Tu te crois un vrai héros avant d'accepter d'être un jouet, ami de Woody.",
+  "perception": "Combinaison blanche et verte, ailes dépliables et laser au poignet."
+ },
+ "cinema_connaisseur_13": {
+  "opening": "Tu ouvres les yeux dans une ville morte et poussiéreuse. Des tours énormes s'élèvent partout. Elles sont faites de cubes de déchets.",
+  "spots": [
+   {
+    "action": "Regarder ton corps",
+    "result": "Une boîte de métal rouillée sur deux chenilles.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder tes yeux",
+     "result": "Deux lentilles comme des jumelles, qui se plissent quand tu es triste."
+    }
+   },
+   {
+    "action": "Ouvrir ton ventre",
+    "result": "Tu avales des ordures et tu les ressors en cube compact.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton compagnon",
+    "result": "Un petit cafard qui te suit partout.",
+    "tier": 1
+   },
+   {
+    "action": "Rentrer chez toi",
+    "result": "Un conteneur plein de trésors : un briquet, un Rubik's cube, un soutien-gorge.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ta cassette",
+     "result": "Une vieille comédie musicale. Deux personnes se tiennent la main."
+    }
+   },
+   {
+    "action": "Trouver une pousse",
+    "result": "Une petite plante verte, vivante, dans une vieille chaussure.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder un vaisseau se poser",
+    "result": "Une sonde blanche, lisse, qui tire sur tout ce qui bouge.",
+    "tier": 2
+   },
+   {
+    "action": "Danser dans l'espace",
+    "result": "Tu voles autour d'un vaisseau grâce à un extincteur.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder les humains",
+     "result": "Ils sont devenus énormes, allongés sur des fauteuils flottants, les yeux sur un écran."
+    }
+   },
+   {
+    "action": "Lire ton nom",
+    "result": "Il est écrit sur ton flanc, en sigle.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Être réparé",
+    "result": "Après la réparation, tu ne te souviens plus de rien.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Tendre la main",
+    "result": "Elle la prend. Le courant passe, littéralement.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Trier ta collection",
+    "result": "Tu ranges une cuillère et une fourchette. Une nuit entière.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une tempête de sable balaie la ville.",
+   "Un capitaine se lève pour la première fois de sa vie.",
+   "Les humains redescendent cultiver la Terre."
+  ],
+  "finale": "Tu es WALL-E, le petit robot de Pixar. Seul sur une Terre abandonnée, tu tombes amoureux d'EVE et tu ramènes l'humanité chez elle.",
+  "perception": "Petit robot à chenilles, yeux en jumelles, cafard et pousse verte."
+ },
+ "cinema_connaisseur_14": {
+  "opening": "Tu ouvres les yeux dans une forêt glacée du Nord. Tu prends une poignée de terre et tu la frottes entre tes mains. Une armée attend ton signal.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une cuirasse de cuir et de métal, une cape doublée de fourrure.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton chien",
+     "result": "Un grand chien-loup reste près de toi."
+    }
+   },
+   {
+    "action": "Écouter tes soldats",
+    "result": "Ils scandent ton nom. Ils t'aiment.",
+    "tier": 1
+   },
+   {
+    "action": "Penser à ta maison",
+    "result": "Une ferme en Espagne, une femme et un fils qui t'attendent.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder le vieil empereur",
+    "result": "Il veut te confier Rome. Son fils, lui, n'est pas d'accord.",
+    "tier": 2,
+    "follow": {
+     "action": "Rentrer chez toi",
+     "result": "La ferme brûle. Ta famille n'est plus."
+    }
+   },
+   {
+    "action": "Te réveiller enchaîné",
+    "result": "Vendu comme esclave, dans une arène de province.",
+    "tier": 2
+   },
+   {
+    "action": "Combattre",
+    "result": "Tu tues en quelques secondes, puis tu jettes ton épée et tu demandes au public s'il s'amuse.",
+    "tier": 2
+   },
+   {
+    "action": "Retirer ton casque",
+    "result": "Devant le nouvel empereur, dans l'arène de Rome, tu dis ton nom et ta vengeance.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder la foule",
+     "result": "Le plus grand amphithéâtre du monde."
+    }
+   },
+   {
+    "action": "Caresser des épis",
+    "result": "Un champ de blé doré. Ta famille t'attend au bout.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Refuser de servir le nouvel empereur",
+    "result": "On t'emmène pour être exécuté.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Apprendre aux autres à se battre ensemble",
+    "result": "En formation, vous résistez aux chars.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Rentrer à cheval",
+    "result": "Le voyage jusqu'en Espagne dure des jours.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Des tigres surgissent de trappes dans le sable.",
+   "Un pouce se tourne vers le bas.",
+   "Tu meurs, et le public se tait."
+  ],
+  "finale": "Tu es Maximus, général de Gladiator. Trahi par Commode, tu deviens esclave puis gladiateur et tu te venges au Colisée.",
+  "perception": "Terre entre les mains, arène, champ de blé."
+ },
+ "cinema_connaisseur_15": {
+  "opening": "Tu ouvres les yeux sur le siège passager d'une voiture, à Los Angeles. Ton collègue te raconte qu'en France, les hamburgers ont un autre nom.",
+  "spots": [
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Une coupe afro, des favoris épais.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta tenue",
+     "result": "Un costume noir, une chemise blanche, une cravate fine."
+    }
+   },
+   {
+    "action": "Peser ta veste",
+    "result": "Un gros pistolet dans le holster.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter ta voix",
+    "result": "Grave, autoritaire. Quand tu parles, les autres écoutent.",
+    "tier": 1
+   },
+   {
+    "action": "Entrer dans un appartement",
+    "result": "Trois jeunes hommes mangent leur petit-déjeuner. Tu goûtes leur hamburger.",
+    "tier": 2,
+    "follow": {
+     "action": "Réciter un texte",
+     "result": "Un long passage de la Bible, avant de tirer."
+    }
+   },
+   {
+    "action": "Ouvrir une mallette",
+    "result": "Une lumière dorée en sort. On ne saura jamais ce qu'il y a dedans.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton patron",
+    "result": "Un caïd qui porte un pansement sur la nuque. Tu travailles pour lui avec ton collègue Vincent.",
+    "tier": 2
+   },
+   {
+    "action": "Rester debout sous les balles",
+    "result": "Un homme vide son chargeur sur toi. Aucune balle ne te touche.",
+    "tier": 3
+   },
+   {
+    "action": "Prendre une décision au café",
+    "result": "Après ce miracle, tu vas quitter ce métier et errer sur la terre.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton portefeuille",
+     "result": "Une inscription grossière est brodée dessus."
+    }
+   }
+  ],
+  "risks": [
+   {
+    "action": "Perdre ton sang-froid",
+    "result": "Tu cries et tu menaces. Ça complique tout.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Rester calme face à un braqueur",
+    "result": "Tu le désarmes par la parole.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Nettoyer une voiture tachée",
+    "result": "Un spécialiste en smoking te donne des ordres. Ça prend du temps.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Ton collègue tire par accident dans la voiture.",
+   "Un couple braque le café où tu déjeunes.",
+   "Une femme danse le twist avec ton collègue."
+  ],
+  "finale": "Tu es Jules Winnfield, tueur de Pulp Fiction. Tu récites Ézéchiel avant de tirer, puis tu décides de changer de vie après un miracle.",
+  "perception": "Afro, costume noir, Bible et mallette dorée."
+ },
+ "cinema_connaisseur_16": {
+  "opening": "Tu ouvres les yeux dans la cellule d'un hôpital psychiatrique. Tu fais des tractions sur le pied de ton lit retourné.",
+  "spots": [
+   {
+    "action": "Regarder tes bras",
+    "result": "Fins, durs, entraînés comme ceux d'un soldat.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta tenue",
+     "result": "Un débardeur, un pantalon militaire. Des lunettes noires à portée de main."
+    }
+   },
+   {
+    "action": "Parler au médecin",
+    "result": "Tu lui répètes que le monde va brûler. Il prend des notes.",
+    "tier": 1
+   },
+   {
+    "action": "Penser à ton fils",
+    "result": "Un adolescent rebelle, placé chez une famille d'accueil.",
+    "tier": 1
+   },
+   {
+    "action": "Repenser à ta vie d'avant",
+    "result": "Serveuse, en 1984. Un homme t'a cherchée dans l'annuaire.",
+    "tier": 2,
+    "follow": {
+     "action": "Repenser à celui qui t'a sauvée",
+     "result": "Un soldat venu du futur. Il est le père de ton fils."
+    }
+   },
+   {
+    "action": "Faire un cauchemar",
+    "result": "Un parc d'enfants, un éclair blanc, et tout brûle.",
+    "tier": 2
+   },
+   {
+    "action": "Planter un couteau dans une table",
+    "result": "Tu graves trois mots : pas de destin.",
+    "tier": 2
+   },
+   {
+    "action": "Écraser une machine",
+    "result": "Une presse hydraulique, sur un squelette de métal aux yeux rouges.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder qui vient te chercher",
+     "result": "Un cyborg identique à celui qui voulait te tuer. Il est là pour vous protéger."
+    }
+   },
+   {
+    "action": "Attaquer un ingénieur",
+    "result": "Il crée la puce qui donnera naissance à Skynet.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Être trop dure avec ton fils",
+    "result": "Il te dit que tu n'as jamais été une mère.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Croire que l'avenir n'est pas écrit",
+    "result": "Tu choisis d'épargner un homme. Tout change.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Attendre dans le désert",
+    "result": "Tu caches des armes et tu attends. Les mois passent.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un policier de métal liquide traverse les barreaux.",
+   "Tu t'enfuis en courant dans un couloir d'hôpital.",
+   "La machine descend dans l'acier en fusion, pouce levé."
+  ],
+  "finale": "Tu es Sarah Connor, de Terminator. Serveuse chassée par une machine du futur, tu deviens une guerrière pour protéger ton fils John.",
+  "perception": "Tractions, débardeur, lunettes noires et « pas de destin »."
+ },
+ "cinema_connaisseur_17": {
+  "opening": "Tu ouvres les yeux dans une machine de laboratoire. Ton corps a été recréé à partir d'une main retrouvée. Tu es nue, toute neuve.",
+  "spots": [
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Orange vif, coupés au carré.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta tenue",
+     "result": "Des bandes blanches entrecroisées sur ton corps."
+    }
+   },
+   {
+    "action": "Parler aux savants",
+    "result": "Ils ne comprennent pas ta langue. Elle est très ancienne.",
+    "tier": 1
+   },
+   {
+    "action": "Sauter d'une corniche",
+    "result": "Tu tombes à travers le toit d'un taxi volant.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder le chauffeur",
+    "result": "Un ancien militaire blond, en débardeur orange.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder la ville",
+     "result": "Des immeubles sans fin, des voitures qui volent en couches."
+    }
+   },
+   {
+    "action": "Répéter un mot appris",
+    "result": "Multipass. Tu le répètes en souriant.",
+    "tier": 2
+   },
+   {
+    "action": "Apprendre l'humanité",
+    "result": "Sur un écran, tu fais défiler l'histoire des humains, et la guerre te fait pleurer.",
+    "tier": 2
+   },
+   {
+    "action": "Écouter une diva",
+    "result": "Une chanteuse bleue à longues antennes chante un air d'opéra dans un vaisseau de croisière.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder les pierres",
+     "result": "Quatre pierres pour la terre, l'eau, l'air et le feu."
+    }
+   },
+   {
+    "action": "Être le cœur de l'arme",
+    "result": "Tu es le cinquième élément, celui qui donne vie aux quatre autres.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Être blessée par des mercenaires",
+    "result": "Tu perds tes forces.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Choisir l'amour",
+    "result": "Un baiser, et la lumière jaillit.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Lire toutes les archives",
+    "result": "De A à Z, toute l'histoire humaine. C'est long.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un animateur radio surexcité hurle dans un micro.",
+   "Un industriel à mèche blanche vend des armes.",
+   "Une boule de feu noire fonce vers la Terre."
+  ],
+  "finale": "Tu es Leeloo, l'être parfait du Cinquième Élément de Luc Besson. Avec Korben Dallas, tu sauves la Terre grâce aux quatre pierres et à l'amour.",
+  "perception": "Cheveux orange, bandes blanches, taxi volant et multipass."
+ },
+ "cinema_connaisseur_18": {
+  "opening": "Tu ouvres les yeux dans un garage encombré. Des dizaines d'horloges sonnent en même temps. Une machine nourrit ton chien toute seule.",
+  "spots": [
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Blancs, en pétard, comme après une décharge.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta tenue",
+     "result": "Une blouse blanche, des lunettes de protection sur le front."
+    }
+   },
+   {
+    "action": "Crier ta surprise",
+    "result": "Tu en appelles au roi des dieux grecs.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton chien",
+    "result": "Il porte le nom d'un physicien célèbre.",
+    "tier": 1
+   },
+   {
+    "action": "Repenser à une chute",
+    "result": "Tu as glissé de tes toilettes, tu t'es cogné la tête, et tu as eu la vision d'un condensateur en Y.",
+    "tier": 2,
+    "follow": {
+     "action": "Calculer l'énergie",
+     "result": "1,21 gigowatts. Seule la foudre en donne autant."
+    }
+   },
+   {
+    "action": "Regarder ta voiture",
+    "result": "En inox, aux portières en ailes de mouette.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder ton jeune ami",
+    "result": "Un adolescent en gilet rouge qui joue de la guitare.",
+    "tier": 2
+   },
+   {
+    "action": "Monter jusqu'à l'horloge",
+    "result": "Tu tends un câble sur la mairie, en pleine tempête.",
+    "tier": 3,
+    "follow": {
+     "action": "Voyager au Far West",
+     "result": "Tu tombes amoureux d'une institutrice en 1885."
+    }
+   },
+   {
+    "action": "Atteindre la bonne vitesse",
+    "result": "88 miles à l'heure. Des traces de feu sur le bitume.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Acheter du plutonium à des terroristes",
+    "result": "Ils reviennent, mitraillette en main.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Dessiner le plan au tableau",
+    "result": "Deux lignes du temps. Tout s'éclaire.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Réparer le convecteur",
+    "result": "Des fils partout, et il manque une pièce de 1955.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un éclair frappe l'horloge.",
+   "Une locomotive vole au-dessus des rails.",
+   "Tu reviens pour dire que l'avenir n'est pas écrit."
+  ],
+  "finale": "Tu es Emmett « Doc » Brown, savant fou de Retour vers le futur. Tu inventes une machine à remonter le temps dans une DeLorean.",
+  "perception": "Cheveux blancs ébouriffés, voiture en inox, 1,21 gigowatts et horloges."
+ },
+ "cinema_connaisseur_19": {
+  "opening": "Tu ouvres les yeux dans un immense hôtel de montagne, vide pour l'hiver. La neige bloque les routes. Tu es seul avec ta famille.",
+  "spots": [
+   {
+    "action": "Regarder ta machine à écrire",
+    "result": "Des pages entières couvertes de la même phrase.",
+    "tier": 1,
+    "follow": {
+     "action": "Lancer une balle",
+     "result": "Contre un mur du grand hall, encore et encore."
+    }
+   },
+   {
+    "action": "Écouter les couloirs",
+    "result": "Le bruit d'un tricycle sur le parquet, puis sur la moquette.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder la moquette",
+    "result": "Des motifs hexagonaux, orange et bruns.",
+    "tier": 1
+   },
+   {
+    "action": "Aller au bar",
+    "result": "Il est vide. Pourtant un barman te sert un bourbon.",
+    "tier": 2,
+    "follow": {
+     "action": "Entrer dans une chambre",
+     "result": "Une chambre interdite. Une femme dans la baignoire."
+    }
+   },
+   {
+    "action": "Croiser deux fillettes",
+    "result": "Des jumelles en robe bleue. Elles veulent jouer pour toujours.",
+    "tier": 2
+   },
+   {
+    "action": "Prendre l'outil du gardien",
+    "result": "Une hache. Tu frappes une porte de salle de bain.",
+    "tier": 2
+   },
+   {
+    "action": "Passer la tête dans la porte",
+    "result": "Tu annonces ton arrivée comme un animateur de télé.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder une photo de 1921",
+     "result": "Un bal du 4 juillet. Tu es au premier rang."
+    }
+   },
+   {
+    "action": "Écrire ton roman",
+    "result": "Tu es écrivain. Tu as accepté ce poste pour trouver l'inspiration.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Boire avec les fantômes",
+    "result": "Tu perds le peu de contrôle qui te restait.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Écouter ce que voit ton fils",
+    "result": "Il a un don. Il voit ce qui s'est passé ici.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Poursuivre dans le labyrinthe",
+    "result": "Les haies gelées tournent. Tu te perds.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un ascenseur déverse une vague de sang.",
+   "Ton fils écrit un mot à l'envers sur une porte.",
+   "Tu gèles dans la neige, au milieu du labyrinthe."
+  ],
+  "finale": "Tu es Jack Torrance, de Shining. Écrivain gardien d'un hôtel isolé en hiver, tu sombres dans la folie et tu poursuis ta famille à la hache.",
+  "perception": "Machine à écrire, hache, labyrinthe enneigé et jumelles."
+ },
+ "cinema_connaisseur_20": {
+  "opening": "Tu ouvres les yeux dans un château gris en haut d'une colline. Tout est poussiéreux. Ton créateur est mort avant d'avoir fini son œuvre.",
+  "spots": [
+   {
+    "action": "Regarder tes mains",
+    "result": "Des lames de ciseaux, longues, multiples, qui cliquettent.",
+    "tier": 1,
+    "follow": {
+     "action": "Toucher ton visage",
+     "result": "Pâle, couvert de petites cicatrices que tu t'es faites toi-même."
+    }
+   },
+   {
+    "action": "Toucher tes cheveux",
+    "result": "Noirs, en pétard.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une combinaison de cuir noir, pleine de sangles.",
+    "tier": 1
+   },
+   {
+    "action": "Ouvrir la porte",
+    "result": "Une vendeuse de cosmétiques te trouve et t'emmène dans son quartier.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder le quartier",
+     "result": "Des maisons toutes pareilles, aux couleurs pastel."
+    }
+   },
+   {
+    "action": "Tailler les haies",
+    "result": "Elles deviennent des dinosaures, des cygnes, des danseurs.",
+    "tier": 2
+   },
+   {
+    "action": "Coiffer les voisines",
+    "result": "Elles adorent. Puis elles se méfient.",
+    "tier": 2
+   },
+   {
+    "action": "Sculpter un bloc de glace",
+    "result": "Les copeaux retombent en neige sur la fille que tu aimes, qui danse.",
+    "tier": 3,
+    "follow": {
+     "action": "Repenser à ton créateur",
+     "result": "Un vieil inventeur qui te lisait des règles de politesse."
+    }
+   },
+   {
+    "action": "Regarder ton cadeau",
+    "result": "Il voulait t'offrir des mains, le jour de Noël.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Prendre quelqu'un dans tes bras",
+    "result": "Tu le blesses sans le vouloir.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Retourner au château",
+    "result": "Tu y es à l'abri du monde.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Tailler chaque haie du quartier",
+    "result": "Tout le monde en veut une. La journée passe.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un petit ami jaloux te piège.",
+   "La foule monte vers le château avec des torches.",
+   "Des années plus tard, il neige encore sur la ville."
+  ],
+  "finale": "Tu es Edward aux mains d'argent, la créature de Tim Burton. Avec des ciseaux à la place des mains, tu sculptes la neige pour celle que tu aimes.",
+  "perception": "Mains-ciseaux, visage pâle, haies taillées et neige."
+ },
+ "cinema_connaisseur_21": {
+  "opening": "Tu tombes du ciel dans un rayon de lumière, au milieu d'une rue de Londres. Une chorale chante. Tu te relèves et tu époussettes ta veste.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une veste en tweed brune, une cravate rouge très fine.",
+    "tier": 1,
+    "follow": {
+     "action": "Fouiller ta poche",
+     "result": "Un ours en peluche, que tu traites comme un ami."
+    }
+   },
+   {
+    "action": "Parler",
+    "result": "Presque aucun mot. Des grognements, des marmonnements.",
+    "tier": 1
+   },
+   {
+    "action": "Faire une grimace",
+    "result": "Ton visage est en caoutchouc.",
+    "tier": 1
+   },
+   {
+    "action": "Monter dans ta voiture",
+    "result": "Une petite citadine vert pomme, fermée par un cadenas.",
+    "tier": 2,
+    "follow": {
+     "action": "Croiser un tricycle bleu",
+     "result": "Une voiture à trois roues. Tu la renverses, comme toujours."
+    }
+   },
+   {
+    "action": "Te changer à la plage",
+    "result": "Tu enlèves ton pantalon sans retirer celui de dessous. Une prouesse inutile.",
+    "tier": 2
+   },
+   {
+    "action": "Aller à l'église",
+    "result": "Tu t'endors pendant le sermon et tu te réveilles en sursaut.",
+    "tier": 2
+   },
+   {
+    "action": "Jouer du synthétiseur",
+    "result": "Un orchestre joue un thème olympique, et toi une seule note.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder ton nom",
+     "result": "C'est aussi le nom d'un légume."
+    }
+   },
+   {
+    "action": "Préparer une dinde",
+    "result": "Tu as la tête coincée dedans.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Être pris en faute",
+    "result": "Tu fais semblant de rien. Ça ne marche pas.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Trouver une solution absurde",
+    "result": "Elle marche, contre toute logique.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Attendre chez le dentiste",
+    "result": "Tu t'injectes l'anesthésie dans la jambe par erreur.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Tu abîmes un célèbre tableau dans un musée.",
+   "Tu dors dans un fauteuil attaché sur le toit de ta voiture.",
+   "La chorale du début reprend."
+  ],
+  "finale": "Tu es Mr. Bean, l'homme presque muet joué par Rowan Atkinson. Ta voiture verte, ton ours et tes catastrophes font rire le monde entier.",
+  "perception": "Veste en tweed, voiture vert pomme, ours en peluche et grimaces."
+ },
+ "cinema_connaisseur_22": {
+  "opening": "Tu ouvres les yeux dans une salle de classe abandonnée, à la campagne. Au tableau, un plan détaillé. Huit inconnus t'écoutent.",
+  "spots": [
+   {
+    "action": "Remonter tes lunettes",
+    "result": "Des lunettes à monture noire. Tu les ajustes quand tu es nerveux.",
+    "tier": 1,
+    "follow": {
+     "action": "Toucher ton menton",
+     "result": "Une barbe courte et soignée."
+    }
+   },
+   {
+    "action": "Regarder ton plan",
+    "result": "Des années de préparation, chaque détail prévu.",
+    "tier": 1
+   },
+   {
+    "action": "Écouter les surnoms",
+    "result": "Chacun porte le nom d'une ville du monde.",
+    "tier": 1
+   },
+   {
+    "action": "Distribuer les costumes",
+    "result": "Des combinaisons rouges et des masques d'un peintre surréaliste moustachu.",
+    "tier": 2,
+    "follow": {
+     "action": "Chanter",
+     "result": "Un vieux chant de résistants italiens."
+    }
+   },
+   {
+    "action": "Regarder la cible",
+    "result": "L'endroit où l'État imprime ses billets, à Madrid.",
+    "tier": 2
+   },
+   {
+    "action": "Rencontrer une inspectrice",
+    "result": "Elle mène l'enquête contre toi. Tu tombes amoureux d'elle.",
+    "tier": 2
+   },
+   {
+    "action": "Écouter comment on t'appelle",
+    "result": "Par ton seul titre d'enseignant. Personne ne connaît ton vrai nom.",
+    "tier": 3,
+    "follow": {
+     "action": "Repenser à ton frère",
+     "result": "Un élégant voleur qui porte le nom d'une capitale allemande."
+    }
+   },
+   {
+    "action": "Ouvrir une banque centrale",
+    "result": "Deuxième coup : la réserve d'or du pays.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Laisser parler tes sentiments",
+    "result": "Tu commets une erreur que tu n'avais pas prévue.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Sortir ton plan B",
+    "result": "Tu avais prévu ce cas aussi.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Répéter le plan encore une fois",
+    "result": "Encore des mois d'entraînement.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une pluie de billets tombe d'un dirigeable sur Madrid.",
+   "Une otage passe de l'autre côté.",
+   "Les policiers sont à deux doigts de te trouver dans ton hangar."
+  ],
+  "finale": "Tu es le Professeur, cerveau de La casa de papel. De ta planque, tu diriges des braqueurs en combinaison rouge et masques de Dalí.",
+  "perception": "Lunettes noires, combinaisons rouges, masques et noms de villes."
+ },
+ "cinema_connaisseur_23": {
+  "opening": "Tu ouvres les yeux dans un bureau ordinaire, en Pennsylvanie. Une équipe de documentaire te filme. Tu fais un clin d'œil à la caméra.",
+  "spots": [
+   {
+    "action": "Regarder ton mug",
+    "result": "Il dit que tu es le meilleur patron du monde. Tu l'as acheté toi-même.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton équipe",
+     "result": "Ils détournent les yeux, gênés."
+    }
+   },
+   {
+    "action": "Faire une blague",
+    "result": "Toujours la même, à double sens. Personne ne rit.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder ton costume",
+    "result": "Gris, un peu trop grand.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder tes employés",
+    "result": "Un adjoint qui élève des betteraves, une réceptionniste, un commercial farceur.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder ta ville",
+     "result": "Une petite ville industrielle de Pennsylvanie."
+    }
+   },
+   {
+    "action": "Regarder ce que vend ta boîte",
+    "result": "Du papier. Juste du papier.",
+    "tier": 2
+   },
+   {
+    "action": "Organiser une cérémonie",
+    "result": "Une remise de trophées pour ton équipe, dans un restaurant.",
+    "tier": 2
+   },
+   {
+    "action": "Te réveiller en douceur",
+    "result": "Ton pied posé sur un grill branché. Une brûlure.",
+    "tier": 3,
+    "follow": {
+     "action": "Ouvrir ta propre société",
+     "result": "Une petite boîte de papier concurrente, dans un placard."
+    }
+   },
+   {
+    "action": "Partir à l'aéroport",
+    "result": "Tu quittes l'agence pour rejoindre celle que tu aimes, Holly.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Imiter quelqu'un",
+    "result": "On doit organiser une formation à cause de toi.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Être sincère",
+    "result": "Derrière tes bêtises, ton équipe t'aime vraiment.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Convoquer une réunion",
+    "result": "Elle ne sert à rien. Elle dure deux heures.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Un exercice d'incendie tourne au chaos.",
+   "Ton adjoint est enfermé dans un bureau par le farceur.",
+   "Tu dis au revoir à chacun, en secret."
+  ],
+  "finale": "Tu es Michael Scott, le patron maladroit de The Office version américaine. Tu diriges l'agence de Scranton avec beaucoup de cœur et peu de tact.",
+  "perception": "Mug du meilleur patron, papier, blagues gênantes et caméra."
+ },
+ "cinema_connaisseur_24": {
+  "opening": "Tu ouvres les yeux assise sur un nuage au-dessus de Londres, en train de te poudrer le nez. Le vent tourne.",
+  "spots": [
+   {
+    "action": "Regarder ton parapluie",
+    "result": "Noir, avec une tête de perroquet qui parle au bout du manche.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ton chapeau",
+     "result": "Un petit chapeau noir avec des fleurs."
+    }
+   },
+   {
+    "action": "Ouvrir ton sac",
+    "result": "Un sac en tapisserie. Tu en sors un lampadaire, un miroir et une plante.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder tes mètres",
+    "result": "Ton mètre ruban indique que tu es parfaite en tout point.",
+    "tier": 1
+   },
+   {
+    "action": "Lire une annonce déchirée",
+    "result": "Deux enfants cherchent une gouvernante. Tu es la seule à l'avoir lue.",
+    "tier": 2,
+    "follow": {
+     "action": "Claquer des doigts",
+     "result": "La chambre se range toute seule."
+    }
+   },
+   {
+    "action": "Donner un médicament",
+    "result": "Avec un morceau de sucre, il passe mieux.",
+    "tier": 2
+   },
+   {
+    "action": "Te promener avec un ramoneur",
+    "result": "Vous sautez dans un dessin à la craie sur le trottoir.",
+    "tier": 2
+   },
+   {
+    "action": "Dire un mot très long",
+    "result": "Un mot à rallonge qu'on dit quand on ne sait pas quoi dire.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder le père des enfants",
+     "result": "Un banquier rigide qui finira par réparer un cerf-volant."
+    }
+   },
+   {
+    "action": "Prendre le thé au plafond",
+    "result": "Un oncle rit tellement qu'il flotte.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "T'attacher à la famille",
+    "result": "Tu sais que tu devras partir quand le vent tournera.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Rester ferme mais douce",
+    "result": "Les enfants obéissent, et ils rient.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Danser sur les toits",
+    "result": "Des ramoneurs dansent avec toi toute la soirée.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Des pingouins dessinés servent le thé.",
+   "Une vieille dame nourrit les oiseaux sur les marches d'une cathédrale.",
+   "Tu t'envoles sous ton parapluie."
+  ],
+  "finale": "Tu es Mary Poppins, la gouvernante magique de Londres. Avec ton parapluie et ton sac sans fond, tu enchantes les enfants Banks.",
+  "perception": "Parapluie à tête de perroquet, sac sans fond, sucre et cerf-volant."
+ },
+ "cinema_connaisseur_25": {
+  "opening": "Tu ouvres les yeux devant les grilles d'une usine fermée depuis des années. Une foule attend dehors. Tu sors en boitant, puis tu fais une roulade.",
+  "spots": [
+   {
+    "action": "Regarder ta tenue",
+    "result": "Une redingote violette, un haut-de-forme, des gants.",
+    "tier": 1,
+    "follow": {
+     "action": "Regarder ta canne",
+     "result": "Une canne à pommeau. Tu n'en as pas besoin."
+    }
+   },
+   {
+    "action": "Sentir l'air",
+    "result": "Du cacao, du caramel, de la menthe.",
+    "tier": 1
+   },
+   {
+    "action": "Regarder tes invités",
+    "result": "Cinq enfants et leurs parents, chacun un ticket doré à la main.",
+    "tier": 1
+   },
+   {
+    "action": "Ouvrir une salle",
+    "result": "Une prairie où tout se mange, et une rivière brune qui coule.",
+    "tier": 2,
+    "follow": {
+     "action": "Regarder tes ouvriers",
+     "result": "Des petits hommes qui chantent une chanson moralisatrice à chaque accident."
+    }
+   },
+   {
+    "action": "Offrir un chewing-gum",
+    "result": "Une fillette le mâche et devient bleue et ronde.",
+    "tier": 2
+   },
+   {
+    "action": "Regarder un garçon gourmand",
+    "result": "Il tombe dans la rivière et un tuyau l'aspire.",
+    "tier": 2
+   },
+   {
+    "action": "Monter dans un ascenseur de verre",
+    "result": "Il va dans toutes les directions, et traverse le toit.",
+    "tier": 3,
+    "follow": {
+     "action": "Regarder le dernier enfant",
+     "result": "Un garçon pauvre, honnête, qui vit avec ses quatre grands-parents."
+    }
+   },
+   {
+    "action": "Regarder ton usine",
+    "result": "Ta chocolaterie, la plus célèbre du monde, que tu vas léguer.",
+    "tier": 3
+   }
+  ],
+  "risks": [
+   {
+    "action": "Laisser les enfants désobéir",
+    "result": "Un accident de plus. Tu fais semblant de t'en moquer.",
+    "good": false,
+    "effect": "heart"
+   },
+   {
+    "action": "Choisir un héritier",
+    "result": "Le plus honnête. Il gagne tout.",
+    "good": true,
+    "effect": "insight"
+   },
+   {
+    "action": "Goûter chaque bonbon",
+    "result": "Tu en as inventé des milliers.",
+    "good": false,
+    "effect": "time"
+   }
+  ],
+  "events": [
+   "Une fillette exige un écureuil dressé.",
+   "Un garçon rapetisse dans une salle de télévision.",
+   "L'ascenseur de verre s'envole au-dessus de la ville."
+  ],
+  "finale": "Tu es Willy Wonka, le chocolatier excentrique de Charlie et la Chocolaterie. Tu ouvres ton usine à cinq enfants porteurs d'un ticket d'or.",
+  "perception": "Haut-de-forme, redingote violette, ticket doré et rivière de chocolat."
+ }
+}
