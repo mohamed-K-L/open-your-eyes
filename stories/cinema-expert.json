@@ -420,7 +420,7 @@
   "perception": "Boule à neige, palais immense, journal et luge qui brûle."
  },
  "cinema_expert_6": {
-  "opening": "Tu ouvres les yeux dans un café de Casablanca, au Maroc, en décembre 1941. Tu joues aux échecs seul. Ton visage ne trahit rien.",
+  "opening": "Tu ouvres les yeux dans un café d'un port d'Afrique du Nord, en décembre 1941. Tu joues aux échecs seul. Ton visage ne trahit rien.",
   "spots": [
    {
     "action": "Regarder ta tenue",
@@ -504,7 +504,7 @@
   "perception": "Smoking blanc, piano, sauf-conduits et brouillard sur la piste."
  },
  "cinema_expert_7": {
-  "opening": "Tu ouvres les yeux dans une grande villa décrépite de Sunset Boulevard. Un singe mort est sur un lit. Un majordome allemand prépare son enterrement.",
+  "opening": "Tu ouvres les yeux dans une grande villa décrépite d'Hollywood. Un singe mort est sur un lit. Un majordome allemand prépare son enterrement.",
   "spots": [
    {
     "action": "Regarder les murs",
@@ -1176,11 +1176,11 @@
   "perception": "Visage peint en bleu, dynamite, Méditerranée et la mer retrouvée."
  },
  "cinema_expert_15": {
-  "opening": "Tu ouvres les yeux suspendu à une gouttière, au-dessus des toits de San Francisco. Un policier tombe en voulant te sauver. Tu as le vertige.",
+  "opening": "Tu ouvres les yeux suspendu à une gouttière, au-dessus des toits de San Francisco. Un policier tombe en voulant te sauver. Le vide t'aspire.",
   "spots": [
    {
     "action": "Regarder ton métier",
-    "result": "Un ancien inspecteur de police, à la retraite à cause du vertige.",
+    "result": "Un ancien inspecteur de police, à la retraite à cause d'une peur panique du vide.",
     "tier": 1,
     "follow": {
      "action": "Regarder ton amie",

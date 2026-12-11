@@ -508,7 +508,7 @@
   "spots": [
    {
     "action": "Regarder ta tenue",
-    "result": "Un costume noir, une cravate, un manteau. Tu es agent du FBI.",
+    "result": "Un costume noir, une cravate, un manteau. Tu travailles pour le FBI.",
     "tier": 1,
     "follow": {
      "action": "Écouter ta voix",
@@ -1428,7 +1428,7 @@
   "perception": "Pluie acide, voitures volantes, licorne en origami et test de la tortue."
  },
  "cinema_niche_18": {
-  "opening": "Tu ouvres les yeux au volant d'un taxi jaune, la nuit, à New York. La vapeur sort des bouches d'égout. Tu ne dors plus.",
+  "opening": "Tu ouvres les yeux au volant d'une voiture jaune, la nuit, à New York. La vapeur sort des bouches d'égout. Tu ne dors plus.",
   "spots": [
    {
     "action": "Regarder ta tenue",

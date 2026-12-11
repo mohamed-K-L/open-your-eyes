@@ -152,8 +152,8 @@
 "cinema_grand_public_7": {
 "opening": "Tu ouvres les yeux au sommet d'un rocher, sous le soleil. Un singe te soulève au-dessus du vide. En bas, des milliers d'animaux s'inclinent.",
 "spots": [
-{"action": "Regarder tes pattes", "result": "Des petites pattes dorées de lionceau.", "tier": 1, "follow": {"action": "Rugir", "result": "Un tout petit couinement. Les oiseaux rient."}},
-{"action": "Regarder ton père", "result": "Un grand lion à la crinière sombre. Il te dit que tout ce que touche la lumière sera à toi.", "tier": 1},
+{"action": "Regarder tes pattes", "result": "Des petites pattes dorées et griffues.", "tier": 1, "follow": {"action": "Rugir", "result": "Un tout petit couinement. Les oiseaux rient."}},
+{"action": "Regarder ton père", "result": "Un grand fauve à la crinière sombre. Il te dit que tout ce que touche la lumière sera à toi.", "tier": 1},
 {"action": "Écouter la savane", "result": "Des tambours, des chœurs africains, des éléphants qui barrissent.", "tier": 1},
 {"action": "Aller au cimetière des éléphants", "result": "Trois hyènes ricanent dans la brume. Tu as désobéi.", "tier": 2, "follow": {"action": "Regarder ton oncle", "result": "Une cicatrice sur l'œil et une voix doucereuse."}},
 {"action": "Courir dans une gorge", "result": "Un troupeau de gnous charge. Ton père saute pour te sauver.", "tier": 2},
@@ -402,7 +402,7 @@
 "cinema_grand_public_17": {
 "opening": "Tu ouvres les yeux sur une charrette qui grince, dans une campagne très verte. Des petites gens courent vers toi en criant de joie.",
 "spots": [
-{"action": "Toucher ta tête", "result": "Un grand chapeau pointu, gris.", "tier": 1, "follow": {"action": "Toucher ton menton", "result": "Une longue barbe grise."}},
+{"action": "Toucher ta tête", "result": "Un grand chapeau pointu, délavé.", "tier": 1, "follow": {"action": "Toucher ton menton", "result": "Une très longue barbe."}},
 {"action": "Regarder ta charrette", "result": "Des feux d'artifice. Un dragon en étincelles s'envole.", "tier": 1},
 {"action": "Prendre ton bâton", "result": "Un long bâton de bois noueux.", "tier": 1},
 {"action": "Parler à un petit hôte", "result": "Il a les pieds poilus et vit dans un trou douillet. Il fête ses cent onze ans.", "tier": 2, "follow": {"action": "Jeter un anneau au feu", "result": "Une écriture de flammes apparaît dessus."}},
