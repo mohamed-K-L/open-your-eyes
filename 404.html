@@ -51,22 +51,13 @@
     /* IMPORTANT : aucun filter/transform permanent sur app-root, sinon les éléments position:fixed
        (fenêtres, réglages, toasts) se positionnent par rapport à la page au lieu de l'écran (bug mobile). */
     app-root { display: block; }
-    html:not(.oye-ready) app-root { opacity: 0; }
-    html.oye-ready app-root { animation: oyeAppIn 1s cubic-bezier(.2,.8,.2,1); }
-    @keyframes oyeAppIn { from { opacity: 0; } to { opacity: 1; } }
-    #oye-loader { position: fixed; inset: 0; z-index: 9999; background: #2a1250;
-      display: flex; align-items: center; justify-content: center; color: #f4f4f5; font-family: 'DM Sans', system-ui, sans-serif;
-      transition: opacity .75s ease, transform .9s cubic-bezier(.2,.8,.2,1), filter .75s ease; }
-    #oye-loader.ld-out { opacity: 0; transform: scale(1.08); filter: blur(8px); pointer-events: none; }
-    .ld-center { display: flex; flex-direction: column; align-items: center; gap: 34px; width: min(240px, 64vw); }
-    .ld-eye { width: min(210px, 56vw); height: auto; overflow: visible; }
-    .ld-bar { position: relative; width: 100%; height: 3px; border-radius: 3px; background: rgba(246,231,200,.18); overflow: hidden; transition: opacity .5s ease; }
-    .ld-bar i { position: absolute; inset: 0 auto 0 0; width: 0; background: #ffd23f; }
-    .ld-meta { width: 100%; display: flex; justify-content: space-between; align-items: baseline; margin-top: -22px; font-size: 12px; letter-spacing: 0; color: #c9b3e6; transition: opacity .5s ease; }
-    .ld-word { font-family: 'Shrikhand', serif; font-size: 15px; letter-spacing: .04em; color: #f6e7c8; }
-    #ldPct { font-variant-numeric: tabular-nums; letter-spacing: .04em; min-width: 3ch; text-align: right; }
-    .ld-copy { position: absolute; bottom: max(18px, env(safe-area-inset-bottom)); font-size: 10px; letter-spacing: .04em; color: #a58cc9; }
-    .ld-done .ld-bar, .ld-done .ld-meta { opacity: 0; }
+    html:not(.oye-ready) app-root { visibility: hidden; }
+    #oye-loader { position: fixed; inset: 0; z-index: 9999; cursor: pointer; touch-action: manipulation; background: #3a1a5c; }
+    #oye-loader.ld-drawn { background: none; }
+    #oye-loader canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .ld-copy { position: absolute; left: 0; right: 0; bottom: max(18px, env(safe-area-inset-bottom)); text-align: center;
+      font: 11px 'DM Sans', system-ui, sans-serif; color: #c9b3e6; transition: opacity .25s ease; }
+    .ld-go .ld-copy { opacity: 0; }
   </style>
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Open Your Eyes", "alternateName": ["Open Your Eyes game", "Open Your Eyes jeu", "OYE"], "url": "https://openyoureyesgame.com/", "image": "https://openyoureyesgame.com/icons/og-image.png", "description": "Jeu de déduction narratif gratuit : réveille-toi sans identité et devine qui tu es. Solo ou multijoueur (2 à 10 joueurs).", "genre": ["Deduction", "Trivia", "Party game", "Narrative"], "gamePlatform": ["Web browser", "Android", "iOS"], "applicationCategory": "Game", "playMode": ["SinglePlayer", "MultiPlayer"], "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 10}, "inLanguage": ["fr", "en", "ar", "zh", "es", "pt"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "Mohamed Kassi Lahlou"}, "copyrightYear": 2026}</script>
@@ -75,31 +66,7 @@
 <style>@media(hover:hover)and (pointer:fine){html{--cur:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='40'%20height='40'%20viewBox='0%200%2040%2040'%3E%3Cpath%20d='M3%202%2019.6%2018.6H12.4L16.3%2027.6%2012.4%2029.2%208.6%2020.2%203%2024.6Z'%20fill='none'%20stroke='%23fff'%20stroke-width='5'%20stroke-linejoin='round'/%3E%3Cpath%20d='M3%202%2019.6%2018.6H12.4L16.3%2027.6%2012.4%2029.2%208.6%2020.2%203%2024.6Z'%20fill='%23ffd23f'%20stroke='%232a1250'%20stroke-width='2.8'%20stroke-linejoin='round'/%3E%3C/svg%3E") 3 2, auto;--cur-on:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='40'%20height='40'%20viewBox='0%200%2040%2040'%3E%3Cpath%20d='M3%202%2019.6%2018.6H12.4L16.3%2027.6%2012.4%2029.2%208.6%2020.2%203%2024.6Z'%20fill='none'%20stroke='%23fff'%20stroke-width='5'%20stroke-linejoin='round'/%3E%3Cpath%20d='M3%202%2019.6%2018.6H12.4L16.3%2027.6%2012.4%2029.2%208.6%2020.2%203%2024.6Z'%20fill='%23ff5fa2'%20stroke='%232a1250'%20stroke-width='2.8'%20stroke-linejoin='round'/%3E%3C/svg%3E") 3 2, pointer}html,body,body *{cursor:var(--cur)!important}}*,*:before,*:after{box-sizing:border-box;margin:0;padding:0}html,body{width:100%;min-height:100%;background-color:#2a1250;color:#f4f4f5;font-family:DM Sans,system-ui,sans-serif;overflow-x:clip;text-size-adjust:100%;-webkit-text-size-adjust:100%;border:none!important;outline:none!important;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}</style><link rel="stylesheet" href="styles-W4OFZT4Z.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles-W4OFZT4Z.css"></noscript></head>
 <body>
   <div id="oye-loader" role="progressbar" aria-label="Chargement d'Open Your Eyes" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-    <div class="ld-center">
-      <svg class="ld-eye" viewBox="0 0 120 80" aria-hidden="true">
-        <defs>
-          <clipPath id="ldClip"><path id="ldClipPath" d="M6 40 C30 40 90 40 114 40 C90 40 30 40 6 40 Z"/></clipPath>
-          <filter id="ldSoft" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="4.5"/></filter>
-        </defs>
-        <!-- halo : copie floutée de l'œil (lueur douce) -->
-        <g id="ldHalo" filter="url(#ldSoft)" opacity="0">
-          <use href="#ldEyeArt"/>
-        </g>
-        <!-- Paupières pleines et effilées (épaisses au centre, pointes fines aux coins) + un seul iris -->
-        <g id="ldEyeArt">
-          <g clip-path="url(#ldClip)">
-            <g id="ldPupil">
-              <circle cx="60" cy="40" r="21" fill="#f6e7c8"/>
-              <ellipse id="ldPup" cx="60" cy="40.5" rx="8.4" ry="9.8" fill="#2a1250"/>
-              <circle cx="64.6" cy="34.8" r="2.6" fill="#f6e7c8"/>
-            </g>
-          </g>
-          <path id="ldContour" fill="#f6e7c8" fill-rule="evenodd" d="M6 40 C30 36 90 36 114 40 C90 43.4 30 43.4 6 40 Z"/>
-        </g>
-      </svg>
-      <div class="ld-bar"><i id="ldFill"></i></div>
-      <div class="ld-meta"><span class="ld-word">Open Your Eyes</span><span id="ldPct">0</span></div>
-    </div>
+    <canvas aria-hidden="true"></canvas>
     <div class="ld-copy">© 2026 Mohamed Kassi Lahlou</div>
   </div>
 
@@ -109,7 +76,6 @@
     var L = document.getElementById('oye-loader');
     var done = {};
     var W = { app: 4, fonts: 2, audio: 1, win: 1 };
-    var IMG_W = 3, imgTotal = 0, imgDone = 0;
     window.__oyeLoader = { done: function (k) { done[k] = 1; } };
 
     var skip = /[?&](nointro|demo=)/.test(location.search);
@@ -131,111 +97,81 @@
       })).then(function () { return document.fonts.ready; }).then(function () { window.__oyeLoader.done('fonts'); }, function () { window.__oyeLoader.done('fonts'); });
     } else { done.fonts = 1; }
 
-    // --- Images à précharger (l'accueil est dessiné en CSS : aucune) ---
-    var imgs = [];
-    imgTotal = imgs.length;
-    imgs.forEach(function (src) {
-      var im = new Image();
-      im.onload = im.onerror = function () { imgDone++; };
-      im.src = src;
-    });
     window.addEventListener('load', function () { done.win = 1; });
-    setTimeout(function () { for (var k in W) done[k] = 1; imgDone = imgTotal; }, 9000);
+    setTimeout(function () { for (var k in W) done[k] = 1; }, 9000);
 
     function real() {
-      var s = 0, tot = IMG_W;
+      var s = 0, tot = 0;
       for (var k in W) { tot += W[k]; if (done[k]) s += W[k]; }
-      s += imgTotal ? IMG_W * Math.min(1, imgDone / imgTotal) : IMG_W;
       return s / tot;
     }
 
-    // url(#id) absolues : évite les soucis <base href> + paramètres d'URL (Safari)
-    var docUrl = location.href.split('#')[0];
-    var clipG = L.querySelector('g[clip-path]');
-    if (clipG) clipG.setAttribute('clip-path', 'url(#ldClip)');
+    // Même œil que l'entrée des univers. Bloc généré depuis eye-scene.ts par scripts/chargeur.mjs : ne pas modifier ici.
+    /* OEIL:DEBUT */
+    var EYE=(()=>{var C=Object.defineProperty,J=Object.defineProperties,U=Object.getOwnPropertyDescriptor,Z=Object.getOwnPropertyDescriptors,B=Object.getOwnPropertyNames,O=Object.getOwnPropertySymbols;var _=Object.prototype.hasOwnProperty,F=Object.prototype.propertyIsEnumerable;var R=(e,n,o)=>n in e?C(e,n,{enumerable:!0,configurable:!0,writable:!0,value:o}):e[n]=o,T=(e,n)=>{for(var o in n||(n={}))_.call(n,o)&&R(e,o,n[o]);if(O)for(var o of O(n))F.call(n,o)&&R(e,o,n[o]);return e},P=(e,n)=>J(e,Z(n));var G=(e,n)=>{for(var o in n)C(e,o,{get:n[o],enumerable:!0})},H=(e,n,o,a)=>{if(n&&typeof n=="object"||typeof n=="function")for(let r of B(n))!_.call(e,r)&&r!==o&&C(e,r,{get:()=>n[r],enumerable:!(a=U(n,r))||a.enumerable});return e};var K=e=>H(C({},"__esModule",{value:!0}),e);var X={};G(X,{EYE_PALETTES:()=>N,EYE_TOTAL:()=>q,EYE_ZOOM_AT:()=>L,drawEye:()=>V,eyeState:()=>Q});const M={skin:"#3a1a5c",crease:"#28103f",bands:["#f0562f","#ff9f1c","#ffe3a8"],waits:["#54307c","#4c2972","#442267"],white:"#fff3dc",iris:"#ff7a1a",ray:"#ffc53d",ring:"#c2327c",ink:"#170a26"},N={aleatoire:M,metier:P(T({},M),{skin:"#14504a",crease:"#0c3430",bands:["#e4572e","#f3a712","#f6e7c1"],iris:"#e4572e",ray:"#f3a712",ring:"#0f3b36"}),musique:P(T({},M),{skin:"#4a1942",crease:"#300f2b",bands:["#b5432a","#f2b134","#f7e3bd"],iris:"#f2b134",ray:"#fbdc8a",ring:"#b5432a"}),personnage:P(T({},M),{skin:"#7a2231",crease:"#551521",bands:["#1f6f78","#f2b950","#f8e8c8"],iris:"#1f8a8f",ray:"#8fd3c4",ring:"#143f4a"}),jeuxvideo:P(T({},M),{skin:"#1b1464",crease:"#110c45",bands:["#ff3f8e","#04c4ca","#fdf06f"],iris:"#04c4ca",ray:"#b6fff0",ring:"#ff3f8e"}),sport:P(T({},M),{skin:"#0f4c2f",crease:"#09331f",bands:["#e63b2e","#ffd23f","#f6f4e6"],iris:"#2f9e54",ray:"#ffd23f",ring:"#0b3a23"}),cinema:P(T({},M),{skin:"#1d1a26",crease:"#0f0d15",bands:["#b3202c","#d9a441","#f3e6cb"],iris:"#d9a441",ray:"#f7dc9a",ring:"#7a1620"}),anime:P(T({},M),{skin:"#e8508a",crease:"#b8316a",bands:["#3d7bf0","#8fd0ff","#fff6fb"],white:"#ffffff",iris:"#3d7bf0",ray:"#a6dcff",ring:"#1f2f7a",ink:"#1a1440"})},q=3e3,L=2200,x=e=>Math.min(1,Math.max(0,e)),u=(e,n,o)=>x((e-n)/(o-n)),w=e=>1-Math.pow(1-e,3),E=e=>e<.5?4*e*e*e:1-Math.pow(-2*e+2,3)/2,Y=e=>1+2.4*Math.pow(e-1,3)+1.4*Math.pow(e-1,2);function Q(e,n=!1){if(n)return{open:1,pupil:.3,look:0,zoom:0,closing:0,alpha:e<500?u(e,0,400):1-u(e,1300,1800)};const o=1-E(u(e,0,440));let a=0;return e<440?a=o:e<1180?a=.42*w(u(e,640,1080)):e<1480?a=.42*(1-w(u(e,1180,1310))):a=Y(u(e,1480,2020)),{open:a,pupil:1-(e<1480?.25*w(u(e,700,1100)):.25+.75*Y(u(e,1640,2120))),look:e<1480?-.55*E(u(e,820,1060)):-.55*(1-E(u(e,1700,1960))),zoom:u(e,L,q-20),closing:o,alpha:1}}const k=(e,n,o)=>e+(n-e)*o;function V(e,n,o,a,r){const i=Math.min(n*.44,o*.6),m=i*.37,v=i*k(.1,.225,a.pupil),d=i*.2*a.look,p=-i*.07,W=Math.hypot(n,o)*.56/(i*.1),z=a.zoom*a.zoom*(3-2*a.zoom),S=a.closing>0?k(1,9,a.closing):Math.exp(Math.log(W)*z),j=a.closing>0;e.save(),e.globalAlpha=a.alpha,e.fillStyle=r.skin,e.fillRect(0,0,n,o),e.translate(n/2,o/2+i*.08*(1-z)),e.scale(S,S),z>0&&e.translate(-d*z,-p*z);const h=k(.24,-.86,a.open)*i,A=k(.24,.52,a.open)*i,D=()=>{e.beginPath(),e.moveTo(-i,0),e.bezierCurveTo(-i*.52,h,i*.46,h,i,-i*.04),e.bezierCurveTo(i*.5,A,-i*.5,A,-i,0),e.closePath()};if(S<14){e.lineCap="round";const c=k(-.34,-1.02,a.open)*i;for(let t=2;t>=0;t--){const s=(t+1)*i*.17,f=i*(1.04+t*.08);if(e.beginPath(),e.moveTo(-f,-i*.04-t*i*.02),e.bezierCurveTo(-i*.56,c-s,i*.5,c-s,f,-i*.09-t*i*.02),e.lineTo(i,-i*.04),e.bezierCurveTo(i*.46,h,-i*.52,h,-i,0),e.closePath(),e.fillStyle=r.bands[t],a.fill===void 0||a.fill>=1){e.fill();continue}e.fillStyle=r.waits[t],e.fill();const l=x(a.fill*1.4-t*.2);l<=0||(e.save(),e.clip(),e.beginPath(),e.moveTo(0,i*.35),e.arc(0,i*.35,i*2.2,Math.PI*.96,Math.PI*(.96+1.08*l)),e.closePath(),e.fillStyle=r.bands[t],e.fill(),e.restore())}e.beginPath(),e.moveTo(-i*1.02,-i*.01),e.bezierCurveTo(-i*.54,c,i*.48,c,i*1.02,-i*.06),e.lineTo(i,-i*.04),e.bezierCurveTo(i*.46,h,-i*.52,h,-i,0),e.closePath(),e.fillStyle=r.crease,e.fill()}if(D(),e.save(),j)e.globalCompositeOperation="destination-out",e.fill();else{e.fillStyle=r.white,e.fill(),e.clip();const c=(f,l,b,y)=>{e.beginPath(),e.arc(f,l,b,0,Math.PI*2),e.fillStyle=y,e.fill()};c(d,p,m,r.ring),c(d,p,m*.9,r.iris);const t=16;e.fillStyle=r.ray,e.beginPath();for(let f=0;f<t;f++){const l=f/t*Math.PI*2+a.pupil*.25,b=Math.PI/t*.62;e.moveTo(d+Math.cos(l-b)*v,p+Math.sin(l-b)*v),e.lineTo(d+Math.cos(l)*m*(f%2?.8:.66),p+Math.sin(l)*m*(f%2?.8:.66)),e.lineTo(d+Math.cos(l+b)*v,p+Math.sin(l+b)*v),e.closePath()}e.fill(),c(d,p,v,r.ink),e.beginPath(),e.moveTo(-i,-i),e.lineTo(i,-i),e.lineTo(i,-i*.04),e.bezierCurveTo(i*.46,h+i*.15,-i*.52,h+i*.15,-i,0),e.closePath(),e.globalAlpha=a.alpha*.2,e.fillStyle=r.ink,e.fill(),e.globalAlpha=a.alpha*(1-x(a.zoom*3)),c(d+m*.34,p-m*.36,m*.15,"#fff"),c(d-m*.3,p+m*.38,m*.07,"#fff"),e.globalAlpha=a.alpha;const s=E(u(a.zoom,.12,.62));s>0&&(e.globalCompositeOperation="destination-out",e.globalAlpha=s,c(d,p,v*1.005,"#000"))}if(e.restore(),S<14){e.strokeStyle=r.ink,e.lineJoin="round";const c=t=>{const s=1-t,f=s*s*s,l=3*s*s*t,b=3*s*t*t,y=t*t*t;return[-i*f-i*.52*l+i*.46*b+i*y,h*(l+b)-i*.04*y]};for(let t=0;t<11;t++){const s=.1+t/10*.84,f=(s-.5)*2,[l,b]=c(s),y=i*(.15+.07*Math.abs(f)),I=k(.95,-.95,E(u(a.open,.35,.75)));e.beginPath(),e.moveTo(l,b),e.quadraticCurveTo(l+f*y*.35,b+I*y*.75,l+f*y*.95,b+I*y),e.lineWidth=i*.022,e.stroke()}e.beginPath(),e.moveTo(-i,0),e.bezierCurveTo(-i*.52,h,i*.46,h,i,-i*.04),e.lineTo(i*1.13,-i*.13),e.lineWidth=i*.045,e.stroke()}e.restore()}return K(X);})();
+    /* OEIL:FIN */
 
-    var contour = document.getElementById('ldContour');
-    var clip = document.getElementById('ldClipPath');
-    var pupil = document.getElementById('ldPupil');
-    var pup = document.getElementById('ldPup');
-    var halo = document.getElementById('ldHalo');
-    var fill = document.getElementById('ldFill');
-    var pct = document.getElementById('ldPct');
+    var c = L.querySelector('canvas'), g = c.getContext('2d');
+    var pal = EYE.EYE_PALETTES.aleatoire;
+    var MIN = seen ? 450 : 1300;        // durée minimale, pour que le remplissage se voie même si tout est en cache
+    var FROM = seen ? 1480 : 640;       // reprise du déroulé commun : paupières closes
+    var disp = 0, t0 = performance.now(), last = t0, start = 0, skipAsked = false, gone = false;
 
-    // o = ouverture (0 fermé → 1 ouvert) ; px/py = regard ; s = échelle de l'iris ; dil = dilatation de la pupille
-    function eye(o, px, py, s, dil) {
-      var th = 4 + 5 * Math.min(1, Math.max(0, o));          // épaisseur des paupières au centre
-      var iu = 40 - 37 * o, il = 40 + 30 * o;                  // bord intérieur (haut plus bombé que le bas)
-      var ou = iu - th, ol = il + th * 0.8;                    // bord extérieur
-      var f = function (n) { return n.toFixed(2); };
-      var inner = 'M6 40 C30 ' + f(iu) + ' 90 ' + f(iu) + ' 114 40 C90 ' + f(il) + ' 30 ' + f(il) + ' 6 40 Z';
-      var outer = 'M6 40 C30 ' + f(ou) + ' 90 ' + f(ou) + ' 114 40 C90 ' + f(ol) + ' 30 ' + f(ol) + ' 6 40 Z';
-      contour.setAttribute('d', outer + ' ' + inner);
-      clip.setAttribute('d', inner);
-      pupil.setAttribute('transform', 'translate(' + f(px) + ' ' + f(py) + ') translate(60 40) scale(' + s.toFixed(3) + ') translate(-60 -40)');
-      pup.setAttribute('transform', 'translate(60 40.5) scale(' + dil.toFixed(3) + ') translate(-60 -40.5)');
+    function draw(st) {
+      var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      var w = Math.round(innerWidth * dpr), h = Math.round(innerHeight * dpr);
+      if (c.width !== w || c.height !== h) { c.width = w; c.height = h; }
+      g.setTransform(1, 0, 0, 1, 0, 0);
+      g.clearRect(0, 0, w, h);
+      EYE.drawEye(g, w, h, st, pal);
     }
-    var clamp = function (t) { return t < 0 ? 0 : t > 1 ? 1 : t; };
-    var easeOut = function (t) { return 1 - Math.pow(1 - t, 3); };
-    var easeIn = function (t) { return t * t * t; };
-    var easeInOut = function (t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
-    var easeOutBack = function (t) { var c = 1.4; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
-    var lerp = function (a, b, t) { return a + (b - a) * t; };
+    function leave() {
+      if (gone) return;
+      gone = true;
+      root.classList.add('oye-ready');
+      L.remove();
+      removeEventListener('keydown', onKey, true);
+    }
+    function ask(e) { skipAsked = true; if (e && e.preventDefault) e.preventDefault(); }
+    function onKey(e) { if (e.key === 'Enter' || e.key === ' ' || e.key === 'Escape') ask(e); }
+    L.addEventListener('click', ask);
+    addEventListener('keydown', onKey, true);
 
-    var disp = 0, t0 = performance.now(), last = t0, finStart = 0, oStart = 0.05;
-    var MIN_SLOW = seen ? 500 : 1400;
-
-    // Pendant le chargement : l'œil s'entrouvre avec la barre et « respire » doucement
+    // Chargement : l'œil dort, ses fards se peignent au rythme réel des ressources reçues.
     function loading(now) {
+      if (gone) return;
       var dt = Math.min(0.25, (now - last) / 1000); last = now;
       var r = real();
-      var cap = Math.min(1, 0.4 + 0.6 * r);
-      var v = disp < 0.4 ? 1.2 : (r < 1 || now - t0 < MIN_SLOW) ? 0.17 : 1.6;
-      disp = Math.min(cap, disp + v * dt);
-      var p = Math.round(disp * 100);
-      fill.style.width = (disp * 100).toFixed(2) + '%';
-      pct.textContent = p;
-      L.setAttribute('aria-valuenow', p);
-      var breath = reduce ? 0 : Math.sin((now - t0) / 520) * 0.025;
-      oStart = Math.max(0.02, 0.05 + 0.3 * easeOut(disp) + breath);
-      eye(oStart, 0, 4 - 3 * disp, 1, 0.85);
-      halo.setAttribute('opacity', (0.18 * disp).toFixed(3));
-      if (disp >= 1) { finStart = now; L.classList.add('ld-done'); requestAnimationFrame(finale); return; }
+      var lim = skipAsked ? r : Math.min(r, (now - t0) / MIN);
+      disp = Math.min(1, Math.max(disp, Math.min(lim, disp + dt * 2.2)));
+      L.setAttribute('aria-valuenow', Math.round(disp * 100));
+      var breath = reduce ? 0 : 0.018 * (1 - Math.cos((now - t0) / 480));
+      draw({ open: breath, pupil: 1, look: 0, zoom: 0, closing: 0, alpha: 1, fill: disp });
+      L.classList.add('ld-drawn');
+      if (disp >= 1) { start = now; L.classList.add('ld-go'); requestAnimationFrame(opening); return; }
       requestAnimationFrame(loading);
     }
-
-    // Séquence finale : grande ouverture → coup d'œil à gauche, à droite → il te fixe (pupille qui se dilate) → clignement → fondu
-    var K = reduce ? 0.3 : seen ? 0.55 : 1;
-    var P = { open: 700, sL: 900, sL2: 1080, sR: 1350, sR2: 1560, back: 1800, back2: 2080, blink: 2250, mid: 2330, end: 2480, out: 2600 };
-    for (var key in P) P[key] *= K;
-    var outDone = false;
-
-    function finale(now) {
-      var t = now - finStart;
-      var o = lerp(oStart, 1, easeOutBack(clamp(t / P.open)));
-      var py = lerp(1, 0, easeOut(clamp(t / P.open)));
-      var px = lerp(0, -12, easeInOut(clamp((t - P.sL) / (P.sL2 - P.sL))));
-      px = lerp(px, 12, easeInOut(clamp((t - P.sR) / (P.sR2 - P.sR))));
-      var kb = easeInOut(clamp((t - P.back) / (P.back2 - P.back)));
-      px = lerp(px, 0, kb);
-      var s = lerp(1, 1.05, kb), dil = lerp(0.85, 1.25, kb);
-      if (t > P.blink && t < P.mid) o = 1 - easeIn(clamp((t - P.blink) / (P.mid - P.blink)));
-      else if (t >= P.mid && t < P.end) o = easeOut(clamp((t - P.mid) / (P.end - P.mid)));
-      eye(o, px, py, s, dil);
-      halo.setAttribute('opacity', lerp(0.18, 0.5, easeOut(clamp(t / P.back2))).toFixed(3));
-      if (t >= P.out && !outDone) {
-        outDone = true;
-        L.classList.add('ld-out');
+    // L'œil s'ouvre, cligne, puis on entre par la pupille dans l'accueil.
+    function opening(now) {
+      if (gone) return;
+      var t = now - start;
+      if (reduce) {
         root.classList.add('oye-ready');
-        setTimeout(function () { if (L.parentNode) L.parentNode.removeChild(L); }, 950);
-        return;
+        draw({ open: 0, pupil: 1, look: 0, zoom: 0, closing: 0, alpha: Math.max(0, 1 - t / 350) });
+        if (t >= 350) return leave();
+      } else {
+        t += FROM;
+        if (skipAsked && t < EYE.EYE_ZOOM_AT) { start -= EYE.EYE_ZOOM_AT - t; t = EYE.EYE_ZOOM_AT; }
+        if (t >= EYE.EYE_ZOOM_AT - 120) root.classList.add('oye-ready');
+        if (t >= EYE.EYE_TOTAL) return leave();
+        draw(EYE.eyeState(t));
       }
-      requestAnimationFrame(finale);
+      requestAnimationFrame(opening);
     }
-
+    if (!g) { leave(); return; }
     requestAnimationFrame(loading);
-    // Sécurité absolue : le site s'affiche quoi qu'il arrive
-    setTimeout(function () { root.classList.add('oye-ready'); if (L.parentNode) { L.classList.add('ld-out'); setTimeout(function () { if (L.parentNode) L.parentNode.removeChild(L); }, 950); } }, 15000);
+    // Sécurité absolue : le site s'affiche quoi qu'il arrive (onglet en arrière-plan, erreur…)
+    setTimeout(leave, 15000);
   })();
   </script>
   <app-root>
@@ -251,5 +187,5 @@
     </main>
   </app-root>
   <noscript>Open Your Eyes nécessite JavaScript. © 2026 Mohamed Kassi Lahlou.</noscript>
-<script src="main-R2MV5CNP.js" type="module"></script></body>
+<script src="main-DX4CKT2R.js" type="module"></script></body>
 </html>
