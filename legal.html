@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Mentions légales, conditions d’utilisation et propriété intellectuelle — Open Your Eyes</title>
   <meta name="description" content="Mentions légales, conditions d’utilisation, propriété intellectuelle et confidentialité du jeu Open Your Eyes.">
   <meta name="author" content="Mohamed Kassi Lahlou">
@@ -11,33 +11,55 @@
   <meta name="tdm-reservation" content="1">
   <meta name="robots" content="index, follow, noai, noimageai">
   <link rel="icon" href="icons/icon-192.png?v=oeil">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Shrikhand&amp;display=swap" rel="stylesheet">
   <style>
-    :root { color-scheme: dark; }
-    body { margin: 0; background: #060608; color: #d4d4d8; font: 400 16px/1.65 Inter, system-ui, -apple-system, Segoe UI, sans-serif; }
-    main { max-width: 820px; margin: 0 auto; padding: 40px 22px 80px; }
-    a { color: #93c5fd; }
-    h1 { font-size: 1.9rem; color: #fafafa; margin: 8px 0 4px; letter-spacing: .01em; }
-    h2 { font-size: 1.2rem; color: #fafafa; margin: 38px 0 10px; padding-top: 14px; border-top: 1px solid #1f1f27; }
-    h3 { font-size: 1rem; color: #e4e4e7; margin: 22px 0 6px; }
-    .kicker { display: block; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: #71717a; }
-    .muted { color: #8b8b95; font-size: .9rem; }
-    .box { background: #0f0f15; border: 1px solid #23232d; border-radius: 12px; padding: 14px 18px; margin: 14px 0; }
-    .warn { border-color: rgba(234,179,8,.35); background: rgba(234,179,8,.05); }
-    nav ol { padding-left: 20px; columns: 2; font-size: .92rem; }
-    ul { padding-left: 20px; }
-    li { margin: 4px 0; }
-    .back { display: inline-block; margin-bottom: 16px; text-decoration: none; font-size: .9rem; }
-    footer { margin-top: 50px; font-size: .85rem; color: #71717a; text-align: center; }
-    @media (max-width: 560px) { nav ol { columns: 1; } }
+    :root { color-scheme: light; --ink: #2a1250; --text: #35284a; --soft: #6b5d80; --cream: #fffdf7; --paper: #f6ecd8; --red: #d62a12; }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 20px; }
+    body { margin: 0; background: var(--cream); color: var(--text); font: 400 16px/1.65 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif; overflow-wrap: break-word; }
+    header { background: repeating-conic-gradient(from 0deg at 50% 130%, #e0331a 0 6deg, #d62a12 6deg 12deg); border-bottom: 6px solid var(--ink); color: #fff; padding: 20px 22px 34px; }
+    header > div, main { max-width: 780px; margin: 0 auto; }
+    main { max-width: 824px; padding: 0 22px 64px; }
+    h1 { font: 400 clamp(1.7rem, 5.4vw, 2.5rem)/1.18 'Shrikhand', Georgia, serif; margin: 22px 0 10px; text-wrap: balance; }
+    h2 { font: 400 1.35rem/1.25 'Shrikhand', Georgia, serif; color: var(--ink); margin: 46px 0 12px; }
+    h3 { font-size: 1rem; color: var(--ink); margin: 22px 0 6px; }
+    a { color: #1f5fd0; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #1f5fd0; outline-offset: 3px; border-radius: 6px; }
+    strong { color: var(--ink); }
+    .back { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 22px; background: var(--paper); color: var(--ink); font-weight: 600; text-decoration: none; }
+    .back:hover { background: #fff; }
+    .back:focus-visible { outline-color: #fff; border-radius: 22px; }
+    .kicker { display: block; margin-top: 26px; font-weight: 600; }
+    h1 + .muted { margin: 0; color: #fff; }
+    .kicker + h1 { margin-top: 2px; }
+    .muted { color: var(--soft); font-size: .94rem; }
+    nav { margin: 30px 0 0; padding: 18px 22px; border-radius: 20px; background: var(--paper); }
+    nav ol { margin: 0; padding-left: 24px; columns: 2; column-gap: 32px; }
+    nav li { break-inside: avoid; margin: 0; padding: 4px 0; }
+    nav a { color: var(--ink); }
+    ul { padding-left: 22px; }
+    li { margin: 7px 0; }
+    li::marker { color: var(--red); font-weight: 700; }
+    .box { background: var(--paper); border-radius: 18px; padding: 16px 20px; margin: 20px 0; }
+    .en { margin-top: 56px; padding: 4px 22px 8px; border-radius: 20px; background: var(--paper); }
+    .en h2 { margin-top: 18px; }
+    .en .muted { color: var(--text); }
+    footer { margin-top: 40px; font-size: .9rem; color: var(--soft); text-align: center; }
+    @media (max-width: 560px) { nav ol { columns: 1; } nav li { padding: 8px 0; } }
+    @media print { header { background: none; color: var(--ink); } h1 + .muted { color: var(--soft); } .back, nav { display: none; } }
   </style>
 </head>
 <body>
-<main>
+<header>
+<div>
   <a class="back" href="./">← Retour au jeu</a>
   <span class="kicker">Open Your Eyes</span>
   <h1>Mentions légales, conditions d’utilisation &amp; propriété intellectuelle</h1>
   <p class="muted">Dernière mise à jour : 5 décembre 2026. Version 1.0.</p>
-
+</div>
+</header>
+<main>
   <nav aria-label="Sommaire">
     <ol>
       <li><a href="#editeur">Éditeur et hébergement</a></li>
@@ -139,9 +161,10 @@
   <h2 id="contact">12. Contact et signalements</h2>
   <p>Questions, demandes d’autorisation, exercice de vos droits ou signalement d’une copie : <a href="mailto:mkassilahlou@gmail.com">mkassilahlou@gmail.com</a>.</p>
 
-  <hr style="border:0;border-top:1px solid #1f1f27;margin:40px 0 20px">
-  <h2 style="border:0;margin-top:0;padding-top:0">English summary</h2>
+  <section class="en" lang="en">
+  <h2>English summary</h2>
   <p class="muted">Open Your Eyes, including its name, logo, concept as expressed, game modes (Race, Sabotage, Countdown, Paraphrase) and their rules, stories, texts, code, visuals and sounds, is © 2026 Mohamed Kassi Lahlou. All rights reserved worldwide (Berne Convention). No copying, cloning, scraping, reverse engineering, commercial use or AI/text-and-data-mining use without prior written permission. Copies will be subject to takedown requests (including DMCA) and legal action. Playing, sharing the link and streaming gameplay with credit are allowed. Contact: mkassilahlou@gmail.com.</p>
+  </section>
 
   <footer>© 2026 Mohamed Kassi Lahlou · Open Your Eyes™ · Tous droits réservés.</footer>
 </main>
