@@ -26,7 +26,7 @@
     "result": "Une gamine de douze ans, le nez en sang, te supplie de la laisser entrer.",
     "tier": 2,
     "follow": {
-     "action": "Regarder ta profession",
+     "action": "Repenser à ta profession",
      "result": "Tu fais disparaître des gens pour un restaurateur du quartier."
     }
    },
@@ -110,7 +110,7 @@
     "result": "Coquille d'œuf, police sobre. Un collègue en a une plus belle. Tu transpires.",
     "tier": 2,
     "follow": {
-     "action": "Regarder ton métier",
+     "action": "Repenser à ton métier",
      "result": "Tu travailles à Wall Street, à la fin des années 1980."
     }
    },
@@ -274,7 +274,7 @@
     "tier": 1
    },
    {
-    "action": "Regarder ton surnom",
+    "action": "Repenser à ton surnom",
     "result": "On t'appelle le chasseur de Juifs. Tu en es fier.",
     "tier": 2,
     "follow": {
@@ -442,7 +442,7 @@
     "tier": 1
    },
    {
-    "action": "Regarder ton passé",
+    "action": "Repenser à ton passé",
     "result": "Enlevée enfant à un endroit vert. Tu veux y retourner.",
     "tier": 2,
     "follow": {
@@ -600,7 +600,7 @@
     }
    },
    {
-    "action": "Regarder ton métier",
+    "action": "Repenser à ton métier",
     "result": "Tu diriges la création d'une agence de publicité.",
     "tier": 1
    },
@@ -619,12 +619,12 @@
     }
    },
    {
-    "action": "Regarder ton vrai nom",
+    "action": "Repenser à ton vrai nom",
     "result": "Tu as pris l'identité d'un officier mort en Corée.",
     "tier": 2
    },
    {
-    "action": "Regarder ton passé",
+    "action": "Repenser à ton passé",
     "result": "Une enfance dans une maison close.",
     "tier": 2
    },
@@ -703,7 +703,7 @@
     }
    },
    {
-    "action": "Regarder ton vrai nom",
+    "action": "Repenser à ton vrai nom",
     "result": "Ton vrai nom est irlandais. Ton nom d'avocat est un jeu de mots.",
     "tier": 2
    },
@@ -778,7 +778,7 @@
     "tier": 1
    },
    {
-    "action": "Regarder ton commerce",
+    "action": "Repenser à ton commerce",
     "result": "Les déchets, officiellement.",
     "tier": 2,
     "follow": {
@@ -885,7 +885,7 @@
     "result": "Un grand tatouage de dragon, de l'épaule à la hanche.",
     "tier": 3,
     "follow": {
-     "action": "Regarder ton passé",
+     "action": "Repenser à ton passé",
      "result": "Enfant, tu as mis le feu à ton père avec un bidon d'essence."
     }
    },
@@ -946,7 +946,7 @@
     "tier": 1
    },
    {
-    "action": "Regarder ton employeur",
+    "action": "Repenser à ton employeur",
     "result": "Les services secrets français. Tu as un matricule.",
     "tier": 2,
     "follow": {
@@ -1183,7 +1183,7 @@
     "result": "Un jeune homme mince, timide, au sourire nerveux.",
     "tier": 1,
     "follow": {
-     "action": "Regarder ton passe-temps",
+     "action": "Repenser à ton passe-temps",
      "result": "Des oiseaux empaillés partout."
     }
    },
@@ -1366,7 +1366,7 @@
     "tier": 1
    },
    {
-    "action": "Regarder ton métier",
+    "action": "Repenser à ton métier",
     "result": "Tu traques des androïdes humains qui se sont échappés.",
     "tier": 2,
     "follow": {
@@ -1435,7 +1435,7 @@
     "result": "Une veste militaire avec un écusson.",
     "tier": 1,
     "follow": {
-     "action": "Regarder ton passé",
+     "action": "Repenser à ton passé",
      "result": "Un ancien marine, revenu du Vietnam."
     }
    },
@@ -1519,7 +1519,7 @@
     "result": "Tu leur souhaites bonjour, bon après-midi, bonsoir et bonne nuit, au cas où vous ne vous reverriez pas.",
     "tier": 1,
     "follow": {
-     "action": "Regarder ton métier",
+     "action": "Repenser à ton métier",
      "result": "Agent d'assurance."
     }
    },
@@ -1599,7 +1599,7 @@
   "opening": "Tu ouvres les yeux à six heures pile, dans une chambre d'hôtel. La radio passe une chanson. Les animateurs disent qu'il fait froid.",
   "spots": [
    {
-    "action": "Regarder ton métier",
+    "action": "Repenser à ton métier",
     "result": "Présentateur météo à la télé de Pittsburgh. Tu es arrogant.",
     "tier": 1,
     "follow": {
@@ -1725,7 +1725,7 @@
     "result": "Il a juré de te prendre en faute. Il fouille ta maison, se fait mordre par le chien.",
     "tier": 3,
     "follow": {
-     "action": "Regarder tes absences",
+     "action": "Compter tes absences",
      "result": "Neuf jours d'absence ce semestre. Le dixième te fera redoubler."
     }
    },
@@ -2052,7 +2052,7 @@
     "tier": 2
    },
    {
-    "action": "Regarder ta descendance",
+    "action": "Repenser à ta descendance",
     "result": "Un descendant snob, qui vit dans ton château devenu hôtel.",
     "tier": 2
    },

@@ -3,7 +3,7 @@
   "opening": "Tu ouvres les yeux dans une salle de classe parisienne, à la fin des années 1950. Un calendrier de pin-up circule sous les pupitres. Il atterrit dans tes mains au mauvais moment.",
   "spots": [
    {
-    "action": "Regarder ton âge",
+    "action": "Te rappeler ton âge",
     "result": "Douze, treize ans. Un garçon maigre aux cheveux bruns.",
     "tier": 1,
     "follow": {
@@ -278,7 +278,7 @@
     "result": "Un écrivain de westerns américain arrive pour te voir. Il ne sait pas.",
     "tier": 2,
     "follow": {
-     "action": "Regarder ton commerce",
+     "action": "Repenser à ton commerce",
      "result": "De la pénicilline diluée, vendue au marché noir."
     }
    },
@@ -353,7 +353,7 @@
     "tier": 1
    },
    {
-    "action": "Regarder ton enfance",
+    "action": "Repenser à ton enfance",
     "result": "Un petit garçon joue dans la neige au Colorado. Des banquiers l'emmènent.",
     "tier": 1
    },
@@ -526,7 +526,7 @@
     "tier": 1
    },
    {
-    "action": "Regarder ton passé",
+    "action": "Repenser à ton passé",
     "result": "Une star du cinéma muet. Puis le son est arrivé.",
     "tier": 2,
     "follow": {
@@ -679,7 +679,7 @@
     "result": "Un costume sombre, des lunettes noires.",
     "tier": 1,
     "follow": {
-     "action": "Regarder ton métier",
+     "action": "Repenser à ton métier",
      "result": "Journaliste mondain, chroniqueur de potins."
     }
    },
@@ -1179,7 +1179,7 @@
   "opening": "Tu ouvres les yeux suspendu à une gouttière, au-dessus des toits de San Francisco. Un policier tombe en voulant te sauver. Le vide t'aspire.",
   "spots": [
    {
-    "action": "Regarder ton métier",
+    "action": "Repenser à ton métier",
     "result": "Un ancien inspecteur de police, à la retraite à cause d'une peur panique du vide.",
     "tier": 1,
     "follow": {
@@ -1380,7 +1380,7 @@
     "tier": 2
    },
    {
-    "action": "Regarder ton genre de film",
+    "action": "Repenser à ton genre de film",
     "result": "Un polar à tiroirs, avec un retournement final resté célèbre.",
     "tier": 2
    },
@@ -1445,7 +1445,7 @@
     "tier": 1
    },
    {
-    "action": "Regarder ton métier",
+    "action": "Repenser à ton métier",
     "result": "Conseiller scientifique en armement nucléaire du président des États-Unis.",
     "tier": 1
    },
@@ -1716,7 +1716,7 @@
     "tier": 2
    },
    {
-    "action": "Regarder ton surnom",
+    "action": "Repenser à ton surnom",
     "result": "Un réplicant Nexus-6.",
     "tier": 2
    },
@@ -1860,7 +1860,7 @@
     }
    },
    {
-    "action": "Regarder ton métier",
+    "action": "Repenser à ton métier",
     "result": "Chanteuse. Tu as enregistré quelques disques.",
     "tier": 1
    },
@@ -1954,7 +1954,7 @@
     "tier": 1
    },
    {
-    "action": "Regarder ton passé",
+    "action": "Repenser à ton passé",
     "result": "Une fille de la campagne texane, mariée à quatorze ans.",
     "tier": 2,
     "follow": {
@@ -2052,7 +2052,7 @@
     "tier": 2
    },
    {
-    "action": "Regarder ton nom",
+    "action": "Repenser à ton nom",
     "result": "Ton nom donne le titre du film.",
     "tier": 2
    },

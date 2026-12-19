@@ -530,7 +530,7 @@
     "result": "Des types ont uriné dessus. Il donnait de l'unité à la pièce.",
     "tier": 2,
     "follow": {
-     "action": "Regarder ton nom",
+     "action": "Repenser à ton nom",
      "result": "Un millionnaire porte le même nom que toi."
     }
    },
@@ -876,7 +876,7 @@
     "tier": 2
    },
    {
-    "action": "Regarder ton commerce",
+    "action": "Repenser à ton commerce",
     "result": "Des paris illégaux sur les courses de chevaux.",
     "tier": 2
    },
@@ -1725,7 +1725,7 @@
     "result": "Un orchestre joue un thème olympique, et toi une seule note.",
     "tier": 3,
     "follow": {
-     "action": "Regarder ton nom",
+     "action": "Repenser à ton nom",
      "result": "C'est aussi le nom d'un légume."
     }
    },

@@ -258,7 +258,7 @@
 {"action": "Écouter ton chef", "result": "Une femme qu'on appelle M. Elle te rappelle que tu as le permis de tuer.", "tier": 2, "follow": {"action": "Regarder ton matricule", "result": "Deux zéros, puis un sept."}},
 {"action": "Passer voir l'armurier", "result": "Un vieux savant te présente un stylo explosif et te demande de faire attention.", "tier": 2},
 {"action": "Monter dans ta voiture", "result": "Une Aston Martin avec un siège éjectable.", "tier": 2},
-{"action": "Affronter un méchant au chat blanc", "result": "Il caresse son chat sur un fauteuil et veut dominer le monde.", "tier": 3, "follow": {"action": "Regarder ton employeur", "result": "Les services secrets de Sa Majesté, à Londres."}},
+{"action": "Affronter un méchant au chat blanc", "result": "Il caresse son chat sur un fauteuil et veut dominer le monde.", "tier": 3, "follow": {"action": "Repenser à ton employeur", "result": "Les services secrets de Sa Majesté, à Londres."}},
 {"action": "Rencontrer un tueur aux dents d'acier", "result": "Il croque un câble de téléphérique.", "tier": 3}
 ],
 "risks": [
@@ -557,7 +557,7 @@
 {"action": "Calmer ton pouls", "result": "Il faut rester calme. Toujours.", "tier": 1},
 {"action": "Repenser à l'accident", "result": "Une bombe à rayons gamma. Tu as sauvé un jeune homme, et tu as tout pris.", "tier": 2, "follow": {"action": "Laisser monter ta colère", "result": "Ta peau devient verte. Tu doubles de taille."}},
 {"action": "Frapper le sol", "result": "Une onde de choc renverse des tanks.", "tier": 2},
-{"action": "Regarder ton surnom", "result": "L'armée te traque. Un général te voue une haine personnelle.", "tier": 2},
+{"action": "Écouter la radio de l'armée", "result": "L'armée te traque. Un général te voue une haine personnelle.", "tier": 2},
 {"action": "Dire ton secret", "result": "Tu es toujours en colère. C'est comme ça que tu contrôles.", "tier": 3, "follow": {"action": "Écraser un dieu", "result": "Tu le cognes contre le sol comme une poupée : un dieu chétif."}},
 {"action": "Rejoindre une équipe", "result": "Un homme en armure rouge, un soldat au bouclier.", "tier": 3}
 ],
